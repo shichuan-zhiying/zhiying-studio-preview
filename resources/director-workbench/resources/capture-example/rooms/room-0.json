@@ -1,0 +1,269 @@
+{
+  "walls": [
+    {
+      "identifier": "wall-back",
+      "category": {
+        "wall": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        6,
+        3,
+        0
+      ],
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.5,
+        -3,
+        1
+      ]
+    },
+    {
+      "identifier": "wall-front",
+      "category": {
+        "wall": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        6,
+        3,
+        0
+      ],
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.5,
+        3,
+        1
+      ]
+    },
+    {
+      "identifier": "wall-left",
+      "category": {
+        "wall": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        6,
+        3,
+        0
+      ],
+      "transform": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -3,
+        1.5,
+        0,
+        1
+      ]
+    },
+    {
+      "identifier": "wall-right",
+      "category": {
+        "wall": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        6,
+        3,
+        0
+      ],
+      "transform": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        1.5,
+        0,
+        1
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "identifier": "table-1",
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        1.5,
+        0.8,
+        1
+      ],
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.4,
+        -1,
+        1
+      ]
+    },
+    {
+      "identifier": "chair-1",
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        1,
+        0.6
+      ],
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0.5,
+        0,
+        1
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "identifier": "door-1",
+      "category": {
+        "door": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        1,
+        2.1,
+        0
+      ],
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1.5,
+        1.05,
+        3,
+        1
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "identifier": "window-1",
+      "category": {
+        "window": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        1.8,
+        1.2,
+        0
+      ],
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.8,
+        -3,
+        1
+      ]
+    }
+  ],
+  "floors": [],
+  "openings": [],
+  "_note": "SYNTHETIC FORMAT FIXTURE - NOT A REAL SCAN"
+}

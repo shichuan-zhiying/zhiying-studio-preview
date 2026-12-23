@@ -1,0 +1,16 @@
+{
+  "name": "ai-drama-workbench",
+  "productName": "AI漫剧工作台",
+  "version": "0.17.2",
+  "description": "AI 漫剧工作台：剧本到图片/站位/视频/声音提示词的一键流水线",
+  "author": "AI漫剧工作台",
+  "type": "module",
+  "private": true,
+  "main": "electron/main.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "electron": true
+  }
+}

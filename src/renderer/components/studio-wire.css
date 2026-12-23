@@ -1,0 +1,68 @@
+.react-flow .zw-trace .zw-cable {
+  stroke: color-mix(in srgb, var(--zy-text-secondary) 64%, transparent);
+  stroke-width: 1.5;
+  transition:
+    stroke 0.15s,
+    opacity 0.15s;
+  stroke-linecap: round;
+  fill: none;
+}
+.react-flow .zw-trace[data-state='dim'] .zw-cable {
+  opacity: 0.33;
+}
+.react-flow .react-flow__edge:is(:hover, :focus-visible) .zw-trace .zw-cable,
+.react-flow .zw-trace:is([data-state='active'], [data-state='selected']) .zw-cable {
+  stroke: var(--zy-accent);
+  opacity: 1;
+  stroke-width: 2.3;
+}
+.react-flow .zw-trace[data-state='selected'] .zw-cable {
+  stroke-width: 3;
+}
+.zw-tip {
+  stroke: var(--zy-accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.zw-current {
+  stroke: color-mix(in srgb, var(--zy-text) 57%, var(--zy-accent));
+  stroke-width: 2;
+  stroke-dasharray: 9 114;
+  stroke-linecap: round;
+  animation: zw-direction 1.55s linear infinite;
+}
+.zw-label {
+  position: absolute;
+  pointer-events: all;
+  transform: translate(-50%, -50%);
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 11px;
+  border: 1px solid var(--zy-border);
+  color: var(--zy-text-secondary);
+  background: var(--zy-surface);
+}
+.zw-label[data-lit='true'] {
+  border-color: var(--zy-accent);
+  color: var(--zy-text);
+}
+.zw-pencil {
+  color: var(--zy-accent);
+}
+.zw-pencil[data-status='invalid'] {
+  color: #cc5855;
+}
+.zw-pencil[data-status='valid'] {
+  color: var(--zs-positive);
+}
+@keyframes zw-direction {
+  to {
+    stroke-dashoffset: -123;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .zw-current {
+    display: none;
+  }
+}

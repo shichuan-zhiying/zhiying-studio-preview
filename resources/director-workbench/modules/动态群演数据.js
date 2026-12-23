@@ -1,0 +1,10 @@
+/* Original deterministic, time-addressable crowd arrangement; no captured actor assets. */
+(function(g){
+ 'use strict';
+ const defaults=()=>({schema:'zy-crowd/1',count:80,layout:'grid',spacing:1.6,action:'walk',speed:1,delay:.13,duration:6,seed:7,color:'#bb97d1',light:'#ffe1ba',intensity:2,yaw:35,ratio:'16:9'});
+ function validate(s){if(s?.schema!=='zy-crowd/1')throw Error('群演项目格式无效');const o={...defaults(),...s};for(const [key,a,b] of [['count',1,400],['spacing',1.2,8],['speed',.1,3],['delay',0,2],['duration',2,30],['seed',1,9999],['intensity',0,6],['yaw',-180,180]])if(!Number.isFinite(o[key])||o[key]<a||o[key]>b)throw Error('群演参数超限：'+key);if(!Number.isInteger(o.count)||!Number.isInteger(o.seed)||!['grid','ring','lanes'].includes(o.layout)||!['walk','cheer','idle','source'].includes(o.action)||!['16:9','9:16','1:1','3:4'].includes(o.ratio)||![o.color,o.light].every(x=>/^#[0-9a-f]{6}$/i.test(x)))throw Error('群演设置无效');return o;}
+ function random(i,seed){let n=Math.imul(i+1,374761393)^Math.imul(seed,668265263);n=Math.imul(n^(n>>>13),1274126177);return((n^(n>>>16))>>>0)/4294967296;}
+ function placement(s,i){const columns=Math.ceil(Math.sqrt(s.count));if(s.layout==='ring'){const angle=i/s.count*Math.PI*2,r=Math.max(2,s.count*s.spacing/(2*Math.PI));return{x:Math.cos(angle)*r,z:Math.sin(angle)*r,yaw:-angle-Math.PI/2};}return{x:(i%columns-(columns-1)/2)*s.spacing,z:(Math.floor(i/columns)-(Math.ceil(s.count/columns)-1)/2)*s.spacing*(s.layout==='lanes'?1.6:1),yaw:s.layout==='lanes'?(i%2?Math.PI:0):0};}
+ function sample(s,i,t){const phase=(t*s.speed+i*s.delay)*Math.PI*2,variation=random(i,s.seed),swing=Math.sin(phase+variation*2);return{phase,variation,hip:s.action==='walk'?swing*.55:0,arm:s.action==='walk'?-swing*.65:s.action==='cheer'?-2.4+Math.sin(phase)*.3:Math.sin(phase*.3)*.06,bob:s.action==='cheer'?Math.abs(swing)*.1:Math.abs(swing)*.02};}
+ const api={defaults,validate,random,placement,sample};g.ZYCrowdCore=api;if(typeof module!=='undefined')module.exports=api;
+})(typeof window!=='undefined'?window:globalThis);

@@ -1,0 +1,10 @@
+{
+  "format": "house-capture/5",
+  "sample": true,
+  "rooms": [
+    {
+      "index": 0,
+      "name": "Synthetic example"
+    }
+  ]
+}

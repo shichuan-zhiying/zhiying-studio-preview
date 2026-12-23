@@ -1,0 +1,312 @@
+/* Document reader, comparison and plain text editing. */
+#editStatus {
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: normal;
+  max-width: 15em;
+  color: var(--zy-text-muted, #777);
+}
+#editStatus.desk-warn,
+.desk-warning {
+  color: #c6572c;
+}
+#editBanner[hidden],
+#editHistory[hidden] {
+  display: none !important;
+}
+#editBanner {
+  max-width: 860px;
+  margin: 0 auto 12px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--zy-surface, #fff);
+  border: 1px solid var(--zy-border, #ddd);
+  border-radius: 12px;
+  font-size: 13px;
+}
+#editBanner span {
+  flex: 1;
+}
+#docInner:has(.desk-table) {
+  max-width: 1060px !important;
+  padding: 25px 27px 38px;
+}
+#docInner:has(.raw) {
+  padding: 14px 18px 20px;
+  max-width: 1060px !important;
+}
+#docInner .raw {
+  display: block;
+  resize: vertical;
+  width: 100%;
+  min-height: max(360px, calc(100vh - 305px));
+  font:
+    14px/1.85 'Cascadia Mono',
+    'Microsoft YaHei UI',
+    sans-serif;
+  tab-size: 2;
+}
+.desk-editor-label,
+.desk-table-tools {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--zy-text-muted, #787873);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.desk-editor-label {
+  justify-content: space-between;
+  margin: 0 2px 12px;
+}
+#docInner .ln.desk-gap {
+  min-height: 0;
+  height: 9px;
+  line-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#docInner .ln.h2 {
+  margin-top: 19px !important;
+  margin-bottom: 10px !important;
+}
+#docInner .ln.h3 {
+  margin-top: 15px !important;
+  margin-bottom: 6px !important;
+}
+#docInner .ln:not(.h1, .h2, .h3) {
+  overflow-wrap: anywhere;
+}
+#docInner .ln.desk-point {
+  position: relative;
+  padding-left: 23px !important;
+}
+#docInner .ln.desk-point:before {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 0.94em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.6;
+}
+#docInner .ln.desk-quote {
+  border-left: 2px solid var(--zy-border, #ccc);
+  padding-left: 14px !important;
+  color: var(--zy-text-muted, #777);
+}
+#docInner .code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#docInner .code > div > .ln:first-child {
+  padding-right: 64px !important;
+}
+.desk-line {
+  margin: 14px 8px;
+  border: 0;
+  border-bottom: 1px solid var(--zy-border, #ddd);
+}
+.desk-table {
+  margin: 0 0 15px;
+}
+.desk-table-tools {
+  margin: 0 0 8px 1px;
+}
+.desk-table-tools span {
+  margin-right: auto;
+  font-variant-numeric: tabular-nums;
+}
+.desk-table-tools button {
+  font-size: 12px !important;
+  padding: 4px 9px !important;
+  box-shadow: none !important;
+}
+.desk-table-scroll {
+  max-width: 100%;
+  max-height: min(68vh, 680px);
+  overflow: auto;
+  border-radius: 10px;
+  border: 1px solid var(--zy-border, #ddd);
+  overscroll-behavior: contain;
+}
+.desk-table-scroll table {
+  background: var(--zy-surface, #fff);
+  color: var(--zy-text, #222);
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  table-layout: fixed;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.68;
+  text-align: left;
+}
+.desk-table-scroll tr {
+  --row-bg: var(--zy-surface, #fff);
+}
+.desk-table-scroll tbody tr:nth-child(even) {
+  --row-bg: color-mix(in srgb, var(--zy-surface, #fff) 98%, var(--zy-text, #222));
+}
+.desk-table-scroll tbody tr:hover {
+  --row-bg: color-mix(in srgb, var(--zy-surface, #fff) 95%, #dc6e44);
+}
+.desk-table-scroll tbody tr.chg {
+  --row-bg: color-mix(in srgb, var(--zy-surface, #fff) 85%, #f6b74d);
+}
+.desk-table-scroll td,
+.desk-table-scroll th {
+  box-sizing: border-box;
+  border: 0;
+  border-bottom: 1px solid var(--zy-border, #ddd);
+  border-right: 1px solid var(--zy-border-soft, #eee);
+  padding: 11px 12px;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  text-align: left;
+  background: var(--row-bg);
+  user-select: text;
+}
+.desk-table-scroll tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.desk-table-scroll tr > :last-child {
+  border-right: 0;
+}
+.desk-table-scroll tbody tr:last-child td {
+  border-bottom: 0;
+}
+.desk-table-scroll th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  font-size: 12px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background: color-mix(in srgb, var(--zy-surface, #fff) 95%, var(--zy-text, #222));
+}
+.desk-table-scroll thead th:first-child {
+  z-index: 3;
+}
+dialog.desk-dialog {
+  width: min(1040px, 94vw);
+  max-height: 89vh;
+  max-width: 96vw;
+  overflow: hidden;
+  padding: 0;
+  border-radius: 17px;
+  border: 1px solid var(--zy-border, #ddd);
+  color: var(--zy-text, #222);
+  background: var(--zy-surface, #fff);
+  box-shadow: 0 24px 100px #14100e33;
+}
+dialog.desk-dialog::backdrop {
+  background: rgba(20, 19, 18, 0.34);
+  backdrop-filter: blur(4px);
+}
+dialog.desk-dialog[open] {
+  display: flex;
+  flex-flow: column;
+}
+.desk-dialog header,
+.desk-dialog footer {
+  position: static;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 22px;
+  border: 0;
+  gap: 12px;
+  min-height: 57px;
+  color: inherit;
+  background: transparent;
+}
+.desk-dialog header {
+  border-bottom: 1px solid var(--zy-border, #ddd);
+  font-size: 15px;
+}
+.desk-dialog footer {
+  border-top: 1px solid var(--zy-border, #ddd);
+  font-size: 12px;
+}
+.desk-dialog-content {
+  min-height: 0;
+  overflow: auto;
+  padding: 20px;
+}
+.desk-dialog.desk-enlarged {
+  width: min(1560px, 94vw);
+}
+.desk-enlarged .desk-table-scroll {
+  max-height: calc(89vh - 116px);
+}
+.desk-enlarged .desk-table-scroll td {
+  padding: 15px 14px;
+  font-size: 14px;
+}
+.desk-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  min-width: 0;
+}
+.desk-compare > div {
+  min-width: 0;
+}
+.desk-compare pre {
+  font:
+    13px/1.8 'Microsoft YaHei UI',
+    sans-serif;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 53vh;
+  margin: 12px 0 0;
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid var(--zy-border, #ddd);
+  border-radius: 10px;
+  user-select: text;
+}
+.desk-history p {
+  margin: 0 0 15px;
+}
+.desk-dialog:has(.desk-history) {
+  max-width: min(560px, 90vw);
+}
+.desk-history > button {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  justify-content: flex-start;
+}
+.desk-history small {
+  margin-right: auto;
+  color: var(--zy-text-muted, #777);
+}
+@media (max-width: 1180px) {
+  #editStatus {
+    max-width: 6em;
+  }
+  .ed-top:has(#rawBtn) {
+    height: auto !important;
+    flex-wrap: wrap !important;
+    padding-block: 7px !important;
+    row-gap: 5px !important;
+  }
+  #docInner:has(.desk-table) {
+    padding: 18px 14px;
+  }
+}

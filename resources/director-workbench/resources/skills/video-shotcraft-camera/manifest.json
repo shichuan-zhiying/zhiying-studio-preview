@@ -1,0 +1,108 @@
+{
+  "source": "https://github.com/Vincentwei1021/video-shotcraft",
+  "retrievedFrom": "MOKE public package q7r6a384b4fv--personal/video-shotcraft",
+  "date": "2026-11-06",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "path": "references/shots/camera/steep-tilt-glide.md",
+      "sha256": "6dfdc1e8f114dfbe75f2eb6a7c0824930fbf77d83a2368818088f0cc05881703"
+    },
+    {
+      "path": "references/shots/camera/space-camera-moves.md",
+      "sha256": "0ae6452bf1fefca34b7dc6b7761e98ff4347b3654873c046183b1a8e07ed26f9"
+    },
+    {
+      "path": "references/shots/camera/overhead-camera-moves.md",
+      "sha256": "3ae9c44dbaae7ff0bef4e6d3ea5357985e88f9813f8720f62127900d0bd4d7ce"
+    },
+    {
+      "path": "references/shots/camera/depth-layer-moves.md",
+      "sha256": "3caa8ebc9c5ae5af8dfe3932f43bc88c1f1bd5d4e6980a0c0461be121bcf1acc"
+    },
+    {
+      "path": "references/shots/camera/tension-camera-moves.md",
+      "sha256": "6612ba598559261d2bb556bd536eeb1659490102a48b57e034fe053e10774631"
+    },
+    {
+      "path": "references/shots/camera/terminal-3d.md",
+      "sha256": "956b483a20e9bf49c192b53ed060fa9690cc5eee771e0d3ca29758768836bb4c"
+    },
+    {
+      "path": "references/shots/camera/graze-face-tour.md",
+      "sha256": "5ce46610dee7fbdd5d07679353d71c464ba8797273351bc8dbaac5182db5b9a3"
+    },
+    {
+      "path": "references/shots/camera/crash-zoom-punch.md",
+      "sha256": "7ff7214d17dc305718683ae15b308ab6704a2cc82ee82a6afe9db5cbe7a417f4"
+    },
+    {
+      "path": "references/shots/camera/basic-3d-scene.md",
+      "sha256": "5783a05d2081d94e7d4b382615d6d7c369e700bdd0947dc02dfded61661af298"
+    },
+    {
+      "path": "references/shots/camera/cursor-flyover.md",
+      "sha256": "811e8864bc9ab325ec2699d3945edadf9b5a07191356e14b35d92d7adf5783f5"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b2ce9877a55547ada9b870150664d1468ff777e67cc9888806a73927d31c5771"
+    },
+    {
+      "path": "references/shots/ATTRIBUTION.md",
+      "sha256": "3853b1a686e1ce3ad52884af392167c1e659a48da5b0d435f031386c738f1f0c"
+    }
+  ],
+  "cards": [
+    {
+      "id": "steep-tilt-glide",
+      "title": "steep-tilt-glide",
+      "path": "references/shots/camera/steep-tilt-glide.md"
+    },
+    {
+      "id": "space-camera-moves",
+      "title": "space-camera-moves",
+      "path": "references/shots/camera/space-camera-moves.md"
+    },
+    {
+      "id": "overhead-camera-moves",
+      "title": "overhead-camera-moves",
+      "path": "references/shots/camera/overhead-camera-moves.md"
+    },
+    {
+      "id": "depth-layer-moves",
+      "title": "depth-layer-moves",
+      "path": "references/shots/camera/depth-layer-moves.md"
+    },
+    {
+      "id": "tension-camera-moves",
+      "title": "tension-camera-moves",
+      "path": "references/shots/camera/tension-camera-moves.md"
+    },
+    {
+      "id": "terminal-3d",
+      "title": "terminal-3d",
+      "path": "references/shots/camera/terminal-3d.md"
+    },
+    {
+      "id": "graze-face-tour",
+      "title": "graze-face-tour",
+      "path": "references/shots/camera/graze-face-tour.md"
+    },
+    {
+      "id": "crash-zoom-punch",
+      "title": "crash-zoom-punch",
+      "path": "references/shots/camera/crash-zoom-punch.md"
+    },
+    {
+      "id": "basic-3d-scene",
+      "title": "basic-3d-scene",
+      "path": "references/shots/camera/basic-3d-scene.md"
+    },
+    {
+      "id": "cursor-flyover",
+      "title": "cursor-flyover",
+      "path": "references/shots/camera/cursor-flyover.md"
+    }
+  ]
+}

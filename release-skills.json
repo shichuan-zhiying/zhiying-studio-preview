@@ -1,0 +1,4 @@
+{
+  "description": "开发者显式指定的 Skill 热更新白名单。只有写进 skills 数组（或发版命令传 --skills）的 Skill 才会生成到 skills-manifest.json 并推送热更新；留空表示本次不更新任何 Skill。",
+  "skills": []
+}

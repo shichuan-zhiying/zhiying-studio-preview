@@ -1,0 +1,242 @@
+.plan-shelf {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  min-height: 0;
+  background: var(--zy-surface);
+  border-left: 1px solid var(--zy-border);
+  color: var(--zy-text);
+  font-size: 13px;
+}
+.plan-shelf
+  :is(
+    header,
+    button,
+    .plan-steps > b,
+    .plan-actions,
+    .plan-refs,
+    .plan-footer,
+    .plan-error,
+    .plan-running,
+    .plan-refs summary
+  ) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.plan-shelf header {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--zy-border-soft);
+  font-size: 14px;
+}
+.plan-shelf header b,
+.plan-error span,
+.plan-footer span {
+  flex: 1;
+}
+.plan-shelf button {
+  cursor: pointer;
+  justify-content: center;
+  border-radius: 8px;
+  padding: 6px;
+}
+.plan-shelf button:hover,
+.plan-steps summary:hover {
+  background: var(--zy-subtle);
+}
+.plan-shelf svg {
+  flex-shrink: 0;
+}
+.plan-history {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+  scrollbar-width: thin;
+  padding: 14px 16px 0;
+}
+.plan-welcome {
+  margin: clamp(14px, 9vh, 120px) 5px 0;
+}
+.plan-welcome > div {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: #f9eae3;
+  color: #b15430;
+  display: grid;
+  place-items: center;
+}
+.plan-welcome h3 {
+  font-size: 18px;
+  letter-spacing: -0.018em;
+  margin: 12px 0 6px;
+  font-weight: 600;
+}
+.plan-welcome p,
+.plan-locate,
+.plan-limit,
+.plan-running,
+.plan-actions,
+.plan-footer,
+.plan-steps small {
+  font-size: 12px;
+  color: var(--zy-text-secondary);
+  line-height: 1.8;
+}
+.plan-welcome p {
+  margin-bottom: 18px;
+}
+.plan-welcome button {
+  width: 100%;
+  justify-content: space-between;
+  padding: 10px 12px;
+  margin: 7px auto;
+  border: 1px solid var(--zy-border);
+  border-radius: 10px;
+  text-align: left;
+}
+.plan-shelf article {
+  overflow-wrap: anywhere;
+}
+.plan-question,
+.plan-answer,
+.plan-steps p {
+  white-space: pre-wrap;
+  line-height: 1.8;
+}
+.plan-question {
+  background: var(--zy-subtle);
+  padding: 9px 12px;
+  border-radius: 13px 13px 3px 13px;
+  margin: 18px 0 15px auto;
+  width: fit-content;
+  max-width: 92%;
+}
+.plan-steps {
+  border: 1px solid var(--zy-border);
+  border-radius: 12px;
+  padding: 11px 12px;
+  margin: 11px 0 7px;
+}
+.plan-steps > b {
+  padding: 0 1px 8px;
+  font-size: 12px;
+}
+.plan-steps details {
+  border-top: 1px solid var(--zy-border-soft);
+}
+.plan-steps summary {
+  padding: 8px 2px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.plan-steps summary small {
+  display: inline-block;
+  min-width: 18px;
+}
+.plan-steps p {
+  margin: 0 4px 10px;
+  font-size: 12px;
+}
+.plan-steps details > small {
+  display: block;
+  margin: 1px 4px 8px;
+}
+.plan-steps button {
+  width: 100%;
+  margin-top: 7px;
+  background: var(--zy-subtle);
+  padding: 9px;
+}
+.plan-steps .plan-apply,
+.plan-footer button {
+  background: var(--zy-btn-dark);
+  color: var(--zy-btn-dark-text);
+}
+.plan-steps .plan-apply:hover,
+.plan-footer button:hover {
+  background: var(--zy-btn-dark-hover);
+}
+.plan-actions {
+  margin-bottom: 10px;
+}
+.plan-actions button:first-child {
+  margin-right: auto;
+}
+.plan-refs {
+  font-size: 11px;
+  position: relative;
+}
+.plan-refs select {
+  border-radius: 7px;
+  background: var(--zy-subtle);
+  cursor: pointer;
+  padding: 4px 5px;
+}
+.plan-refs summary {
+  color: var(--zy-text-secondary);
+  cursor: pointer;
+}
+.plan-refs pre {
+  position: absolute;
+  bottom: 36px;
+  left: -8px;
+  right: -8px;
+  max-height: 38vh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  box-shadow: 0 5px 24px #28241b18;
+  background: var(--zy-surface);
+  border: 1px solid var(--zy-border);
+  border-radius: 10px;
+  line-height: 1.6;
+  font: inherit;
+  font-size: 12px;
+  padding: 12px;
+}
+.plan-input {
+  border: 1px solid var(--zy-border);
+  box-shadow: 0 3px 12px #36302009;
+  border-radius: 15px;
+  margin: 12px 14px 18px;
+  padding: 10px;
+}
+.plan-input:focus-within {
+  border-color: var(--zy-text-muted);
+}
+.plan-input textarea {
+  background: transparent;
+  resize: none;
+  border: none;
+  outline: none;
+  display: block;
+  width: 100%;
+  margin: 11px 2px;
+  line-height: 1.6;
+}
+.plan-footer span {
+  font-size: 11px;
+}
+.plan-footer button {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+}
+.plan-footer button:disabled {
+  opacity: 0.32;
+  cursor: default;
+}
+.plan-error {
+  margin: 6px 15px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fff3e9;
+  color: #97481e;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  max-height: 100px;
+  overflow: auto;
+}

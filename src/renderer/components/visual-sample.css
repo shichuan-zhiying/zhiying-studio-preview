@@ -1,0 +1,305 @@
+/* Art direction guides only. The role rack explicitly shows when a reference is attached. */
+.zc-save {
+  width: 19px;
+  min-width: 16px;
+  color: var(--zy-text-muted);
+  white-space: nowrap;
+  display: grid;
+  place-items: center;
+}
+.zc-save[data-failed='true'] {
+  width: auto;
+  color: var(--zy-accent);
+  font-size: 11px;
+}
+html[data-theme] .zc-drawer {
+  width: 316px;
+  max-width: calc(100% - 92px);
+  border-radius: 17px !important;
+  box-shadow: var(--zs-shadow-high) !important;
+  border: 1px solid var(--zs-line) !important;
+  background: var(--zy-surface) !important;
+}
+html[data-theme] .zc-drawer[data-drawer='plaza'] {
+  width: 360px;
+  color: var(--zy-text);
+}
+.zc-drawer > div:first-child {
+  min-height: 48px;
+  flex-shrink: 0;
+}
+html[data-theme] .zc-drawer > div:first-child > span {
+  font-size: 14px !important;
+  font-weight: 610 !important;
+}
+.zc-drawer button:focus-visible,
+.zv-picker button:focus-visible {
+  outline: 2px solid var(--zy-accent);
+  outline-offset: 2px;
+}
+.zv-tabs {
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+.zv-tabs button {
+  height: 29px;
+  flex: 1;
+  transition: background-color 0.16s;
+}
+.zv-tabs + div {
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.zv-toolbar,
+.zv-toolbar > button,
+.zv-toolbar > label,
+.zv-toolbar span,
+.zv-add,
+.zv-cast button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.zv-toolbar {
+  justify-content: space-between;
+  margin-bottom: 9px;
+}
+.zv-toolbar > button,
+.zv-toolbar > label,
+.zv-roles p,
+.zv-instruction {
+  font-size: 12px;
+}
+.zv-roles p,
+.zv-instruction {
+  line-height: 1.65;
+  color: var(--zy-text-secondary);
+  margin-left: 2px;
+}
+.zv-roles p[role='alert'] {
+  color: var(--zy-accent);
+}
+.zv-instruction {
+  grid-column: 1/-1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.zv-toolbar > button {
+  background: var(--zy-muted);
+  border: 1px solid var(--zs-line);
+  padding: 6px 9px;
+  border-radius: 8px;
+  font-weight: 550;
+}
+.zv-toolbar > button:hover {
+  background: var(--zy-hover);
+}
+.zv-toolbar > label {
+  height: 30px;
+  color: var(--zy-text-body);
+  cursor: pointer;
+  position: relative;
+  padding: 0 4px;
+}
+.zv-toolbar > label > input {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  opacity: 0;
+}
+.zv-toolbar span {
+  width: 15px;
+  height: 15px;
+  border-radius: 4px;
+  background: var(--zy-muted);
+  justify-content: center;
+  border: 1px solid var(--zy-border);
+  color: transparent;
+}
+.zv-toolbar input:checked + span {
+  background: #ff875e;
+  color: #25130c;
+  border-color: #ff875e;
+}
+.zv-toolbar input:focus-visible + span {
+  outline: 2px solid var(--zy-accent);
+  outline-offset: 2px;
+}
+.zv-cast {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 12px;
+}
+.zv-cast button {
+  text-align: left;
+  align-items: start;
+  gap: 2px;
+  flex-direction: column;
+  min-width: 0;
+  border-radius: 11px;
+  position: relative;
+}
+.zv-inset,
+.zv-tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+}
+.zv-inset {
+  border-radius: 10px;
+  aspect-ratio: 1.21;
+  background: var(--zy-muted);
+  margin-bottom: 4px;
+}
+.zv-inset::after,
+.zv-tile::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px #13142d12;
+  content: '';
+  pointer-events: none;
+}
+.zv-face,
+.zv-tile > div:first-child {
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background-size: 300% 200%;
+  transform: translate(-50%, -50%) scale(1.04);
+  width: 100%;
+  aspect-ratio: 1;
+  transition: transform 0.4s var(--zs-ease);
+}
+.zv-cast button:hover .zv-face,
+.zv-options button:hover .zv-tile > div:first-child,
+.zv-picker button:hover .zv-tile > div:first-child {
+  transform: translate(-50%, -50%) scale(1.11);
+}
+.zv-cast strong,
+.zv-cast small {
+  font-weight: 550;
+  cursor: pointer;
+  display: block;
+  font-size: 12px;
+  font-weight: 565;
+  color: var(--zy-text);
+  margin-left: 1px;
+  max-width: 100%;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.zv-cast small {
+  font-size: 11px;
+  color: var(--zy-text-secondary);
+  font-weight: 430;
+}
+.zv-cast button:hover strong {
+  color: var(--zy-accent);
+}
+.zv-add {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  justify-content: center;
+  color: #fff;
+  border-radius: 8px;
+  background: #0d0e137d;
+  border: 1px solid #ffffff32;
+  backdrop-filter: blur(12px);
+  width: 25px;
+  height: 25px;
+  transition:
+    color 0.15s,
+    background 0.15s;
+}
+.zv-cast button:hover .zv-add {
+  color: #1a1210;
+  background: #ff9468;
+}
+.zv-tile {
+  aspect-ratio: 1.64;
+  background: var(--zy-muted);
+}
+.zv-tile > div:first-child {
+  aspect-ratio: 1.5;
+}
+.zv-palette {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  left: 7px;
+  height: 9px;
+  display: flex;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 1px 5px #0002;
+}
+.zv-palette i {
+  flex: 1;
+}
+.zv-diagram {
+  background: radial-gradient(ellipse at center, #303648, #181b22);
+  display: grid;
+  place-items: center;
+}
+.zv-diagram svg {
+  width: 100%;
+  height: 100%;
+}
+html[data-theme] .zv-options button,
+html[data-theme] .zv-picker .grid button {
+  background: var(--zy-subtle) !important;
+  border: 1px solid var(--zs-line) !important;
+  border-radius: 12px;
+  min-width: 0;
+  box-shadow: none !important;
+}
+html[data-theme] :is(.zv-options, .zv-picker .grid) button:is([aria-pressed='true'], :hover) {
+  border-color: var(--zy-accent) !important;
+  box-shadow: 0 0 0 1px var(--zy-accent) !important;
+}
+html[data-theme] :is(.zv-options, .zv-picker .grid) button > div:nth-child(2) {
+  background: transparent !important;
+}
+html[data-theme] :is(.zv-options, .zv-picker .grid) button > div:nth-child(2) > :last-child {
+  font-size: 11px !important;
+  line-height: 1.6;
+  margin-top: 3px;
+  color: var(--zy-text-secondary) !important;
+}
+html[data-theme] .zv-picker {
+  max-width: min(626px, calc(100vw - 64px)) !important;
+  max-height: calc(100vh - 50px);
+  overflow-y: auto;
+  box-shadow: var(--zs-shadow-high) !important;
+}
+html[data-theme] .zv-picker h4 {
+  font-size: 16px;
+}
+.zv-picker h4 + p {
+  font-size: 12px !important;
+  margin-top: 4px;
+}
+@media (max-height: 818px) {
+  html[data-theme] .zc-drawer[data-drawer='plaza'] {
+    width: 321px;
+  }
+  .zv-inset {
+    aspect-ratio: 1.4;
+  }
+  .zv-cast {
+    gap: 11px;
+  }
+  .zv-cast small {
+    display: none;
+  }
+  .zv-picker .zv-tile {
+    aspect-ratio: 1.86;
+  }
+}

@@ -1,0 +1,1135 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   智影画布综合工作台 · 9 套原厂经典商业配色引擎（全量 CSS 变量驱动）
+   每一套色值均 100% 源自实网核实的成熟桌面软件 / 开源设计系统原厂 HEX：
+   - 暖调护眼：Claude 暖白纸 (warm_light · 默认) / Rosé Pine 晨曦暖 / Everforest 森林纸
+   - 纯净冷调：Notion 纯净白 / Linear 冰白冷调 / Catppuccin 拿铁
+   - 专业深色：Claude 暖炭暗房 (dark) / Linear 极夜暗黑 / Catppuccin 摩卡暗
+   ============================================================================ */
+
+/* 1. ☀️ Claude 暖白纸（Anthropic Claude Desktop 原厂暖白纸色板 · 默认） */
+:root,
+html[data-theme="warm_light"] {
+  --zy-app: #FAF9F5;
+  --zy-surface: #FFFFFF;
+  --zy-surface-96: rgba(255, 255, 255, 0.96);
+  --zy-surface-90: rgba(255, 255, 255, 0.90);
+  --zy-surface-80: rgba(255, 255, 255, 0.82);
+  --zy-subtle: #F3F1EF;
+  --zy-subtle-90: rgba(243, 241, 239, 0.92);
+  --zy-muted: #ECE9E4;
+  --zy-hover: #E6E2DC;
+  --zy-border: #E0DAD6;
+  --zy-border-strong: #CEC7C1;
+  --zy-border-soft: #EDEAE6;
+  --zy-text: #141413;
+  --zy-text-body: #2B2118;
+  --zy-text-secondary: #7A6A5B;
+  --zy-text-muted: #9E9286;
+  --zy-accent: #D97757;
+  --zy-accent-hover: #C6613F;
+  --zy-accent-contrast: #FFFFFF;
+  --zy-accent-soft: #F6E7DF;
+  --zy-accent-soft-50: rgba(246, 231, 223, 0.62);
+  --zy-accent-soft-hover: #EED8CC;
+  --zy-accent-border: #E5C1B0;
+  --zy-accent-ring: rgba(217, 119, 87, 0.24);
+  --zy-btn-dark: #141413;
+  --zy-btn-dark-hover: #2E2D2B;
+  --zy-btn-dark-text: #FAF9F5;
+  --zy-grad-from: #D97757;
+  --zy-grad-to: #C6613F;
+  --zy-dot-bg: #F6F5F0;
+  --zy-dot-color: #DDD9D2;
+  --zy-selection-bg: rgba(217, 119, 87, 0.08);
+  --zy-selection-border: rgba(217, 119, 87, 0.72);
+  --zy-scroll-track: rgba(224, 218, 214, 0.36);
+  --zy-scroll-thumb: rgba(122, 106, 91, 0.42);
+  --zy-scroll-thumb-hover: rgba(217, 119, 87, 0.72);
+  --zy-scroll-thumb-active: rgba(198, 97, 63, 0.90);
+}
+
+/* 2. ☀️ Rosé Pine 晨曦暖（Rosé Pine Dawn 原厂色板） */
+html[data-theme="rose_pine_dawn"] {
+  --zy-app: #FAF4ED;
+  --zy-surface: #FFFAF3;
+  --zy-surface-96: rgba(255, 250, 243, 0.96);
+  --zy-surface-90: rgba(255, 250, 243, 0.90);
+  --zy-surface-80: rgba(255, 250, 243, 0.82);
+  --zy-subtle: #F2E9E1;
+  --zy-subtle-90: rgba(242, 233, 225, 0.92);
+  --zy-muted: #EAE0D7;
+  --zy-hover: #E4D7CC;
+  --zy-border: #DFDAD9;
+  --zy-border-strong: #CECACD;
+  --zy-border-soft: #EDE4DC;
+  --zy-text: #464261;
+  --zy-text-body: #575279;
+  --zy-text-secondary: #797593;
+  --zy-text-muted: #9893A5;
+  --zy-accent: #B4637A;
+  --zy-accent-hover: #9C4E65;
+  --zy-accent-contrast: #FFFAF3;
+  --zy-accent-soft: #F5E4E8;
+  --zy-accent-soft-50: rgba(245, 228, 232, 0.62);
+  --zy-accent-soft-hover: #EED5DC;
+  --zy-accent-border: #DFBAC4;
+  --zy-accent-ring: rgba(180, 99, 122, 0.22);
+  --zy-btn-dark: #575279;
+  --zy-btn-dark-hover: #464261;
+  --zy-btn-dark-text: #FFFAF3;
+  --zy-grad-from: #B4637A;
+  --zy-grad-to: #907AA9;
+  --zy-dot-bg: #F7EFE6;
+  --zy-dot-color: #DFD5CE;
+  --zy-selection-bg: rgba(180, 99, 122, 0.08);
+  --zy-selection-border: rgba(180, 99, 122, 0.72);
+  --zy-scroll-track: rgba(223, 218, 217, 0.38);
+  --zy-scroll-thumb: rgba(121, 117, 147, 0.42);
+  --zy-scroll-thumb-hover: rgba(180, 99, 122, 0.72);
+  --zy-scroll-thumb-active: rgba(156, 78, 101, 0.88);
+}
+
+/* 3. ☀️ Everforest 森林纸（Everforest Light Medium 原厂护眼色板） */
+html[data-theme="everforest_light"] {
+  --zy-app: #FDF6E3;
+  --zy-surface: #FFFDF5;
+  --zy-surface-96: rgba(255, 253, 245, 0.96);
+  --zy-surface-90: rgba(255, 253, 245, 0.90);
+  --zy-surface-80: rgba(255, 253, 245, 0.82);
+  --zy-subtle: #F4F0D9;
+  --zy-subtle-90: rgba(244, 240, 217, 0.92);
+  --zy-muted: #EFEBD4;
+  --zy-hover: #E6E2CC;
+  --zy-border: #E0DCC7;
+  --zy-border-strong: #C9C6B2;
+  --zy-border-soft: #EDE9D2;
+  --zy-text: #3A474D;
+  --zy-text-body: #5C6A72;
+  --zy-text-secondary: #7A8478;
+  --zy-text-muted: #939F91;
+  --zy-accent: #35A77C;
+  --zy-accent-hover: #2B8D68;
+  --zy-accent-contrast: #FFFFFF;
+  --zy-accent-soft: #E5F3EC;
+  --zy-accent-soft-50: rgba(229, 243, 236, 0.65);
+  --zy-accent-soft-hover: #D4EADF;
+  --zy-accent-border: #B3DBC7;
+  --zy-accent-ring: rgba(53, 167, 124, 0.22);
+  --zy-btn-dark: #46545B;
+  --zy-btn-dark-hover: #354147;
+  --zy-btn-dark-text: #FDF6E3;
+  --zy-grad-from: #35A77C;
+  --zy-grad-to: #3A94C5;
+  --zy-dot-bg: #F8F2DF;
+  --zy-dot-color: #D8D3BA;
+  --zy-selection-bg: rgba(53, 167, 124, 0.08);
+  --zy-selection-border: rgba(53, 167, 124, 0.72);
+  --zy-scroll-track: rgba(224, 220, 199, 0.42);
+  --zy-scroll-thumb: rgba(130, 145, 129, 0.48);
+  --zy-scroll-thumb-hover: rgba(53, 167, 124, 0.72);
+  --zy-scroll-thumb-active: rgba(43, 141, 104, 0.90);
+}
+
+/* 4. ☁️ Notion 纯净白（Notion Light 原厂色板） */
+html[data-theme="pure_light"] {
+  --zy-app: #FFFFFF;
+  --zy-surface: #FFFFFF;
+  --zy-surface-96: rgba(255, 255, 255, 0.96);
+  --zy-surface-90: rgba(255, 255, 255, 0.90);
+  --zy-surface-80: rgba(255, 255, 255, 0.82);
+  --zy-subtle: #F7F6F3;
+  --zy-subtle-90: rgba(247, 246, 243, 0.92);
+  --zy-muted: #F1F1EF;
+  --zy-hover: #ECECEC;
+  --zy-border: #E1E1E0;
+  --zy-border-strong: #CECECC;
+  --zy-border-soft: #EFEFED;
+  --zy-text: #373530;
+  --zy-text-body: #373530;
+  --zy-text-secondary: #787774;
+  --zy-text-muted: #9B9A97;
+  --zy-accent: #007BE5;
+  --zy-accent-hover: #0066BF;
+  --zy-accent-contrast: #FFFFFF;
+  --zy-accent-soft: #E9F3F7;
+  --zy-accent-soft-50: rgba(233, 243, 247, 0.65);
+  --zy-accent-soft-hover: #D9ECF4;
+  --zy-accent-border: #BDDDF0;
+  --zy-accent-ring: rgba(0, 123, 229, 0.20);
+  --zy-btn-dark: #373530;
+  --zy-btn-dark-hover: #1F1E1B;
+  --zy-btn-dark-text: #FFFFFF;
+  --zy-grad-from: #373530;
+  --zy-grad-to: #1F1E1B;
+  --zy-dot-bg: #F9F9F8;
+  --zy-dot-color: #DCDCD9;
+  --zy-selection-bg: rgba(0, 123, 229, 0.06);
+  --zy-selection-border: rgba(0, 123, 229, 0.72);
+  --zy-scroll-track: rgba(225, 225, 224, 0.36);
+  --zy-scroll-thumb: rgba(120, 119, 116, 0.40);
+  --zy-scroll-thumb-hover: rgba(55, 53, 48, 0.68);
+  --zy-scroll-thumb-active: rgba(55, 53, 48, 0.88);
+}
+
+/* 5. ❄️ Linear 冰白冷调（Linear Light 原厂色板） */
+html[data-theme="cool_light"] {
+  --zy-app: #F7F8F8;
+  --zy-surface: #FFFFFF;
+  --zy-surface-96: rgba(255, 255, 255, 0.96);
+  --zy-surface-90: rgba(255, 255, 255, 0.90);
+  --zy-surface-80: rgba(255, 255, 255, 0.82);
+  --zy-subtle: #F3F4F5;
+  --zy-subtle-90: rgba(243, 244, 245, 0.92);
+  --zy-muted: #ECEEF2;
+  --zy-hover: #E5E8EE;
+  --zy-border: #E2E6EE;
+  --zy-border-strong: #CBD5E1;
+  --zy-border-soft: #EEF1F6;
+  --zy-text: #222326;
+  --zy-text-body: #334155;
+  --zy-text-secondary: #62666D;
+  --zy-text-muted: #8A8F98;
+  --zy-accent: #5E6AD2;
+  --zy-accent-hover: #4C58C0;
+  --zy-accent-contrast: #FFFFFF;
+  --zy-accent-soft: #EEF0FB;
+  --zy-accent-soft-50: rgba(238, 240, 251, 0.65);
+  --zy-accent-soft-hover: #E0E4F8;
+  --zy-accent-border: #C5CCF0;
+  --zy-accent-ring: rgba(94, 106, 210, 0.22);
+  --zy-btn-dark: #222326;
+  --zy-btn-dark-hover: #36383E;
+  --zy-btn-dark-text: #FFFFFF;
+  --zy-grad-from: #5E6AD2;
+  --zy-grad-to: #4C58C0;
+  --zy-dot-bg: #F4F5F7;
+  --zy-dot-color: #D0D6E0;
+  --zy-selection-bg: rgba(94, 106, 210, 0.07);
+  --zy-selection-border: rgba(94, 106, 210, 0.78);
+  --zy-scroll-track: rgba(226, 232, 240, 0.36);
+  --zy-scroll-thumb: rgba(100, 116, 139, 0.48);
+  --zy-scroll-thumb-hover: rgba(94, 106, 210, 0.72);
+  --zy-scroll-thumb-active: rgba(76, 88, 192, 0.90);
+}
+
+/* 6. ❄️ Catppuccin 拿铁（Catppuccin Latte 原厂色板） */
+html[data-theme="catppuccin_latte"] {
+  --zy-app: #EFF1F5;
+  --zy-surface: #FFFFFF;
+  --zy-surface-96: rgba(255, 255, 255, 0.96);
+  --zy-surface-90: rgba(255, 255, 255, 0.90);
+  --zy-surface-80: rgba(255, 255, 255, 0.82);
+  --zy-subtle: #E6E9EF;
+  --zy-subtle-90: rgba(230, 233, 239, 0.92);
+  --zy-muted: #DCE0E8;
+  --zy-hover: #D3D8E3;
+  --zy-border: #CCD0DA;
+  --zy-border-strong: #BCC0CC;
+  --zy-border-soft: #E2E5EE;
+  --zy-text: #4C4F69;
+  --zy-text-body: #5C5F77;
+  --zy-text-secondary: #6C6F85;
+  --zy-text-muted: #8C8FA1;
+  --zy-accent: #1E66F5;
+  --zy-accent-hover: #1754CF;
+  --zy-accent-contrast: #FFFFFF;
+  --zy-accent-soft: #E7EEFE;
+  --zy-accent-soft-50: rgba(231, 238, 254, 0.65);
+  --zy-accent-soft-hover: #D6E3FD;
+  --zy-accent-border: #B4CBFA;
+  --zy-accent-ring: rgba(30, 102, 245, 0.22);
+  --zy-btn-dark: #4C4F69;
+  --zy-btn-dark-hover: #3B3D52;
+  --zy-btn-dark-text: #EFF1F5;
+  --zy-grad-from: #1E66F5;
+  --zy-grad-to: #7287FD;
+  --zy-dot-bg: #ECEFF4;
+  --zy-dot-color: #BCC0CC;
+  --zy-selection-bg: rgba(30, 102, 245, 0.07);
+  --zy-selection-border: rgba(30, 102, 245, 0.78);
+  --zy-scroll-track: rgba(204, 208, 218, 0.42);
+  --zy-scroll-thumb: rgba(124, 127, 147, 0.48);
+  --zy-scroll-thumb-hover: rgba(30, 102, 245, 0.72);
+  --zy-scroll-thumb-active: rgba(23, 84, 207, 0.90);
+}
+
+/* 7. 🌙 Claude 暖炭暗房（Anthropic Claude Dark 原厂色板） */
+html[data-theme="dark"] {
+  --zy-app: #262624;
+  --zy-surface: #2F2F2C;
+  --zy-surface-96: rgba(47, 47, 44, 0.96);
+  --zy-surface-90: rgba(47, 47, 44, 0.92);
+  --zy-surface-80: rgba(47, 47, 44, 0.85);
+  --zy-subtle: #1E1E1C;
+  --zy-subtle-90: rgba(30, 30, 28, 0.94);
+  --zy-muted: #353531;
+  --zy-hover: #3E3E39;
+  --zy-border: #3E3D39;
+  --zy-border-strong: #52504B;
+  --zy-border-soft: #33322F;
+  --zy-text: #E8E4DC;
+  --zy-text-body: #D6D1C7;
+  --zy-text-secondary: #A6A196;
+  --zy-text-muted: #7C786F;
+  --zy-accent: #F4845F;
+  --zy-accent-hover: #F79777;
+  --zy-accent-contrast: #1A1A18;
+  --zy-accent-soft: rgba(244, 132, 95, 0.16);
+  --zy-accent-soft-50: rgba(244, 132, 95, 0.10);
+  --zy-accent-soft-hover: rgba(244, 132, 95, 0.24);
+  --zy-accent-border: rgba(244, 132, 95, 0.38);
+  --zy-accent-ring: rgba(244, 132, 95, 0.28);
+  --zy-btn-dark: #E8E4DC;
+  --zy-btn-dark-hover: #F5F2EB;
+  --zy-btn-dark-text: #1A1A18;
+  --zy-grad-from: #F4845F;
+  --zy-grad-to: #D97757;
+  --zy-dot-bg: #21211F;
+  --zy-dot-color: #3D3C38;
+  --zy-selection-bg: rgba(244, 132, 95, 0.12);
+  --zy-selection-border: rgba(244, 132, 95, 0.82);
+  --zy-scroll-track: rgba(30, 30, 28, 0.55);
+  --zy-scroll-thumb: rgba(166, 161, 150, 0.36);
+  --zy-scroll-thumb-hover: rgba(244, 132, 95, 0.72);
+  --zy-scroll-thumb-active: rgba(247, 151, 119, 0.90);
+}
+
+/* 8. 🌙 Linear 极夜暗黑（Linear Dark 原厂色板） */
+html[data-theme="linear_dark"] {
+  --zy-app: #08090A;
+  --zy-surface: #141517;
+  --zy-surface-96: rgba(20, 21, 23, 0.96);
+  --zy-surface-90: rgba(20, 21, 23, 0.92);
+  --zy-surface-80: rgba(20, 21, 23, 0.85);
+  --zy-subtle: #0F1011;
+  --zy-subtle-90: rgba(15, 16, 17, 0.94);
+  --zy-muted: #1D1E22;
+  --zy-hover: #28282C;
+  --zy-border: #23252A;
+  --zy-border-strong: #34343A;
+  --zy-border-soft: #1C1E23;
+  --zy-text: #F7F8F8;
+  --zy-text-body: #D0D6E0;
+  --zy-text-secondary: #8A8F98;
+  --zy-text-muted: #62666D;
+  --zy-accent: #5E6AD2;
+  --zy-accent-hover: #7170FF;
+  --zy-accent-contrast: #FFFFFF;
+  --zy-accent-soft: rgba(94, 106, 210, 0.18);
+  --zy-accent-soft-50: rgba(94, 106, 210, 0.11);
+  --zy-accent-soft-hover: rgba(94, 106, 210, 0.28);
+  --zy-accent-border: rgba(94, 106, 210, 0.42);
+  --zy-accent-ring: rgba(94, 106, 210, 0.32);
+  --zy-btn-dark: #F7F8F8;
+  --zy-btn-dark-hover: #FFFFFF;
+  --zy-btn-dark-text: #08090A;
+  --zy-grad-from: #5E6AD2;
+  --zy-grad-to: #7170FF;
+  --zy-dot-bg: #0C0D0F;
+  --zy-dot-color: #26282E;
+  --zy-selection-bg: rgba(94, 106, 210, 0.14);
+  --zy-selection-border: rgba(113, 112, 255, 0.82);
+  --zy-scroll-track: rgba(15, 16, 17, 0.65);
+  --zy-scroll-thumb: rgba(138, 143, 152, 0.36);
+  --zy-scroll-thumb-hover: rgba(94, 106, 210, 0.72);
+  --zy-scroll-thumb-active: rgba(113, 112, 255, 0.90);
+}
+
+/* 9. 🌙 Catppuccin 摩卡暗（Catppuccin Mocha 原厂色板） */
+html[data-theme="catppuccin_mocha"] {
+  --zy-app: #1E1E2E;
+  --zy-surface: #26273B;
+  --zy-surface-96: rgba(38, 39, 59, 0.96);
+  --zy-surface-90: rgba(38, 39, 59, 0.92);
+  --zy-surface-80: rgba(38, 39, 59, 0.85);
+  --zy-subtle: #181825;
+  --zy-subtle-90: rgba(24, 24, 37, 0.94);
+  --zy-muted: #313244;
+  --zy-hover: #3B3D54;
+  --zy-border: #3B3D54;
+  --zy-border-strong: #45475A;
+  --zy-border-soft: #2E3044;
+  --zy-text: #CDD6F4;
+  --zy-text-body: #BAC2DE;
+  --zy-text-secondary: #A6ADC8;
+  --zy-text-muted: #7F849C;
+  --zy-accent: #CBA6F7;
+  --zy-accent-hover: #B4BEFE;
+  --zy-accent-contrast: #11111B;
+  --zy-accent-soft: rgba(203, 166, 247, 0.16);
+  --zy-accent-soft-50: rgba(203, 166, 247, 0.10);
+  --zy-accent-soft-hover: rgba(203, 166, 247, 0.25);
+  --zy-accent-border: rgba(203, 166, 247, 0.38);
+  --zy-accent-ring: rgba(203, 166, 247, 0.28);
+  --zy-btn-dark: #CDD6F4;
+  --zy-btn-dark-hover: #E2E8FF;
+  --zy-btn-dark-text: #11111B;
+  --zy-grad-from: #CBA6F7;
+  --zy-grad-to: #89B4FA;
+  --zy-dot-bg: #181825;
+  --zy-dot-color: #3A3C52;
+  --zy-selection-bg: rgba(203, 166, 247, 0.12);
+  --zy-selection-border: rgba(203, 166, 247, 0.82);
+  --zy-scroll-track: rgba(24, 24, 37, 0.62);
+  --zy-scroll-thumb: rgba(147, 153, 178, 0.38);
+  --zy-scroll-thumb-hover: rgba(203, 166, 247, 0.72);
+  --zy-scroll-thumb-active: rgba(180, 190, 254, 0.90);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    background-color: var(--zy-app);
+    color: var(--zy-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 160ms ease, color 160ms ease;
+  }
+
+  input,
+  textarea {
+    user-select: text;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--zy-scroll-track);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--zy-scroll-thumb);
+    border: 2px solid transparent;
+    background-clip: content-box;
+    border-radius: 9999px;
+    min-height: 36px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--zy-scroll-thumb-hover);
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:active {
+    background: var(--zy-scroll-thumb-active);
+    border: 1.5px solid transparent;
+    background-clip: content-box;
+  }
+}
+
+.dot-surface {
+  background-color: var(--zy-dot-bg);
+  background-image: radial-gradient(var(--zy-dot-color) 1.1px, transparent 1.1px);
+  background-size: 20px 20px;
+}
+
+/* ============================================================================
+   统一全变量语义映射层（一套规则精准驱动全部 9 套主题，彻底消除漏网色差 Bug）
+   注：主题预览色卡内部均用内联 style 渲染且不含下方背景/文字类名，100% 不受影响
+   ============================================================================ */
+
+/* --- 背景表面层级 --- */
+html[data-theme] .bg-\[\#f5f6f8\],
+html[data-theme] .bg-\[\#f5f7fb\],
+html[data-theme] .bg-\[\#f7f6f2\] {
+  background-color: var(--zy-app) !important;
+}
+
+html[data-theme] .bg-\[\#f8fafc\],
+html[data-theme] .bg-\[\#f8fafd\],
+html[data-theme] .bg-\[\#fafbfd\],
+html[data-theme] .bg-\[\#faf9f6\],
+html[data-theme] .bg-slate-50,
+html[data-theme] .bg-gray-50,
+html[data-theme] .bg-zinc-50 {
+  background-color: var(--zy-subtle) !important;
+}
+
+html[data-theme] .bg-\[\#f8fafc\]\/90,
+html[data-theme] .bg-\[\#f8fafc\]\/80,
+html[data-theme] .bg-\[\#f8fafc\]\/70 {
+  background-color: var(--zy-subtle-90) !important;
+}
+
+html[data-theme] .bg-\[\#f1f5f9\],
+html[data-theme] .bg-\[\#eef2f6\],
+html[data-theme] .bg-\[\#eef2f7\],
+html[data-theme] .bg-\[\#eef2f8\],
+html[data-theme] .bg-\[\#e8edf5\],
+html[data-theme] .bg-\[\#e8effa\],
+html[data-theme] .bg-\[\#f1f5f9\]\/85,
+html[data-theme] .bg-\[\#f4f2ec\],
+html[data-theme] .bg-\[\#efede7\],
+html[data-theme] .bg-\[\#f5f4f0\],
+html[data-theme] .bg-\[\#eceae3\],
+html[data-theme] .bg-\[\#e6e3da\],
+html[data-theme] .bg-slate-100,
+html[data-theme] .bg-gray-100,
+html[data-theme] .bg-zinc-100 {
+  background-color: var(--zy-muted) !important;
+}
+
+html[data-theme] .bg-\[\#e2e8f0\],
+html[data-theme] .bg-\[\#e2e6ee\],
+html[data-theme] .bg-\[\#dce4f0\],
+html[data-theme] .bg-\[\#cbd5e1\],
+html[data-theme] .bg-slate-200 {
+  background-color: var(--zy-hover) !important;
+}
+
+html[data-theme] .bg-white {
+  background-color: var(--zy-surface) !important;
+}
+
+html[data-theme] .bg-white\/98,
+html[data-theme] .bg-white\/96,
+html[data-theme] .bg-white\/95 {
+  background-color: var(--zy-surface-96) !important;
+}
+
+html[data-theme] .bg-white\/92,
+html[data-theme] .bg-white\/90 {
+  background-color: var(--zy-surface-90) !important;
+}
+
+html[data-theme] .bg-white\/85,
+html[data-theme] .bg-white\/80,
+html[data-theme] .bg-white\/75,
+html[data-theme] .bg-white\/70 {
+  background-color: var(--zy-surface-80) !important;
+}
+
+html[data-theme] .hover\:bg-white:hover,
+html[data-theme] .focus\:bg-white:focus {
+  background-color: var(--zy-surface) !important;
+}
+
+html[data-theme] .hover\:bg-\[\#f8fafc\]:hover,
+html[data-theme] .hover\:bg-slate-50:hover {
+  background-color: var(--zy-subtle) !important;
+}
+
+html[data-theme] .hover\:bg-\[\#f1f5f9\]:hover,
+html[data-theme] .hover\:bg-\[\#eef2f6\]:hover,
+html[data-theme] .hover\:bg-\[\#eef2f7\]:hover,
+html[data-theme] .hover\:bg-\[\#e8edf5\]:hover,
+html[data-theme] .active\:bg-\[\#dce4f0\]:active,
+html[data-theme] .hover\:bg-\[\#f5f4f0\]:hover,
+html[data-theme] .hover\:bg-\[\#efede7\]:hover,
+html[data-theme] .hover\:bg-\[\#f4f2ec\]:hover,
+html[data-theme] .hover\:bg-slate-100:hover,
+html[data-theme] .hover\:bg-white\/70:hover {
+  background-color: var(--zy-hover) !important;
+}
+
+/* --- 边框与分割线层级 --- */
+html[data-theme] .border-\[\#e2e6ee\],
+html[data-theme] .border-\[\#dce3ee\],
+html[data-theme] .border-\[\#e2e8f0\],
+html[data-theme] .border-\[\#e3e8f0\],
+html[data-theme] .border-\[\#e5e9f0\],
+html[data-theme] .border-\[\#e4e8f0\],
+html[data-theme] .border-\[\#e8ebf0\],
+html[data-theme] .border-\[\#e8edf5\],
+html[data-theme] .border-\[\#e9edf4\],
+html[data-theme] .border-\[\#dfe5f0\],
+html[data-theme] .border-\[\#dfe6f0\],
+html[data-theme] .border-\[\#dce3ef\],
+html[data-theme] .border-\[\#dce4f0\],
+html[data-theme] .border-\[\#dbe4f3\],
+html[data-theme] .border-\[\#edf1f7\],
+html[data-theme] .border-\[\#d6dde8\],
+html[data-theme] .border-\[\#dfdcd3\],
+html[data-theme] .border-\[\#dcd9d0\],
+html[data-theme] .border-\[\#e4e1d9\],
+html[data-theme] .border-\[\#e0ddd5\],
+html[data-theme] .border-\[\#e2dfd7\],
+html[data-theme] .border-\[\#eae7df\],
+html[data-theme] .border-slate-200,
+html[data-theme] .border-gray-200,
+html[data-theme] .border-zinc-200 {
+  border-color: var(--zy-border) !important;
+}
+
+html[data-theme] .border-\[\#eef2f6\],
+html[data-theme] .border-\[\#edf0f5\],
+html[data-theme] .border-slate-100 {
+  border-color: var(--zy-border-soft) !important;
+}
+
+html[data-theme] .border-\[\#cbd5e1\],
+html[data-theme] .border-slate-300,
+html[data-theme] .hover\:border-\[\#cbd5e1\]:hover,
+html[data-theme] .hover\:border-\[\#e2e6ee\]:hover {
+  border-color: var(--zy-border-strong) !important;
+}
+
+html[data-theme] .ring-\[\#cbd5e1\],
+html[data-theme] .ring-\[\#d5dce8\],
+html[data-theme] .ring-slate-200,
+html[data-theme] .ring-slate-200\/80 {
+  --tw-ring-color: var(--zy-border-strong) !important;
+}
+
+/* --- 文字层级 --- */
+html[data-theme] .text-\[\#0f172a\],
+html[data-theme] .text-\[\#1e293b\],
+html[data-theme] .text-\[\#1c1b18\],
+html[data-theme] .text-\[\#2c2a26\],
+html[data-theme] .text-slate-900,
+html[data-theme] .text-slate-800,
+html[data-theme] .text-gray-900,
+html[data-theme] .hover\:text-\[\#0f172a\]:hover {
+  color: var(--zy-text) !important;
+}
+
+html[data-theme] .text-\[\#334155\],
+html[data-theme] .text-\[\#475569\],
+html[data-theme] .text-\[\#3b3934\],
+html[data-theme] .text-\[\#4c4a43\],
+html[data-theme] .text-\[\#55524a\],
+html[data-theme] .text-slate-700,
+html[data-theme] .text-slate-600,
+html[data-theme] .hover\:text-\[\#334155\]:hover {
+  color: var(--zy-text-body) !important;
+}
+
+html[data-theme] .text-\[\#64748b\],
+html[data-theme] .text-\[\#7a776e\],
+html[data-theme] .text-\[\#6b6860\],
+html[data-theme] .text-\[\#5c5951\],
+html[data-theme] .text-slate-500,
+html[data-theme] .text-gray-500 {
+  color: var(--zy-text-secondary) !important;
+}
+
+html[data-theme] .text-\[\#94a3b8\],
+html[data-theme] .text-\[\#8a867c\],
+html[data-theme] .text-\[\#cbd5e1\],
+html[data-theme] .text-slate-400,
+html[data-theme] .text-gray-400 {
+  color: var(--zy-text-muted) !important;
+}
+
+/* --- 主按钮（原深黑按钮：浅色主题用深墨配白字，暗色主题自动高对比反色） --- */
+html[data-theme] .bg-\[\#111827\],
+html[data-theme] .bg-\[\#0f172a\],
+html[data-theme] .bg-\[\#1c1b18\] {
+  background-color: var(--zy-btn-dark) !important;
+  color: var(--zy-btn-dark-text) !important;
+}
+
+html[data-theme] .bg-\[\#111827\] .text-white,
+html[data-theme] .bg-\[\#0f172a\] .text-white,
+html[data-theme] .bg-\[\#1c1b18\] .text-white,
+html[data-theme] .bg-\[\#111827\] svg,
+html[data-theme] .bg-\[\#0f172a\] svg,
+html[data-theme] .bg-\[\#1c1b18\] svg {
+  color: var(--zy-btn-dark-text) !important;
+}
+
+html[data-theme] .hover\:bg-\[\#1e293b\]:hover,
+html[data-theme] .hover\:bg-\[\#0f172a\]:hover {
+  background-color: var(--zy-btn-dark-hover) !important;
+}
+
+html[data-theme] .border-\[\#0f172a\],
+html[data-theme] .border-\[\#111827\],
+html[data-theme] .border-\[\#1c1b18\],
+html[data-theme] .hover\:border-\[\#0f172a\]:hover,
+html[data-theme] .focus\:border-\[\#0f172a\]:focus {
+  border-color: var(--zy-btn-dark) !important;
+}
+
+html[data-theme] .hover\:text-\[\#1c1b18\]:hover {
+  color: var(--zy-text) !important;
+}
+
+/* --- 品牌强调色（统一映射所有冷蓝 / 靛蓝主色到当前主题原厂 Accent） --- */
+html[data-theme] .bg-\[\#2563eb\],
+html[data-theme] .bg-blue-600,
+html[data-theme] .bg-blue-500 {
+  background-color: var(--zy-accent) !important;
+  color: var(--zy-accent-contrast) !important;
+}
+
+html[data-theme] .bg-\[\#2563eb\] svg,
+html[data-theme] .bg-blue-600 svg {
+  color: var(--zy-accent-contrast) !important;
+}
+
+html[data-theme] .hover\:bg-\[\#2563eb\]:hover,
+html[data-theme] .hover\:bg-\[\#1d4ed8\]:hover,
+html[data-theme] .hover\:bg-blue-700:hover,
+html[data-theme] .hover\:bg-blue-600:hover {
+  background-color: var(--zy-accent-hover) !important;
+  color: var(--zy-accent-contrast) !important;
+}
+
+html[data-theme] .text-\[\#2563eb\],
+html[data-theme] .text-\[\#1d4ed8\],
+html[data-theme] .text-\[\#4338ca\],
+html[data-theme] .text-blue-600,
+html[data-theme] .text-blue-700,
+html[data-theme] .text-blue-500,
+html[data-theme] .text-indigo-600,
+html[data-theme] .text-indigo-700,
+html[data-theme] .text-indigo-500,
+html[data-theme] .hover\:text-\[\#2563eb\]:hover,
+html[data-theme] .hover\:text-\[\#1d4ed8\]:hover {
+  color: var(--zy-accent) !important;
+}
+
+html[data-theme] .bg-blue-50,
+html[data-theme] .bg-\[\#eff6ff\],
+html[data-theme] .bg-\[\#eef2ff\],
+html[data-theme] .bg-\[\#dbeafe\],
+html[data-theme] .bg-indigo-50,
+html[data-theme] .bg-blue-100,
+html[data-theme] .bg-indigo-100,
+html[data-theme] .hover\:bg-blue-50:hover,
+html[data-theme] .hover\:bg-\[\#eff6ff\]:hover {
+  background-color: var(--zy-accent-soft) !important;
+}
+
+html[data-theme] .bg-blue-50\/85,
+html[data-theme] .bg-blue-50\/75,
+html[data-theme] .bg-blue-50\/70,
+html[data-theme] .bg-blue-50\/50,
+html[data-theme] .bg-blue-50\/45,
+html[data-theme] .bg-blue-50\/40,
+html[data-theme] .hover\:bg-blue-50\/40:hover {
+  background-color: var(--zy-accent-soft-50) !important;
+}
+
+html[data-theme] .hover\:bg-blue-100:hover,
+html[data-theme] .hover\:bg-blue-100\/80:hover,
+html[data-theme] .hover\:bg-\[\#dbeafe\]:hover {
+  background-color: var(--zy-accent-soft-hover) !important;
+}
+
+html[data-theme] .border-blue-200,
+html[data-theme] .border-blue-200\/90,
+html[data-theme] .border-blue-200\/80,
+html[data-theme] .border-blue-200\/70,
+html[data-theme] .border-blue-100,
+html[data-theme] .border-blue-300,
+html[data-theme] .border-\[\#bfdbfe\],
+html[data-theme] .border-\[\#dbeafe\],
+html[data-theme] .border-\[\#dce4ff\],
+html[data-theme] .border-indigo-200,
+html[data-theme] .border-indigo-300,
+html[data-theme] .hover\:border-\[\#93c5fd\]:hover {
+  border-color: var(--zy-accent-border) !important;
+}
+
+html[data-theme] .border-\[\#2563eb\],
+html[data-theme] .border-blue-500,
+html[data-theme] .border-blue-600,
+html[data-theme] .hover\:border-\[\#2563eb\]:hover,
+html[data-theme] .focus\:border-\[\#2563eb\]:focus {
+  border-color: var(--zy-accent) !important;
+}
+
+html[data-theme] .ring-blue-200,
+html[data-theme] .ring-blue-200\/80,
+html[data-theme] .ring-blue-200\/70,
+html[data-theme] .ring-blue-100,
+html[data-theme] .ring-indigo-100,
+html[data-theme] .ring-\[\#2563eb\]\/20,
+html[data-theme] .ring-\[\#2563eb\]\/15 {
+  --tw-ring-color: var(--zy-accent-ring) !important;
+}
+
+html[data-theme] .from-\[\#2563eb\],
+html[data-theme] .from-\[\#3b82f6\],
+html[data-theme] .from-\[\#4f46e5\] {
+  --tw-gradient-from: var(--zy-grad-from) !important;
+}
+
+html[data-theme] .to-\[\#4f46e5\],
+html[data-theme] .to-\[\#3b82f6\],
+html[data-theme] .to-\[\#1d4ed8\],
+html[data-theme] .to-\[\#6366f1\] {
+  --tw-gradient-to: var(--zy-grad-to) !important;
+}
+
+html[data-theme] .from-\[\#ffffff\] {
+  --tw-gradient-from: var(--zy-surface) !important;
+}
+
+html[data-theme] .from-\[\#fafbfd\],
+html[data-theme] .from-\[\#eef2f6\],
+html[data-theme] .from-\[\#f8fbff\],
+html[data-theme] .from-\[\#f0f7ff\] {
+  --tw-gradient-from: var(--zy-subtle) !important;
+}
+
+html[data-theme] .to-\[\#f8fafc\],
+html[data-theme] .to-\[\#f1f4f9\],
+html[data-theme] .to-\[\#f1f5f9\],
+html[data-theme] .to-\[\#eef4fc\],
+html[data-theme] .to-\[\#e2e8f0\],
+html[data-theme] .to-\[\#e0f2fe\] {
+  --tw-gradient-to: var(--zy-muted) !important;
+}
+
+html[data-theme] .via-white {
+  --tw-gradient-via: var(--zy-surface) !important;
+}
+
+html[data-theme-mode="dark"] .bg-\[\#fef2f2\],
+html[data-theme-mode="dark"] .hover\:bg-\[\#fef2f2\]:hover {
+  background-color: rgba(239, 68, 68, 0.16) !important;
+}
+
+html[data-theme] .hover\:border-\[\#bfdbfe\]:hover {
+  border-color: var(--zy-accent-border) !important;
+}
+
+/* --- 全部 3 套深色主题共享：语义状态徽章、阴影与输入框暗房适配 --- */
+html[data-theme-mode="dark"] .border-white\/80,
+html[data-theme-mode="dark"] .border-white\/70 {
+  border-color: var(--zy-border) !important;
+}
+
+html[data-theme-mode="dark"] .ring-white {
+  --tw-ring-color: var(--zy-surface) !important;
+}
+
+html[data-theme-mode="dark"] .bg-amber-50,
+html[data-theme-mode="dark"] .bg-orange-50 {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+}
+html[data-theme-mode="dark"] .text-amber-700,
+html[data-theme-mode="dark"] .text-amber-800,
+html[data-theme-mode="dark"] .text-orange-700,
+html[data-theme-mode="dark"] .text-\[\#ea580c\] {
+  color: #fbbf24 !important;
+}
+html[data-theme-mode="dark"] .border-amber-200,
+html[data-theme-mode="dark"] .border-orange-200 {
+  border-color: rgba(245, 158, 11, 0.34) !important;
+}
+
+html[data-theme-mode="dark"] .bg-emerald-50,
+html[data-theme-mode="dark"] .bg-emerald-50\/70,
+html[data-theme-mode="dark"] .bg-green-50 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+}
+html[data-theme-mode="dark"] .text-emerald-700,
+html[data-theme-mode="dark"] .text-emerald-800,
+html[data-theme-mode="dark"] .text-emerald-900,
+html[data-theme-mode="dark"] .text-\[\#059669\] {
+  color: #34d399 !important;
+}
+html[data-theme-mode="dark"] .border-emerald-200,
+html[data-theme-mode="dark"] .border-emerald-200\/80,
+html[data-theme-mode="dark"] .border-green-200 {
+  border-color: rgba(16, 185, 129, 0.34) !important;
+}
+
+html[data-theme-mode="dark"] .bg-rose-50,
+html[data-theme-mode="dark"] .bg-red-50,
+html[data-theme-mode="dark"] .hover\:bg-rose-50:hover {
+  background-color: rgba(244, 63, 94, 0.15) !important;
+}
+html[data-theme-mode="dark"] .text-rose-600,
+html[data-theme-mode="dark"] .text-rose-700,
+html[data-theme-mode="dark"] .text-red-600 {
+  color: #fb7185 !important;
+}
+html[data-theme-mode="dark"] .border-rose-200,
+html[data-theme-mode="dark"] .border-red-200 {
+  border-color: rgba(244, 63, 94, 0.34) !important;
+}
+
+html[data-theme-mode="dark"] .bg-violet-50,
+html[data-theme-mode="dark"] .bg-purple-50 {
+  background-color: rgba(139, 92, 246, 0.16) !important;
+}
+html[data-theme-mode="dark"] .text-violet-700,
+html[data-theme-mode="dark"] .text-purple-700 {
+  color: #c4b5fd !important;
+}
+html[data-theme-mode="dark"] .border-violet-200,
+html[data-theme-mode="dark"] .border-purple-200 {
+  border-color: rgba(139, 92, 246, 0.36) !important;
+}
+
+html[data-theme-mode="dark"] .bg-sky-50,
+html[data-theme-mode="dark"] .bg-cyan-50 {
+  background-color: rgba(56, 189, 248, 0.14) !important;
+}
+html[data-theme-mode="dark"] .text-sky-600,
+html[data-theme-mode="dark"] .text-sky-700,
+html[data-theme-mode="dark"] .text-\[\#0284c7\] {
+  color: #38bdf8 !important;
+}
+
+html[data-theme-mode="dark"] input,
+html[data-theme-mode="dark"] textarea,
+html[data-theme-mode="dark"] select {
+  color: var(--zy-text);
+}
+html[data-theme-mode="dark"] input::placeholder,
+html[data-theme-mode="dark"] textarea::placeholder {
+  color: var(--zy-text-muted);
+}
+
+/* ============================================================================
+   画布交互与动画系统
+   ============================================================================ */
+
+/* LibTV 尾淡头亮渐进彗星流光动画 */
+@keyframes zy-comet-flow {
+  from {
+    stroke-dashoffset: 210;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.zy-comet-animate {
+  animation: zy-comet-flow 2.1s linear infinite;
+}
+
+/* 框选模式箭头 & 中键拖拽抓手 */
+.canvas-mode-select .react-flow__pane,
+.canvas-mode-select .react-flow__pane::before,
+.canvas-mode-select .react-flow__pane.draggable::before,
+.canvas-mode-select .react-flow__pane.selection::before {
+  cursor: default !important;
+}
+
+body.zy-middle-panning,
+body.zy-middle-panning *,
+.canvas-middle-panning,
+.canvas-middle-panning *,
+.canvas-mode-select.canvas-middle-panning .react-flow__pane,
+.canvas-mode-select.canvas-middle-panning .react-flow__pane::before,
+.canvas-mode-select.canvas-middle-panning .react-flow__pane.draggable::before,
+.canvas-mode-select.canvas-middle-panning .react-flow__pane.selection::before,
+.canvas-mode-select.canvas-middle-panning .react-flow__pane.dragging::before,
+.canvas-mode-select.canvas-middle-panning .react-flow__node {
+  cursor: grabbing !important;
+}
+
+/* 连线悬停与拖动预览 */
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: var(--zy-accent) !important;
+}
+
+.react-flow__connection-path {
+  stroke: var(--zy-accent) !important;
+  stroke-width: 2px !important;
+  stroke-dasharray: 6 5;
+  stroke-linecap: round;
+}
+
+@keyframes zy-dash-march {
+  from {
+    stroke-dashoffset: 22;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.zy-dash-march {
+  animation: zy-dash-march 0.9s linear infinite;
+}
+
+/* 视频生成中：双层液态波浪 */
+@keyframes zy-liquid-wave-a {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes zy-liquid-wave-b {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.zy-wave-front {
+  animation: zy-liquid-wave-a 3.2s linear infinite;
+}
+
+.zy-wave-back {
+  animation: zy-liquid-wave-b 4.8s linear infinite;
+}
+
+/* 清晰醒目、绝不模糊节点的 2px 框选虚线框 */
+.react-flow__selection {
+  background: var(--zy-selection-bg) !important;
+  border: 2px dashed var(--zy-selection-border) !important;
+  border-radius: 14px !important;
+}
+
+.react-flow__nodesselection-rect {
+  background: var(--zy-selection-bg) !important;
+  border: 2px dashed var(--zy-selection-border) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25) inset !important;
+}
+
+/* 无边框商业窗口标题栏拖拽与菜单动效 */
+.zy-titlebar-drag {
+  -webkit-app-region: drag;
+  user-select: none;
+}
+
+.zy-titlebar-nodrag {
+  -webkit-app-region: no-drag;
+}
+
+@keyframes zy-menu-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-5px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.zy-menu-drop {
+  animation: zy-menu-drop 0.14s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes zy-palette-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.zy-palette-in {
+  animation: zy-palette-in 0.16s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* 模型额度看板 · 商业级工业仪表刷新动画 */
+@keyframes zy-quota-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-24deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.95;
+  }
+  82% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateX(360%) skewX(-24deg);
+    opacity: 0;
+  }
+}
+
+.zy-quota-sweep-beam {
+  position: absolute;
+  inset: -2px 0;
+  width: 34%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.78) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: zy-quota-sweep 0.95s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes zy-quota-wave {
+  0%,
+  100% {
+    transform: scaleY(1);
+    filter: brightness(1);
+  }
+  45% {
+    transform: scaleY(0.62);
+    filter: brightness(1.18);
+  }
+}
+
+.zy-quota-seg-scanning {
+  transform-origin: center bottom;
+  animation: zy-quota-wave 0.72s ease-in-out infinite;
+}
+
+@keyframes zy-quota-charge {
+  0% {
+    transform: scaleY(0.32) scaleX(0.76);
+    opacity: 0.35;
+    filter: brightness(1.38);
+  }
+  58% {
+    transform: scaleY(1.14) scaleX(1.03);
+    opacity: 1;
+    filter: brightness(1.16);
+  }
+  100% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 1;
+    filter: brightness(1);
+  }
+}
+
+.zy-quota-seg-charging {
+  transform-origin: center bottom;
+  animation: zy-quota-charge 0.44s cubic-bezier(0.22, 1.28, 0.36, 1) both;
+}
+
+@keyframes zy-dial-scan-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.zy-dial-scanning {
+  transform-origin: 32px 32px;
+  animation: zy-dial-scan-spin 1.8s linear infinite;
+}
+
+@keyframes zy-num-settle {
+  0% {
+    opacity: 0.45;
+    transform: translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.zy-num-settle {
+  animation: zy-num-settle 0.36s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+html[data-theme=warm_light]{--zy-app:#f8f8f7;--zy-subtle:#f5f5f4;--zy-muted:#ececea;--zy-hover:#e9e9e6;--zy-border:#e3e3df;--zy-border-strong:#d7d7d2;--zy-border-soft:#eeeeeb;--zy-text:#20211f;--zy-text-body:#282926;--zy-text-secondary:#676963;--zy-text-muted:#858680;--zy-accent:#bd5734;--zy-accent-soft:#f6eae3;--zy-accent-border:#e5cabc;--zy-btn-dark:#252724}
+html[data-theme=warm_light]{--zy-grad-from:#da7855;--zy-grad-to:#bf5936;--zy-dot-bg:#f6f6f5;--zy-dot-color:#ddddda}

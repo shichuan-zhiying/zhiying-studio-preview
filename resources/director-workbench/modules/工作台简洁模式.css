@@ -1,0 +1,14 @@
+#directorStudio .studio-more{position:relative;margin-left:auto;min-width:85px}
+#directorStudio .studio-more summary{cursor:pointer;padding:8px;border:1px solid #526576;border-radius:8px}
+#directorStudio .studio-more>div{position:absolute;right:0;top:42px;z-index:30;display:grid;gap:6px;padding:12px;width:240px;max-height:65vh;overflow:auto;background:#132330;box-shadow:0 12px 32px #0009;border:1px solid #526576;border-radius:10px}
+#directorStudio .studio-more:not([open])>div{display:none}
+#directorStudio.studio-simple .ds-record-toolbar{display:none}
+#directorStudio.studio-simple .ds-panel>header small{display:none}
+#directorStudio.studio-simple .ds-overlay #dsActorHud{display:none}
+#directorStudio.studio-simple .ds-top{gap:8px}
+.space-workspace>header nav{display:flex;gap:6px;flex-wrap:wrap}
+.space-workspace>header nav button{padding:9px 12px}
+.space-workspace>header .space-extra{margin-top:8px}
+.space-workspace>header .space-extra summary{cursor:pointer;padding:8px;color:#acd1df}
+.space-workspace>header .space-extra nav{padding:8px}
+@media(max-width:600px){#directorStudio .studio-more>div{position:fixed;right:8px;top:100px}.space-workspace>header nav button{flex:1 1 120px}}

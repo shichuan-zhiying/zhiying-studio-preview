@@ -1,0 +1,209 @@
+.zs-sheet.zprint {
+  width: min(1180px, 95vw);
+  max-width: none;
+  max-height: 94vh;
+  overflow: hidden;
+}
+.zprint-body {
+  height: min(870px, 92vh);
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  color: var(--zy-text);
+}
+.zprint-body header,
+.zprint-body nav,
+.zprint-body footer {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  gap: 12px;
+}
+.zprint-body header {
+  height: 60px;
+  border-bottom: 1px solid var(--zy-border);
+  padding-right: 72px;
+}
+.zprint-body h2 {
+  font-size: 16px;
+  font-weight: 610;
+  white-space: nowrap;
+}
+.zprint-body header span {
+  color: var(--zy-text-secondary);
+  padding-left: 14px;
+  border-left: 1px solid var(--zy-border);
+  line-height: 1.3;
+  font-size: 13px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.zprint-body nav {
+  padding-block: 12px;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.zprint-body nav div[role='group'] {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  background: var(--zy-app);
+  border: 1px solid var(--zy-border);
+  border-radius: 11px;
+  margin-right: auto;
+}
+.zprint-body nav div[role='group'] button {
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  height: 30px;
+  padding: 0 12px;
+  gap: 8px;
+  color: var(--zy-text-secondary);
+  font-weight: 480;
+}
+.zprint-body nav div[role='group'] button span {
+  font-size: 11px;
+  opacity: 0.76;
+  font-variant-numeric: tabular-nums;
+}
+.zprint-body nav div[role='group'] button:is(:hover, [aria-pressed='true']) {
+  color: var(--zy-text);
+  background: var(--zy-hover);
+}
+.zprint-body nav div[role='group'] button[aria-pressed='true'] {
+  box-shadow: 0 1px 2px #0001;
+}
+.zprint-body label {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  gap: 7px;
+  color: var(--zy-text-secondary);
+  cursor: pointer;
+}
+.zprint-body label input {
+  accent-color: var(--zy-accent);
+  width: 15px;
+  height: 15px;
+}
+.zprint-tones {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-left: 1px solid var(--zy-border);
+  padding-left: 15px;
+  margin-left: 8px;
+}
+.zprint-tones button {
+  background: none;
+  display: grid;
+  place-items: center;
+  border: 1.6px solid transparent;
+  width: 25px;
+  height: 25px;
+  border-radius: 100%;
+  padding: 2px;
+}
+.zprint-tones i {
+  background: #101115;
+  border: 1px solid #7778;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 100%;
+}
+.zprint-tones button:last-child i {
+  background: #fafaf7;
+}
+.zprint-tones button[aria-pressed='true'] {
+  border-color: var(--zy-accent);
+}
+.zprint-viewport {
+  position: relative;
+  min-height: 0;
+  margin: 0 22px;
+  background: color-mix(in srgb, var(--zy-app) 94%, var(--zy-text));
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 1px var(--zy-border);
+  overflow: auto;
+  display: grid;
+  place-items: center;
+}
+.zprint-viewport [role='status'] {
+  display: flex;
+  position: absolute;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--zy-text-secondary);
+}
+.zprint-view {
+  position: absolute;
+  inset: 20px;
+  display: grid;
+  place-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+}
+.zprint-view canvas {
+  object-fit: contain;
+  max-height: 100%;
+  max-width: 100%;
+  display: block;
+  box-shadow: 0 4px 16px #0002;
+  cursor: zoom-in;
+}
+.zprint-viewport[data-large='true'] .zprint-view {
+  position: static;
+  display: block;
+  padding: 16px;
+}
+.zprint-viewport[data-large='true'] {
+  display: block;
+}
+.zprint-viewport[data-large='true'] canvas {
+  max-width: unset;
+  max-height: unset;
+  cursor: zoom-out;
+}
+.zprint-body footer {
+  gap: 10px;
+  padding-block: 16px;
+  min-height: 76px;
+}
+.zprint-body footer > div {
+  display: grid;
+  gap: 3px;
+  margin-right: auto;
+  font-size: 13px;
+}
+.zprint-body footer strong {
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+.zprint-body footer span {
+  font-size: 12px;
+  color: var(--zy-text-secondary);
+}
+.zprint-body footer span[data-warning='true'] {
+  color: var(--zy-accent);
+}
+.zprint-body footer button {
+  flex-shrink: 0;
+}
+@media (max-width: 880px) {
+  .zprint-body nav div[role='group'] button {
+    padding: 0 8px;
+    gap: 5px;
+  }
+  .zprint-body nav div[role='group'] button span {
+    display: none;
+  }
+  .zprint-body nav {
+    padding: 9px 15px;
+  }
+  .zprint-body header {
+    height: 52px;
+  }
+}

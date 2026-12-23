@@ -1,0 +1,14 @@
+/* Focused website mode reuses the canvas runtime while presenting one production flow. */
+body.focused-studio .landing,body.focused-studio .side,body.focused-studio .topbar{display:none!important}
+body.focused-studio .app,body.focused-studio .app.app-hidden{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;height:100dvh!important}
+body.focused-studio .main{grid-column:1!important;grid-row:1!important}
+.focused-bar{display:none}
+body.focused-studio .focused-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;flex:none;min-height:68px;padding:10px clamp(14px,3vw,38px);background:#0b1420;border-bottom:1px solid #253b50;color:#eef7ff;font:13px system-ui,"Microsoft YaHei",sans-serif}
+.focused-brand strong{display:block;font-size:17px}.focused-brand small{display:block;color:#90a9bd;margin-top:3px}
+.focused-nav{display:flex;gap:7px;flex-wrap:wrap}.focused-nav button{cursor:pointer;color:#d4e4f2;background:#15283a;border:1px solid #31516a;border-radius:8px;padding:8px 12px;font:inherit}.focused-nav button:hover,.focused-nav button.on{background:#16516b;border-color:#59d3dc;color:#fff}.focused-nav button:focus-visible{outline:2px solid #76e9e5;outline-offset:2px}
+body.focused-studio #view-zyext{padding:18px clamp(12px,2.5vw,36px)!important}
+body.focused-studio #view-zyext:not(.shot-active)>.sec-h{display:none!important}
+body.focused-studio #view-zyext>#zyextTabs{margin:0 0 12px!important}
+body.focused-studio #view-zyext>#zyextHost{margin:0!important;padding:0!important;background:transparent!important;border:0!important;min-height:0!important}
+body.focused-studio #view-zyext.shot-active{padding:18px clamp(12px,2.5vw,36px)!important}
+@media(max-width:760px){body.focused-studio .focused-bar{align-items:flex-start}body.focused-studio .focused-nav{width:100%}body.focused-studio .focused-nav button{flex:1 1 42%;padding:9px 5px}body.focused-studio .focused-brand small{font-size:11px}}

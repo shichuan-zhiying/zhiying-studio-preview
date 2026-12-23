@@ -1,0 +1,11 @@
+/* Scene controls use the existing commit, keyframe and recording pipeline. */
+(function(){
+ window.ZYActionPanel={mount({host,current,state,commit,seek,play,status}){
+  const box=document.createElement('details');box.id='dsActionPanel';box.open=true;box.innerHTML='<summary>行动与脚步</summary><p>行走、跑步按脚步支撑和摆动周期预演；手工姿势可选择关闭步态。</p><label>行动<select id="dsGait"><option value="none">手工姿势 · 关闭步态</option><option value="walk">行走 · 交替支撑</option><option value="run">跑步 · 支撑与腾空</option></select></label><label>参考速度 / 米每秒<input id="dsGaitSpeed" type="number" min=".1" max="8" step=".1" value="3.2"></label><label>双步跨度 / 米<input id="dsGaitStride" type="number" min=".3" max="3" step=".05" value="2.1"></label><button id="dsGaitApply">应用到选中人物</button><button id="dsGaitPreview">播放行动</button><p id="dsGaitInfo" role="status">脚步跟随已有位移关键帧；没有位移时原地预演。</p>';
+  host.prepend(box);const $=id=>box.querySelector('#'+id);
+  function sync(){const a=current();if(!a)return;const m=a.motion||{mode:a.pose==='跑步'?'run':a.pose==='行走'?'walk':'none',speed:a.pose==='跑步'?3.2:1.2,stride:a.pose==='跑步'?2.1:1.15};$('dsGait').value=m.mode;$('dsGaitSpeed').value=m.speed;$('dsGaitStride').value=m.stride;const clip=state().takes?.find(t=>t.id===state().activeTake);$('dsGaitInfo').textContent=clip?.type==='procedural'?'当前使用持续行动片段，请在“持续行动与预演时长”调整方案与节奏。此处参数用于手工关键帧。':state().activeTake?'当前使用已录制片段；先在镜头页切换“手工关键帧”，再设置此处步态。':'脚步跟随已有位移关键帧；没有位移时原地预演。应用会更新选中人物各关键帧的行动设置。';}
+  $('dsGait').onchange=()=>{const run=$('dsGait').value==='run';$('dsGaitSpeed').value=run?3.2:1.2;$('dsGaitStride').value=run?2.1:1.15;};
+  $('dsGaitApply').onclick=()=>{try{const a=current();if(!a)throw Error('先选择人物');if(state().activeTake)throw Error('先切换到关键帧模式，再设置步态');a.motion=ZYHumanMotion.normalize({mode:$('dsGait').value,speed:+$('dsGaitSpeed').value,stride:+$('dsGaitStride').value});if(a.motion.mode!=='none'){a.pose=a.motion.mode==='run'?'跑步':'行走';a.joints={};}for(const f of state().frames||[]){const fa=f.actors?.find(v=>v.id===a.id);if(fa){fa.motion={...a.motion};if(a.motion.mode!=='none'){fa.pose=a.pose;fa.joints={};}}}commit();seek(0);sync();status('行动已设置；播放查看，或在创作助手使用“跑步追逐分镜”。');}catch(e){status(e.message);}};
+  $('dsGaitPreview').onclick=play;sync();return{sync,box};
+ }};
+})();

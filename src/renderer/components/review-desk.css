@@ -1,0 +1,387 @@
+.review-badge {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1px 5px;
+  min-width: 17px;
+  height: 17px;
+  color: var(--zy-accent);
+  background: var(--zy-accent-soft);
+  border-radius: 6px;
+  font:
+    600 11px/1 'Segoe UI',
+    sans-serif;
+}
+dialog.review-desk {
+  --rd-line: color-mix(in srgb, var(--zy-text) 10%, transparent);
+  --rd-base: color-mix(in srgb, var(--zy-surface) 35%, var(--zy-subtle));
+  --rd-positive: var(--zs-positive, #247854);
+  width: min(750px, 94vw);
+  margin: auto;
+  max-height: 92vh;
+  max-width: none;
+  padding: 0;
+  overflow: hidden;
+  color: var(--zy-text);
+  background: var(--zy-surface);
+  border: 1px solid var(--rd-line);
+  border-radius: 19px;
+  box-shadow: var(--zs-shadow-high);
+  font-size: 13px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+  -webkit-app-region: no-drag;
+}
+.review-desk::backdrop {
+  background: #0f11155c;
+  backdrop-filter: blur(5px);
+}
+html[data-theme-mode='dark'] .review-desk::backdrop {
+  background: #06080d88;
+}
+.review-desk > section {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 0 22px;
+  height: min(658px, 87vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.review-desk > section:has(.rd-empty) {
+  height: min(490px, 87vh);
+}
+.review-desk .is-drag {
+  outline: 2px dashed var(--zy-accent);
+  outline-offset: -7px;
+}
+.review-desk
+  :is(header, footer, button, .rd-choice, .rd-row, .rd-line, .rd-confirm, .rd-tabs, .rd-finished, .rd-shot) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: none;
+  min-width: 0;
+}
+.review-desk header,
+.review-desk footer {
+  min-height: 60px;
+  margin: 0 -22px;
+  padding: 0 22px;
+}
+.review-desk header {
+  border-bottom: 1px solid var(--rd-line);
+}
+.review-desk header > svg {
+  color: var(--zy-accent);
+}
+.review-desk footer {
+  border-top: 1px solid var(--rd-line);
+}
+.review-desk button,
+.review-desk select {
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  color: var(--zy-text-body);
+  background: transparent;
+  font: inherit;
+  font-size: 12.5px;
+  line-height: 1.45;
+  border: 0;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.review-desk button:hover:not(:disabled) {
+  background: var(--zy-hover);
+}
+.review-desk button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.review-desk header h2,
+.review-desk .rd-line p,
+.review-desk footer span,
+.review-desk .rd-confirm span,
+.review-desk .rd-id {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.review-desk h2 {
+  font-size: 16px;
+  font-weight: 650;
+}
+.review-desk :is(.rd-choice span, .rd-row span, footer span, .rd-finished) {
+  font-size: 12px;
+  color: var(--zy-text-secondary);
+}
+.review-desk :is(.rd-choice strong, .rd-choice select, .rd-import) {
+  border: 1px solid var(--rd-line);
+}
+.review-desk :is(.rd-choice strong, .rd-choice select) {
+  flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  padding: 8px 11px;
+  background: var(--rd-base);
+  border-radius: 9px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.review-desk .rd-choice {
+  gap: 13px;
+}
+.review-desk .rd-tabs {
+  gap: 4px;
+}
+.review-desk .rd-tabs button {
+  font-size: 12px;
+}
+.review-desk .rd-tabs button[aria-pressed='true'] {
+  background: var(--rd-base);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--rd-line);
+}
+.review-desk .rd-body {
+  min-height: 90px;
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding-right: 4px;
+  overscroll-behavior: contain;
+}
+.review-desk article {
+  padding: 11px 0;
+  border-top: 1px solid var(--rd-line);
+}
+.review-desk .cut-stills {
+  flex: none;
+  width: 74px;
+  height: 43px;
+  border-radius: 6px;
+}
+.review-desk .rd-row {
+  gap: 13px;
+}
+.review-desk .rd-row b,
+.review-desk .rd-shot b {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.review-desk .rd-row em {
+  font-style: normal;
+  color: var(--zy-text-secondary);
+  background: var(--rd-base);
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+.review-desk .rd-row em.ok {
+  color: var(--rd-positive);
+  background: color-mix(in srgb, var(--rd-positive) 10%, transparent);
+}
+.review-desk .rd-row em:is(.todo, .old),
+.review-desk .rd-alert {
+  color: color-mix(in srgb, var(--zy-accent) 70%, var(--zy-text));
+  background: var(--zy-accent-soft);
+}
+.review-desk .rd-line {
+  margin-top: 8px;
+  border-radius: 9px;
+  background: var(--rd-base);
+  padding: 7px 10px;
+  gap: 8px;
+}
+.review-desk [data-pin-focus] {
+  box-shadow: inset 0 0 0 1px var(--zy-accent-border);
+}
+.review-desk .rd-line.is-done p {
+  color: var(--zy-text-muted);
+  text-decoration: line-through;
+}
+.review-desk .rd-line button {
+  padding: 6px;
+  font-size: 12px;
+  gap: 4px;
+}
+.review-desk .rd-line .rd-at,
+.review-desk time {
+  color: color-mix(in srgb, var(--zy-accent) 75%, var(--zy-text));
+  font: 600 12px var(--cut-mono, 'Consolas', monospace);
+  background: var(--zy-accent-soft);
+  opacity: 1;
+}
+.review-desk .rd-line p {
+  white-space: pre-wrap;
+  line-height: 1.65;
+  padding: 0 5px;
+}
+.review-desk .rd-line .rd-resolve {
+  color: var(--zy-text-secondary);
+}
+.review-desk .rd-line .rd-resolve:hover {
+  color: var(--rd-positive);
+}
+.review-desk button.rd-main {
+  background: var(--zy-btn-dark);
+  color: var(--zy-btn-dark-text);
+  font-weight: 600;
+  padding: 8px 14px;
+}
+.review-desk .rd-main:enabled:hover {
+  background: var(--zy-btn-dark-hover);
+}
+.review-desk .rd-empty {
+  margin: auto;
+  padding: 13px 0 26px;
+  text-align: center;
+  line-height: 1.9;
+}
+.review-desk .rd-empty > div {
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: var(--zy-accent);
+  background: var(--zy-accent-soft);
+  width: 52px;
+  height: 52px;
+  margin: 0 auto;
+}
+.review-desk .rd-empty h3 {
+  font-size: 19px;
+  font-weight: 650;
+  margin: 13px 0 4px;
+  text-align: center;
+}
+.review-desk .rd-empty p {
+  color: var(--zy-text-secondary);
+  margin: 5px 0;
+}
+.review-desk .rd-empty ol {
+  margin: 19px auto;
+  text-align: left;
+  list-style: decimal;
+  background: var(--rd-base);
+  color: var(--zy-text-body);
+  border-radius: 12px;
+  padding: 13px 27px 13px 42px;
+}
+.review-desk .rd-empty li {
+  padding-left: 5px;
+  line-height: 2.2;
+}
+.review-desk .rd-empty li::marker {
+  color: var(--zy-text-secondary);
+  font-size: 12px;
+}
+.review-desk .rd-empty button {
+  margin: 21px auto 0;
+}
+.review-desk .rd-alert,
+.review-desk .rd-confirm {
+  flex: none;
+  font-size: 12px;
+  border-radius: 9px;
+  padding: 9px 12px;
+}
+.review-desk .rd-confirm {
+  background: var(--rd-base);
+}
+.review-desk .rd-finished {
+  justify-content: center;
+  padding: 24px;
+  gap: 10px;
+}
+.review-desk.rd-composer {
+  width: min(480px, 94vw);
+}
+.rd-composer > section {
+  height: auto;
+  max-height: 90vh;
+  gap: 16px;
+}
+.rd-composer .rd-shot {
+  gap: 13px;
+  padding-top: 2px;
+}
+.rd-composer .rd-shot .cut-stills {
+  width: 96px;
+  height: 54px;
+}
+.rd-composer .rd-shot > div {
+  min-width: 0;
+}
+.rd-composer .rd-shot > div > span {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--zy-text-secondary);
+  font-size: 12px;
+}
+.rd-composer time {
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+.rd-edit {
+  position: relative;
+}
+.rd-edit textarea {
+  display: block;
+  resize: vertical;
+  width: 100%;
+  min-height: 110px;
+  max-height: 38vh;
+  padding: 11px 13px 23px;
+  border: 1px solid var(--rd-line);
+  border-radius: 10px;
+  color: var(--zy-text);
+  background: var(--rd-base);
+  line-height: 1.68;
+  user-select: text;
+}
+.rd-edit small {
+  position: absolute;
+  bottom: 6px;
+  right: 14px;
+  color: var(--zy-text-muted);
+  font-size: 11px;
+}
+@media (max-width: 650px) {
+  .review-desk .rd-choice span,
+  .review-desk .rd-row > .cut-stills {
+    display: none;
+  }
+  .review-desk > section {
+    gap: 8px;
+    padding-inline: 14px;
+  }
+  .review-desk header,
+  .review-desk footer {
+    margin-inline: -14px;
+    padding-inline: 14px;
+    gap: 3px;
+  }
+  .review-desk .rd-line {
+    flex-wrap: wrap;
+  }
+  .review-desk .rd-line p {
+    flex-basis: 50%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .review-desk[open] {
+    animation: rd-appear 0.16s var(--zs-ease);
+  }
+  @keyframes rd-appear {
+    from {
+      opacity: 0.2;
+      transform: translateY(6px) scale(0.99);
+    }
+  }
+}

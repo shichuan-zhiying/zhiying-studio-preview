@@ -1,0 +1,104 @@
+{
+  "name": "zhiying-studio-preview",
+  "productName": "智影画布工作室 0.2 预览版",
+  "version": "0.2.0-beta.4",
+  "description": "智影画布工作室 | 漫剧创作、分镜与素材交付",
+  "private": true,
+  "allowScripts": {
+    "electron": true,
+    "esbuild": true
+  },
+  "main": "dist-electron/main/index.cjs",
+  "scripts": {
+    "dev:renderer": "vite",
+    "build:main": "node scripts/build-electron.mjs",
+    "build:renderer": "vite build",
+    "build": "npm run build:main && npm run build:renderer",
+    "dist:win": "npm run build && npm run notice && electron-builder --win nsis",
+    "start": "npm run build && electron .",
+    "typecheck": "tsc --noEmit",
+    "check:desktop": "npm run build && node scripts/verify-desktop.mjs",
+    "test": "vitest run",
+    "notice": "node scripts/licenses.mjs"
+  },
+  "build": {
+    "appId": "com.zhiying.studio.preview02",
+    "productName": "智影画布工作室 0.2 预览版",
+    "copyright": "Copyright © 2026 Zhiying Studio",
+    "directories": {
+      "output": "release"
+    },
+    "asar": true,
+    "files": [
+      "dist-electron/**/*",
+      "dist-renderer/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/assets",
+        "to": "assets"
+      },
+      {
+        "from": "resources/skills-builtin",
+        "to": "skills-builtin"
+      },
+      {
+        "from": "resources/director-workbench",
+        "to": "director-workbench"
+      },
+      {
+        "from": "resources/drama-workbench-engine",
+        "to": "drama-workbench-engine"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "resources/assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "智影画布工作室 0.2 预览版",
+      "installerIcon": "resources/assets/icon.ico",
+      "uninstallerIcon": "resources/assets/icon.ico",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": false,
+      "guid": "87e4ae4b-7aff-4343-a378-48c6f85d67a5"
+    },
+    "artifactName": "Zhiying-Studio-0.2.0-beta.4-Setup.exe",
+    "electronDist": "node_modules/electron/dist"
+  },
+  "dependencies": {
+    "@xyflow/react": "^13.1.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/node": "^22.15.21",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.0",
+    "electron": "45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.25.4",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  },
+  "author": "智影画布"
+}

@@ -1,0 +1,46 @@
+/* Product-owned editorial system: quiet shell, clear stage, intentional focus. */
+body.focused-studio{--quality-bg:#0c1016;--quality-surface:#151b24;--quality-line:#303a49;--quality-text:#f1f5f6;--quality-muted:#a9b6c2;--quality-accent:#a7ece4;background:var(--quality-bg)!important;color:var(--quality-text)}
+body.focused-studio .main{background:var(--quality-bg)!important}
+body.focused-studio .focused-bar{min-height:62px!important;padding:8px clamp(16px,3vw,42px)!important;background:rgba(12,16,22,.96)!important;border-bottom:1px solid var(--quality-line)!important;color:var(--quality-text)!important;box-shadow:none!important;backdrop-filter:blur(20px)}
+body.focused-studio .focused-brand{gap:11px;min-width:164px}
+body.focused-studio .focused-logo{width:39px;height:39px;border-radius:11px;background:linear-gradient(135deg,#243841,#172028);border:1px solid #5a7d83;color:#c6fff5;font-size:18px;box-shadow:inset 0 1px #ffffff28}
+body.focused-studio .focused-brand strong{font-size:16px!important;letter-spacing:.035em}
+body.focused-studio .focused-brand small{color:#99a9b6!important;letter-spacing:.08em}
+body.focused-studio .focused-nav{align-items:center;gap:2px}
+body.focused-studio .focused-nav button{min-height:40px;padding:9px 13px!important;border-radius:8px!important;color:#aab7c4!important;background:transparent!important;border:1px solid transparent!important;font-size:12px;font-weight:560;transition:color .18s,background .18s,box-shadow .18s}
+body.focused-studio .focused-nav button:hover{color:#f5fbfc!important;background:#222d39!important}
+body.focused-studio .focused-nav button[aria-current=page]{color:#e8fffb!important;background:#1a3035!important;border-color:#577a80!important;box-shadow:inset 0 -2px var(--quality-accent)!important}
+body.focused-studio .focused-utility{display:flex;align-items:center;gap:6px;margin-left:auto}
+body.focused-studio .focused-system{min-height:36px;padding:7px 11px;background:#19222c!important;color:#dae4e8!important;border:1px solid #394b58!important;border-radius:8px;font-size:12px}
+body.focused-studio .focused-system:hover{border-color:#8ad4cf!important;background:#24343c!important}
+body.focused-studio .focused-context{padding:13px clamp(16px,3vw,42px) 0!important;background:linear-gradient(110deg,#121820,#171d25 55%,#142126)!important;color:var(--quality-text)!important;border-bottom:1px solid #2c3744!important}
+body.focused-studio .focused-context-head{gap:14px}
+body.focused-studio .focused-context small{color:#8fe3d9!important;letter-spacing:.17em}
+body.focused-studio .focused-context h1{font-size:clamp(21px,2vw,29px);line-height:1.13;margin:2px 0 4px;letter-spacing:-.035em}
+body.focused-studio .focused-context p{color:#adbac6!important;font-size:12px;line-height:1.45}
+body.focused-studio .focused-shot{align-items:center}
+body.focused-studio .focused-shot label{color:#a7b4c2;gap:3px}
+body.focused-studio .focused-shot select{background:#1d2833!important;color:#e8f2f4!important;border:1px solid #455769!important;min-height:36px;max-width:250px}
+body.focused-studio .focused-context button{background:#1d2833!important;color:#e4eff0!important;border:1px solid #455769!important;min-height:35px}
+body.focused-studio .focused-context button:hover{border-color:#9de5dd!important;background:#273943!important}
+body.focused-studio .focused-steps{border-color:#34414d;margin-top:10px;padding:5px 0;gap:6px}
+body.focused-studio .focused-steps span{color:#74858e}
+body.focused-studio .focused-steps button{padding:5px 11px;background:transparent!important;border:1px solid transparent!important;color:#b1c1c8!important;font-size:12px}
+body.focused-studio .focused-steps button[aria-current=step]{color:#d9fff8!important;background:#20383e!important;border-color:#547a7e!important}
+body.focused-studio #focusedDirectorHost{padding:10px clamp(12px,2.5vw,34px) 24px}
+body.focused-studio #directorStudio.ds-docked{border-color:#354452;border-radius:13px;background:#101820;min-height:650px;height:clamp(650px,calc(100dvh - 192px),1100px)}
+body.focused-studio #directorStudio.ds-docked.has-film{height:clamp(800px,calc(100dvh - 192px),1250px)}
+body.focused-studio #directorStudio.ds-docked .ds-top{background:#18212c;border-bottom-color:#344352}
+body.focused-studio #directorStudio.ds-docked .ds-panel{background:#161e29;border-color:#344352}
+body.focused-studio #directorStudio.ds-docked #dsViewport{background:#081119}
+body.focused-studio #view-zyext{padding:16px clamp(12px,2.5vw,34px)!important}
+body.focused-studio .zyext-subtab.on{background:#20383e!important;border-color:#70bdb8!important;color:#e2fff9!important}
+body.focused-studio button:focus-visible,body.focused-studio a:focus-visible,body.focused-studio select:focus-visible{outline:2px solid #a7ece4!important;outline-offset:2px}
+.studio-positioning{width:min(880px,calc(100vw - 32px));max-height:min(780px,calc(100dvh - 32px));margin:auto;padding:clamp(22px,4vw,48px);background:#111923;color:#eff5f6;border:1px solid #52646f;border-radius:18px;box-shadow:0 30px 100px #000a;overflow:auto;font-family:system-ui,"Microsoft YaHei",sans-serif}
+.studio-positioning::backdrop{background:#03080dcc;backdrop-filter:blur(7px)}
+.positioning-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.positioning-head p{font:11px ui-monospace,monospace;letter-spacing:.16em;color:#9bddcf}.positioning-head button{border:1px solid #4c5d68;background:#1d2a34;color:#e7f3f2;border-radius:7px;padding:8px 11px;cursor:pointer}
+.studio-positioning h2{font-size:clamp(28px,3.6vw,44px);letter-spacing:-.04em;line-height:1.18;max-width:760px;margin:28px 0 16px}.positioning-lead{font-size:15px;line-height:1.75;color:#b5c5cf;max-width:700px}.positioning-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:34px 0}.positioning-grid article{background:#1a2730;border:1px solid #405661;border-radius:12px;padding:20px;min-height:195px}.positioning-grid article span{color:#91ded1;font:12px ui-monospace,monospace}.positioning-grid h3{font-size:17px;line-height:1.35;margin:23px 0 10px}.positioning-grid p{font-size:13px;line-height:1.7;color:#aebdc7}.positioning-foot{border-top:1px solid #3b4d58;padding-top:18px;color:#98aeb6;font-size:13px;line-height:1.6}.positioning-foot+.positioning-foot{border-top:0;padding-top:7px}
+@media(max-width:1050px){body.focused-studio .focused-brand{min-width:auto}body.focused-studio .focused-nav button{padding:8px 9px!important;font-size:11px}}
+@media(max-width:900px){body.focused-studio .focused-bar{flex-wrap:wrap}body.focused-studio .focused-nav{order:3;width:100%;display:flex;overflow-x:auto;flex-wrap:nowrap}body.focused-studio .focused-nav button{flex:1 0 auto}body.focused-studio .focused-context-head{flex-direction:row;align-items:center}body.focused-studio #directorStudio.ds-docked,body.focused-studio #directorStudio.ds-docked.has-film{height:auto;min-height:0}}
+@media(max-width:600px){body.focused-studio .focused-nav{display:grid;grid-template-columns:1fr 1fr;overflow:visible}body.focused-studio .focused-context-head{flex-direction:column;align-items:stretch}body.focused-studio .focused-shot{width:100%}body.focused-studio .focused-shot select{max-width:min(64vw,250px)}body.focused-studio .focused-utility{margin-left:auto}body.focused-studio .focused-system{font-size:11px;padding:6px 8px}.positioning-grid{grid-template-columns:1fr}.positioning-grid article{min-height:0}}
+@media(prefers-reduced-motion:reduce){body.focused-studio .focused-nav button,body.focused-studio .focused-system{transition:none}.studio-positioning::backdrop{backdrop-filter:none}}

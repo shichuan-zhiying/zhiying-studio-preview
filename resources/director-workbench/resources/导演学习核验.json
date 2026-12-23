@@ -1,0 +1,1413 @@
+{
+  "date": "2026-11-06",
+  "scope": "MOKE 中文技能检索：导演、镜头、分镜、打斗、动作；本轮可访问快照",
+  "searchPages": [
+    {
+      "query": "镜头",
+      "page": 1,
+      "count": 50
+    },
+    {
+      "query": "镜头",
+      "page": 2,
+      "count": 9
+    },
+    {
+      "query": "动作",
+      "page": 1,
+      "count": 42
+    },
+    {
+      "query": "打斗",
+      "page": 1,
+      "count": 4
+    },
+    {
+      "query": "分镜",
+      "page": 1,
+      "count": 33
+    },
+    {
+      "query": "导演",
+      "page": 1,
+      "count": 39
+    }
+  ],
+  "reading": [
+    {
+      "id": "skill/anisn/anisn--personal/cinematic-scene-prompts",
+      "title": "cinematic-scene-prompts",
+      "version": "0.9.1",
+      "source": {
+        "page": "/skills/anisn/anisn--personal/cinematic-scene-prompts"
+      },
+      "sha256": "c4e0d06f93fa65189098036117074380b9435ec99f6250198b14aa0f6d3357fc",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 4282
+    },
+    {
+      "id": "skill/erdong/erdong--personal/image-impact-frame",
+      "title": "image-impact-frame",
+      "version": "2.1.0",
+      "source": {
+        "page": "/skills/erdong/erdong--personal/image-impact-frame"
+      },
+      "sha256": "34a5e1f46fdb4bada9f421aa39bb5fb388eeb2824815ce816db3559de150a786",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 7364
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/action-showcase-direction",
+      "title": "action-showcase-direction",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/action-showcase-direction"
+      },
+      "sha256": "8aa2716424efd28982c76906d22e1ef8550ea68c88d85c6ef5849391735dd5f4",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 10531
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/ai-video-prompt-director",
+      "title": "ai-video-prompt-director",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/ai-video-prompt-director"
+      },
+      "sha256": "adfaef5842d4080ca794b7bcca7823ae49925bee94577346850edb66f0f9ea93",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 70174
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/cinema-language-atlas",
+      "title": "cinema-language-atlas",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/cinema-language-atlas"
+      },
+      "sha256": "13c6a2e0222aaea79431f7caacc40761d315e0dc843392f8fd3f7f5bd2b7ecd8",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 4902
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/cinematic-vfx-director",
+      "title": "cinematic-vfx-director",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/cinematic-vfx-director"
+      },
+      "sha256": "98db21a2b100abc3c406a03e47e0205fdedf3d1d1d18c796d5dff5cc32cb7391",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 10594
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/creative-anchor-director",
+      "title": "creative-anchor-director",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/creative-anchor-director"
+      },
+      "sha256": "5b6c352acee348bafa59fcbbac0c5b3f28b497e1e6190a293889b2803c5a6217",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 5359
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/director-workflow-70",
+      "title": "director-workflow-70",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/director-workflow-70"
+      },
+      "sha256": "5503d345af16855779b77d091ba267a5efef7f967c22ff8a35a0de7163878a77",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 8058
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/invariant-exploration-director",
+      "title": "invariant-exploration-director",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/invariant-exploration-director"
+      },
+      "sha256": "107c9f54f46be0ada16df8aa64263000c1b8bae8156daab27571384b527f8f3b",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 6290
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/performance-scene-director",
+      "title": "performance-scene-director",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/performance-scene-director"
+      },
+      "sha256": "86fcf6030029542700d19e03605d3c60244fe19afb29def4f6a25e1578509bbf",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 3295
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/professional-storyboard-director",
+      "title": "professional-storyboard-director",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/professional-storyboard-director"
+      },
+      "sha256": "e001265cda130293c2b20199712381fc18e1c86dfceee81c33da770f25c7809b",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 12380
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-fight-director",
+      "title": "seedance-fight-director",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-fight-director"
+      },
+      "sha256": "34188bdded94afea5ec35ccacd0856bc61ecaa7b62a5bb78d93cb497002b54d5",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 13470
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/visual-reference-vocabulary",
+      "title": "visual-reference-vocabulary",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/visual-reference-vocabulary"
+      },
+      "sha256": "da31311a84afb5e0827f135a73558c0f9c20d4e3845517947c7006840e65014b",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 5139
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/visual-style-aesthetic-direction",
+      "title": "visual-style-aesthetic-direction",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/visual-style-aesthetic-direction"
+      },
+      "sha256": "9cef53d0145a4fb7a054d43523dca11cf1f0e322bfbc39ccc0b9f34dc98d6c83",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 21454
+    },
+    {
+      "id": "skill/mariozhaofan/mariozhaofan--personal/director-seedance-prompt",
+      "title": "director-seedance-prompt",
+      "version": "20260902.032227",
+      "source": {
+        "page": "/skills/mariozhaofan/mariozhaofan--personal/director-seedance-prompt"
+      },
+      "sha256": "23f0b7cb56cb856803ea141fc773f8563b4b69b8930385d0bb5d7898603495a8",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 17382
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-agnes-varda",
+      "title": "cinematic-agnes-varda",
+      "version": "20261004.023232",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-agnes-varda"
+      },
+      "sha256": "e1a5d07cb8ed902c9e2a50ffc0b21d77f37372d77e487b2cffc6f8663c7add64",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 857
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-akira-kurosawa",
+      "title": "cinematic-akira-kurosawa",
+      "version": "20261004.023241",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-akira-kurosawa"
+      },
+      "sha256": "5a96a1f6cd38fd08983efc17e7d22f5b2f24db332be0cb19828afb6a0ebc6a08",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 863
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-alfred-hitchcock",
+      "title": "cinematic-alfred-hitchcock",
+      "version": "20261004.023249",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-alfred-hitchcock"
+      },
+      "sha256": "0de4009e4a09d14542ecd632c1620ddc973c20fe071fa62776b57830914721e6",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 888
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-andrei-tarkovsky",
+      "title": "cinematic-andrei-tarkovsky",
+      "version": "20261004.023258",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-andrei-tarkovsky"
+      },
+      "sha256": "de2e1255c0c697a6ce7ec7c4c6c4c5a0cac15e37fdded628ad3073d5395702bc",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 884
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-bong-joon-ho",
+      "title": "cinematic-bong-joon-ho",
+      "version": "20261004.023307",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-bong-joon-ho"
+      },
+      "sha256": "86f9adb7f34089bba35d7b6649b6dd1cfdb9f8389931419ca06011ea05d3736a",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 857
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-chantal-akerman",
+      "title": "cinematic-chantal-akerman",
+      "version": "20261004.023315",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-chantal-akerman"
+      },
+      "sha256": "71bd514c627d18c77a889fc3f1c7e50c07446b6b116c43397e449d3e9484c563",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 872
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-christopher-nolan",
+      "title": "cinematic-christopher-nolan",
+      "version": "20261004.023324",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-christopher-nolan"
+      },
+      "sha256": "a18a83718cc2f56949fa315959e81df713a3eeff8bbbb66cf99ddf93c4a051bc",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 882
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-david-fincher",
+      "title": "cinematic-david-fincher",
+      "version": "20261004.023333",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-david-fincher"
+      },
+      "sha256": "f7224a8ad12ece7d06dc817e2cc9f5d15bbdb9497f06c3b1bea036c3d8477f79",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 855
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-denis-villeneuve",
+      "title": "cinematic-denis-villeneuve",
+      "version": "20261004.023341",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-denis-villeneuve"
+      },
+      "sha256": "65c7d9c008a2add30ed8b24b6d0e337be7af46004dcd587a4f934cc4d02eb949",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 881
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-edward-yang",
+      "title": "cinematic-edward-yang",
+      "version": "20261004.023350",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-edward-yang"
+      },
+      "sha256": "468f268ee40b9e337092ab0294da4c0bc7083553ae2ee4b8f90f2197f538fc68",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 845
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-federico-fellini",
+      "title": "cinematic-federico-fellini",
+      "version": "20261004.023359",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-federico-fellini"
+      },
+      "sha256": "ab05db276c4d28fd5c469b5120afbfcd77967eafba04a1903b5a8e1236892787",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 879
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-hirokazu-koreeda",
+      "title": "cinematic-hirokazu-koreeda",
+      "version": "20261004.023408",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-hirokazu-koreeda"
+      },
+      "sha256": "c16a863116ad76f3a45005dda30ccda7cf78d72544d20353431e0f6306d09de5",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 864
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-hou-hsiao-hsien",
+      "title": "cinematic-hou-hsiao-hsien",
+      "version": "20261004.023416",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-hou-hsiao-hsien"
+      },
+      "sha256": "91dba5289bc2ad872bce18a0e7df7dde3a0dd3aa217c683bff471630f89dc383",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 868
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-ingmar-bergman",
+      "title": "cinematic-ingmar-bergman",
+      "version": "20261004.023425",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-ingmar-bergman"
+      },
+      "sha256": "d6016101190c6484a369f04d5d64bf85072241054f53c1845673473aba57e347",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 871
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-park-chan-wook",
+      "title": "cinematic-park-chan-wook",
+      "version": "20261004.023434",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-park-chan-wook"
+      },
+      "sha256": "1a387b8c4c45084efe259b72772992c76f8de86eb40caf907743943e553668a3",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 860
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-pedro-almodovar",
+      "title": "cinematic-pedro-almodovar",
+      "version": "20261004.023442",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-pedro-almodovar"
+      },
+      "sha256": "48a6a7108316f55b435dc8a4185a2d1ccfab2f48bbeada6ee324d3e1291542d6",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 875
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-sergio-leone",
+      "title": "cinematic-sergio-leone",
+      "version": "20261004.023451",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-sergio-leone"
+      },
+      "sha256": "84525a3c649dd8a53b7066893301332b331334c4ab200207006b91375f180b98",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 872
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-sofia-coppola",
+      "title": "cinematic-sofia-coppola",
+      "version": "20261004.023500",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-sofia-coppola"
+      },
+      "sha256": "61dfc0cd0bb9200b7b195f94022f84b1f35ae7ff7b7f0f5eae1f5e6d8d1d028d",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 865
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-stanley-kubrick",
+      "title": "cinematic-stanley-kubrick",
+      "version": "20261004.023508",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-stanley-kubrick"
+      },
+      "sha256": "2ec118b3c6c739d85ef23458df95e9e63996131bd29bd5276d8cfb7ed69c1100",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 877
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-terrence-malick",
+      "title": "cinematic-terrence-malick",
+      "version": "20261004.023517",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-terrence-malick"
+      },
+      "sha256": "d4dcae44bc48f8c9a614bbf2ae5e6daa27dc4394d49649bbac7c8ef3aeb59d00",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 875
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-wes-anderson",
+      "title": "cinematic-wes-anderson",
+      "version": "20261004.023525",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-wes-anderson"
+      },
+      "sha256": "bdc2ec9d7f3f6eca284d9dd7aa97650f2ddfba2b438cb08924142ddb7a57cf98",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 856
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-wong-kar-wai",
+      "title": "cinematic-wong-kar-wai",
+      "version": "20261004.023534",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-wong-kar-wai"
+      },
+      "sha256": "895b193d13cbe9ff236b76f34e0a9df70404fefefbccf8e0fd198b649e0065b6",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 860
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-yasujiro-ozu",
+      "title": "cinematic-yasujiro-ozu",
+      "version": "20261004.023543",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-yasujiro-ozu"
+      },
+      "sha256": "f47846cc1ab7d8e48e0d727cb0d11c3717d3a4ba67c721b8dcf99993f699b80a",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 858
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-zhang-yimou",
+      "title": "cinematic-zhang-yimou",
+      "version": "20261004.023552",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinematic-zhang-yimou"
+      },
+      "sha256": "b8654b921603c75869df0b689bd8d29e3f9275569f2300a41ad4467300f12d7e",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 855
+    },
+    {
+      "id": "skill/5efke4no6wd5/5efke4no6wd5--personal/sd25-physics-prompt",
+      "title": "sd25-physics-prompt",
+      "version": "20260903.124412",
+      "source": {
+        "page": "/skills/5efke4no6wd5/5efke4no6wd5--personal/sd25-physics-prompt"
+      },
+      "sha256": "89875b648601b81e4f7b0f65b62ed8b86c2f554658d2819186ad726c8f6d7a10",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 28395
+    },
+    {
+      "id": "skill/99job/99job--99job/chinese-aesthetic-video-director",
+      "title": "chinese-aesthetic-video-director",
+      "version": "20260921.232907",
+      "source": {
+        "page": "/skills/99job/99job--99job/chinese-aesthetic-video-director"
+      },
+      "sha256": "7ec160ada6e852d7050974ed0e66c6921c55f97946495db28d65157b0343c356",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 1894
+    },
+    {
+      "id": "skill/anisn/anisn--personal/an-camera-director",
+      "title": "an-camera-director",
+      "version": "20261026.132140",
+      "source": {
+        "page": "/skills/anisn/anisn--personal/an-camera-director"
+      },
+      "sha256": "4ccd9aceab485d71b86d8cbd98140be37a2a0ba4943bb282a31f20ad0e48397d",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": true,
+      "characters": 14152
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/ai-video-output-review",
+      "title": "ai-video-output-review",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/ai-video-output-review"
+      },
+      "sha256": "68ce01189938262c6eb892c0a577fa8931c866839b303f49f1a424cf7922a51f",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 11755
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/ai-video-prompt-preflight",
+      "title": "ai-video-prompt-preflight",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/ai-video-prompt-preflight"
+      },
+      "sha256": "b1422c1d64d864d72049f7081f9cc717289be5f9f7eee98dfad4600cf6be1625",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 44869
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/blender-mcp-previs",
+      "title": "blender-mcp-previs",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/blender-mcp-previs"
+      },
+      "sha256": "1f75b2b8871958876b8acbde8ba1971f3fb2a580d082f6e6cddcee984a2cc520",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 4028
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/blender-whitebox-action-previs",
+      "title": "blender-whitebox-action-previs",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/blender-whitebox-action-previs"
+      },
+      "sha256": "951d8f254bf8ea6439cfba431da9196024c9d13e863681ca049f1be69c5ee36b",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 4287
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/character-continuity-bible",
+      "title": "character-continuity-bible",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/character-continuity-bible"
+      },
+      "sha256": "5863636086bfdbb7703705350bbf594c062af46c7fe35d4149e090f1b52056a9",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 13544
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/cinematic-audiovisual-language",
+      "title": "cinematic-audiovisual-language",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/cinematic-audiovisual-language"
+      },
+      "sha256": "dc628d5d1202b70330f9c6c2cd18f6a5a9102cf7c55645002d83add1c6c30ec7",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 24926
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/ciwei-superi-guofeng-video",
+      "title": "ciwei-superi-guofeng-video",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/ciwei-superi-guofeng-video"
+      },
+      "sha256": "f8ce43394077b7c99153d099523b3d1fc00f30f97b72b234c7bb9ec5ba1074ea",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 5011
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/cross-shot-consistency-audit",
+      "title": "cross-shot-consistency-audit",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/cross-shot-consistency-audit"
+      },
+      "sha256": "e6701d7befeb48abf1024fd65f0919e2b8b63f11117eda25ea7dbb53c913c569",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 5800
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/entity-continuity-system",
+      "title": "entity-continuity-system",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/entity-continuity-system"
+      },
+      "sha256": "e41be27ee195f3308205264c70bfbd5a73247c7743517232292e508c605344fd",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 4783
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/film-breakdown-distiller",
+      "title": "film-breakdown-distiller",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/film-breakdown-distiller"
+      },
+      "sha256": "871162909897d445e332911f027d630577d72c046ab1b1aef4acdc4f29893c0f",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 3962
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/high-tension-shot-design",
+      "title": "high-tension-shot-design",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/high-tension-shot-design"
+      },
+      "sha256": "154b7f6cf5d6418d08c7af6c1c18ffdb6d7c26d7f48839b5fcefe747490373c8",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 9782
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/jimeng-sd2-prompting",
+      "title": "jimeng-sd2-prompting",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/jimeng-sd2-prompting"
+      },
+      "sha256": "d0169ca65306d14d129df125b2a01985bf89465f66935b600e45904305b20f67",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 40991
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/kinetic-action-visual-master",
+      "title": "kinetic-action-visual-master",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/kinetic-action-visual-master"
+      },
+      "sha256": "de9124ced450d9cf67d239d64659973f3d734fe86199f9ac9fc7a829bc4bcc4d",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 11505
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/master-shot-camera-planning",
+      "title": "master-shot-camera-planning",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/master-shot-camera-planning"
+      },
+      "sha256": "f7a0ff3acde2e66d3b394d59ae0957d1229fa8103882368d32cfbe1b380ce371",
+      "readStatus": "root-read",
+      "restrictedFilesPresent": false,
+      "characters": 2926
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/minimum-visual-bible",
+      "title": "minimum-visual-bible",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/minimum-visual-bible"
+      },
+      "sha256": "e3e20a2f85b12cb87610c074286a6859ef20af1e267cf749e407d3ca72dc2c78",
+      "readStatus": "root-read",
+      "characters": 4814
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/reference-hunting-board",
+      "title": "reference-hunting-board",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/reference-hunting-board"
+      },
+      "sha256": "30e23e7b4857615c5f554ccaca430c550dac5cc8fd06a828e518c15226eb31a6",
+      "readStatus": "root-read",
+      "characters": 7874
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-20",
+      "title": "seedance-20",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-20"
+      },
+      "sha256": "da012f139a6300f8cc05ddce18ea9ea97e3b910f18a9f51e340510c16f4efb87",
+      "readStatus": "root-read",
+      "characters": 12734
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-camera",
+      "title": "seedance-camera",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-camera"
+      },
+      "sha256": "a0f6df80a5b3c475e5d722f21a409e02dc5cfe7c8eb64f60b95b58bb4998bb64",
+      "readStatus": "root-read",
+      "characters": 4218
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-characters",
+      "title": "seedance-characters",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-characters"
+      },
+      "sha256": "56e74f9990d36c865937d7c2185e940a49529d6198b1233938c3aa0139be80c4",
+      "readStatus": "root-read",
+      "characters": 4237
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-continuation",
+      "title": "seedance-continuation",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-continuation"
+      },
+      "sha256": "bcc18fa0b5f6fc0bb234b2640401ec83d95a9e65c51ba6954d65ae662513c22e",
+      "readStatus": "root-read",
+      "characters": 3416
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-examples-zh",
+      "title": "seedance-examples-zh",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-examples-zh"
+      },
+      "sha256": "d14ac360a4a174896bdfbd68a517f9e4aa8185e385fbb8f739771f7b999c87df",
+      "readStatus": "root-read",
+      "characters": 2481
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-interview",
+      "title": "seedance-interview",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-interview"
+      },
+      "sha256": "7633056512889e132fb5cc4b09d09be432e2e297c9ffc6d33db1a4a05c946e78",
+      "readStatus": "root-read",
+      "characters": 9373
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-motion",
+      "title": "seedance-motion",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-motion"
+      },
+      "sha256": "f52c60d1058733c99b4f017b5a86b702bbf5213d59d242afcfe5f3d4ef386e87",
+      "readStatus": "root-read",
+      "characters": 4408
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-prompt",
+      "title": "seedance-prompt",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-prompt"
+      },
+      "sha256": "05fabeccd2dce1f01125fb0c0787b1b462efc14347f77f310d669deba44ed22c",
+      "readStatus": "root-read",
+      "characters": 9942
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-prompt-short",
+      "title": "seedance-prompt-short",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-prompt-short"
+      },
+      "sha256": "32e2f5bf0d26462e62685fce7d2bc6dd5d0560d6694089608a884cdce6ef9075",
+      "readStatus": "root-read",
+      "characters": 2488
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-recipes",
+      "title": "seedance-recipes",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-recipes"
+      },
+      "sha256": "a7d8ac388aa49ae0dc39ed711c2c45dd49017e483d92b1c470e1c9eef9ae02d7",
+      "readStatus": "root-read",
+      "characters": 4951
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-sequence",
+      "title": "seedance-sequence",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-sequence"
+      },
+      "sha256": "7bf8807d01c8b9d56c0a4a11ee850e614b1ac84b2db183b222afcfeba330220c",
+      "readStatus": "root-read",
+      "characters": 5424
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-style",
+      "title": "seedance-style",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-style"
+      },
+      "sha256": "ff7bd3051112ef63c9c576e01b03168a5696c48d1d02086d8aa872a4c02fed48",
+      "readStatus": "root-read",
+      "characters": 4136
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-troubleshoot",
+      "title": "seedance-troubleshoot",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-troubleshoot"
+      },
+      "sha256": "a6fdf8863570dbdc1c76a4f194aed04c6358c098c3fab6aff88b7354d578d9e3",
+      "readStatus": "root-read",
+      "characters": 5728
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-vfx",
+      "title": "seedance-vfx",
+      "version": "7.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-vfx"
+      },
+      "sha256": "b3c75552275804cf5e610c6cd706843c6c1768f401ebbcf856171457c410cabb",
+      "readStatus": "root-read",
+      "characters": 5200
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/video-structure-design",
+      "title": "video-structure-design",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/video-structure-design"
+      },
+      "sha256": "7c3f403f11de6221269474aa240b40ac68c5a52fc129114b4b1ca98377fb823a",
+      "readStatus": "root-read",
+      "characters": 7641
+    },
+    {
+      "id": "skill/mrli/mrli--personal/mr-li-seedance-25",
+      "title": "mr-li-seedance-25",
+      "version": "2.4.1",
+      "source": {
+        "page": "/skills/mrli/mrli--personal/mr-li-seedance-25"
+      },
+      "sha256": "49069fccddf8fd780340652396cb4ce0e930b165a1c78bcdf7bee84e542b1bb0",
+      "readStatus": "root-read",
+      "characters": 4821
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/action-choreography-reference",
+      "title": "action-choreography-reference",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/action-choreography-reference"
+      },
+      "sha256": "53bb8cb1a4376320ec6d664dd4f52cf577e4a6f6d00ff45ebd68a4aeef737bde",
+      "readStatus": "root-read",
+      "characters": 32144
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/higgsfield-fight-scene",
+      "title": "higgsfield-fight-scene",
+      "version": "20261103.024823",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/higgsfield-fight-scene"
+      },
+      "sha256": "411c0598aef0a6407d7a93bcff13ba35889b1233da988343a014d85a5a175a68",
+      "readStatus": "root-read",
+      "characters": 11854
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/action-rhythm-editing",
+      "title": "action-rhythm-editing",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/action-rhythm-editing"
+      },
+      "sha256": "be83b6496887c5689963901a23caa0eacaeb08f02831f37afc510245053b4dea",
+      "readStatus": "root-read",
+      "characters": 10676
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/ai-video-iteration-doctor",
+      "title": "ai-video-iteration-doctor",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/ai-video-iteration-doctor"
+      },
+      "sha256": "a0e20d0cb6f7e9e718f341a6298e24d80c7fc636911451cd928efaebab432754",
+      "readStatus": "root-read",
+      "characters": 8361
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-vocab-zh",
+      "title": "seedance-vocab-zh",
+      "version": "6.1.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/seedance-vocab-zh"
+      },
+      "sha256": "bbb087466b5693e6df66051b8088165ab33a4934d9b617b2cb7454c8780b9023",
+      "readStatus": "root-read",
+      "characters": 1884
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/cinedance-prompt-director",
+      "title": "cinedance-prompt-director",
+      "version": "20260827.145951",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/cinedance-prompt-director"
+      },
+      "sha256": "1126298f0079148b5f507cf99105ddf6734c321620229ea4cce678c3d68b1230",
+      "readStatus": "root-read",
+      "characters": 31299
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/shot-information-progression",
+      "title": "shot-information-progression",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/shot-information-progression"
+      },
+      "sha256": "8b4a361783651f883ad8e64a99ccefeaa6ad712bff1bbf333d68b7f4134c2291",
+      "readStatus": "root-read",
+      "characters": 8139
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/vfx-effect-construction-engine",
+      "title": "vfx-effect-construction-engine",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/vfx-effect-construction-engine"
+      },
+      "sha256": "197c2fc8e730deb152711d41a8a94c84ae267943b7c114ad58d20faa6d47d073",
+      "readStatus": "root-read",
+      "characters": 10604
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/visual-calibration-loop",
+      "title": "visual-calibration-loop",
+      "version": "1.0.0",
+      "source": {
+        "page": "/skills/honghouzi/honghouzi--video/visual-calibration-loop"
+      },
+      "sha256": "e056fc6e71c00842e9a122533593d46638beb489a2b6a965354e46ad7f5d23c0",
+      "readStatus": "root-read",
+      "characters": 4582
+    },
+    {
+      "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/video-shotcraft",
+      "title": "video-shotcraft",
+      "version": "20260904.120522",
+      "source": {
+        "page": "/skills/q7r6a384b4fv/q7r6a384b4fv--personal/video-shotcraft"
+      },
+      "sha256": "dc374c615fdcdd219e4a3603eb5528eaa56da624593bad270ae1d1d43628097e",
+      "readStatus": "root-read",
+      "characters": 8347
+    }
+  ],
+  "excluded": [
+    {
+      "id": "skill/1ow3zjm043p1/1ow3zjm043p1--personal/jiangxi-meishu-canmou",
+      "title": "jiangxi-meishu-canmou",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/doudingjueshi/doudingjueshi--personal/generate-four-dimensional-voice-prompt",
+      "title": "generate-four-dimensional-voice-prompt",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/erdong/erdong--personal/image-portrait-3x4",
+      "title": "image-portrait-3x4",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-examples-ja",
+      "title": "seedance-examples-ja",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-examples-ko",
+      "title": "seedance-examples-ko",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-vocab-en",
+      "title": "seedance-vocab-en",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-vocab-es",
+      "title": "seedance-vocab-es",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-vocab-ja",
+      "title": "seedance-vocab-ja",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-vocab-ko",
+      "title": "seedance-vocab-ko",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-vocab-ru",
+      "title": "seedance-vocab-ru",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/anisn/anisn--personal/emotion-prompt",
+      "title": "emotion-prompt",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--personal/security-baseline-%E5%AE%89%E5%85%A8%E5%BA%95%E7%BA%BF%E6%A3%80%E6%9F%A5",
+      "title": "Security Baseline｜安全底线检查",
+      "reason": "旁支或重复语言资料，未纳入本轮动作与镜头实现"
+    }
+  ],
+  "supplement": [
+    {
+      "id": "skill/honghouzi/honghouzi--video/seedance-fight-director",
+      "path": "references/camera-geography-coverage-topology.md",
+      "version": "1.0.0",
+      "sha256": "f2a8f7888f2f4607f880ce3a90d8b35c1b13dc4b341bc81ff68f30f987a66abc",
+      "read": true
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/action-rhythm-editing",
+      "path": "references/rhythm-map.md",
+      "version": "1.0.0",
+      "sha256": "0f3d8d828eb984f11e00c9f7e2cebb56aa5845f98cad0ee830da5734fb17bae8",
+      "read": true
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/cinema-language-atlas",
+      "path": "references/shot-language.md",
+      "version": "1.0.0",
+      "sha256": "3b1c0ec2a3c2b125b3986bb37fe309166cdba10d0600574973e19fda851c2582",
+      "read": true
+    },
+    {
+      "id": "skill/anisn/anisn--personal/an-camera-director",
+      "path": "references/camera-execution-rules.md",
+      "version": "20261026.132140",
+      "sha256": "608766b1375711c2a068c389d843edf35482b4abfa5844da43075dacf4713336",
+      "read": true
+    },
+    {
+      "id": "skill/anisn/anisn--personal/an-camera-director",
+      "path": "references/composition-execution-rules.md",
+      "version": "20261026.132140",
+      "sha256": "b9a0cb5e31e4ebeb82afbaa06383bf1460c7cc9806f38305d3dfefeb39f9e180",
+      "read": true
+    },
+    {
+      "id": "skill/honghouzi/honghouzi--video/action-choreography-reference",
+      "version": "1.0.0",
+      "path": "references/contact-constraint-topology.md",
+      "sha256": "6f0aa8a5d3139afc69a9c12992cb679a32281bd95989d2290f38a96ded436876",
+      "read": true
+    }
+  ],
+  "notice": "根说明阅读不等于完整包安装或功能实现。原文仅在本机私有运行目录保存，产品使用原创规则。",
+  "prompts": [
+    {
+      "id": "prompt/creative-animation-board-action",
+      "title": "动作分解动态分镜",
+      "version": "eb57b98b467a2c1d8fc3c80f68c9607af3128d5bc234cf084cd1228933817d85",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-animation-board-dialogue",
+      "title": "对话动态分镜",
+      "version": "b1375352d5659790f53a17508ed1b01f1405b9760a5231a89981077a762ed63b",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/close-up",
+      "title": "特写",
+      "version": "e23a8dc66258146c4b9c25eedcc6220ff21382b788aa4fb6c186011b9f897786",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": null
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-animation-board-emotion",
+      "title": "情绪转折动态分镜",
+      "version": "340dfa201af908985254a115de3df6914cb8170be4a42b334aa5aa057d6c982e",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-animation-board-establish",
+      "title": "空间建立动态分镜",
+      "version": "853319ff95a537031bd89d9b5dce16dc69e61a0c9d0ef54d10431f543aab6c9c",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-animation-board-musical",
+      "title": "音乐段落动态分镜",
+      "version": "eb82f180adbadec9bbb47715f5a58a2a0424de21d0e00b16a8655703d3c35779",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-animation-board-reveal",
+      "title": "揭示动态分镜",
+      "version": "44d9db1ff60fb25a1c3397ca92dd9e4a2193c9ba79a76117a999348db6d088f8",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-blocking",
+      "title": "场面调度",
+      "version": "48f8566cfd3153936544026d2347e58ac1803a5b16ba1b7457b28dd211d46ab9",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-coverage",
+      "title": "对话覆盖分镜",
+      "version": "6db717d178759d53b8ee1a5a5f42d6706111a03fbed239c8113dc2d996b05b4e",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-emotion",
+      "title": "情绪与反应镜头",
+      "version": "c48ca752412b51d98175301093a1d55d28a92a1f43bf6876bea0904d5b8dae65",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-eyeline",
+      "title": "视线匹配",
+      "version": "20436719e3fc08ed6999dd3143214a59f2d979fad20b490422c1a886f68f003f",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-chase",
+      "title": "追逐空间分镜",
+      "version": "833b0087203c3fa81a96bb32f0b8ede14d4f621bd4af311fbf43fbb16ec1f7e3",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-match-action",
+      "title": "动作匹配剪辑",
+      "version": "6645cd3b61bd4d01ad0d3191ef04d79b9a802b9ee45198bd853ef2c60802a7e7",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-six-panel",
+      "title": "六格叙事分镜",
+      "version": "1afefb85d7dfe528ff80ab16e626690eaf0b1d2b6b37520fc59b1b4855b3d9e8",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-shot-list",
+      "title": "镜头表与分镜",
+      "version": "b51cfcbc1d5ae24c2638dba68a7fc9376778cc726d3d4cf163ac4faac1d34e57",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-montage",
+      "title": "蒙太奇段落",
+      "version": "40a2438f55aa056eba045c6b1ed9fc0526dbcf70d5234c6e3ce49788c3691154",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/eye-level-shot",
+      "title": "平视拍摄",
+      "version": "9100c957e2567ceeb595b26fa6c34b0f44a79344ece9d069b215bbffae686b1a",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": null
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-sound-cue",
+      "title": "声音驱动分镜",
+      "version": "011502b90cf0a799798604d8a3e819d27cceba170a12e0bdd400a1bd57ad2118",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/foundation-editing-blocking-pace",
+      "title": "镜头调度与节奏覆盖方案",
+      "version": "6e28ad9811a69706413a9f9579cb06ac065b29f02a4a31226a92732f40481b37",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual professional production brief, 2026-10-11"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/establishing-shot",
+      "title": "建立镜头",
+      "version": "bba404ea1ec477e966f2d98d42fba0b4f8e57bbbb980dff47a64cfd65371ab02",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": null
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/foundation-editing-split-edit",
+      "title": "J/L切声画衔接表",
+      "version": "32fa50f24d3e450095860b6fadf8d89087bd1d4f5e9b57efe0d3691059ab6e85",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual professional production brief, 2026-10-11"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-animation-board-transition",
+      "title": "场景转场动态分镜",
+      "version": "2e41f4d2c2671242aa80f14c7cb91e6bdfcde14a1995dc7e4568840c3449de77",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-axis",
+      "title": "轴线与方向",
+      "version": "b771000a69f5ba68b1dda810f60171fb33c80c0be920bc2a4963a3cf6647a00f",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-animation-board-chase",
+      "title": "追逐动态分镜",
+      "version": "f9d9d59dfd4a1cac3d4c0576a6b9d0c36a0b39e7013ee62cfcfaf6f52b5e95e7",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-writing-outline",
+      "title": "场景大纲",
+      "version": "47df098d65effd5d861e4d32b0741d00cb72deed8bb73b6663af4825a3140e48",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    },
+    {
+      "id": "prompt/creative-story-board-reveal",
+      "title": "遮挡与揭示",
+      "version": "7d46a7273693a4cedd386dfbff2146b28d6c6243a60dec9a8cdf8dcaebe2f768",
+      "read": true,
+      "source": {
+        "page": "/cinematique.html",
+        "original": "Original bilingual creative brief, 2026-10-10"
+      },
+      "usageRights": "以原始内容授权为准，不推定允许再分发"
+    }
+  ]
+}

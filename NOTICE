@@ -1,0 +1,19 @@
+智影画布工作室（Zhiying Studio）· 许可署名与第三方声明
+
+Required Notice: Copyright (c) 2026 四川十川智影科技有限公司 (Zhiying Studio). All rights reserved except as expressly licensed below.
+
+一、许可范围
+本仓库中由四川十川智影科技有限公司原创编写的代码、文档与自有资源，依据 PolyForm Noncommercial License 1.0.0 提供（SPDX: PolyForm-Noncommercial-1.0.0）。
+该许可为「源代码可见、仅限非商业用途」的许可，不是 OSI 认可的开源许可：允许非商业目的下的复制、修改、再分发，不允许任何商业使用（含营利性内部使用、付费产品、SaaS、打包销售等）。
+
+二、商业授权
+本仓库不公开授予任何商业许可。商业使用、定制开发或再授权须与四川十川智影科技有限公司另行签署书面协议。
+
+三、第三方组件
+本仓库包含第三方开源组件，各自依据其原始许可独立授权，不受上述非商业许可替代或限制：
+- 完整依赖与许可文本见 resources/assets/THIRD-PARTY-NOTICES.txt
+- 内置工作台第三方许可见 resources/director-workbench/resources/licenses/
+- 第三方产品名称、商标与服务标记归各自权利人所有，本仓库不因许可获得任何商标使用权。
+
+四、分发要求
+再分发本软件任意部分时，须一并保留 LICENSE 全文或官方链接、本 NOTICE 中的 Required Notice 行，以及所有第三方许可声明。

@@ -1,0 +1,940 @@
+.scene-commands {
+  position: absolute;
+  z-index: 20;
+  top: 14px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--zy-border);
+  border-radius: 13px;
+  max-width: calc(100% - 32px);
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px #00000008;
+  background: color-mix(in srgb, var(--zy-surface) 96%, transparent);
+  backdrop-filter: blur(16px);
+}
+.scene-commands button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 9px;
+  line-height: 1;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--zy-text);
+  transition: background 0.15s ease;
+}
+.scene-commands button:hover:not(:disabled) {
+  background: var(--zy-hover);
+}
+.scene-commands button.warn {
+  background: var(--zy-accent-soft);
+  color: var(--zy-accent);
+}
+.scene-commands button:disabled {
+  opacity: 0.48;
+}
+.scene-commands svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 1.7;
+  color: var(--zy-text-secondary);
+}
+.scene-commands i {
+  width: 1px;
+  height: 15px;
+  flex-shrink: 0;
+  margin: 0 5px;
+  background: var(--zy-border);
+}
+.board-chooser {
+  border-radius: 10px !important;
+  border: 0 !important;
+  background: var(--zy-subtle) !important;
+  padding: 3px !important;
+  white-space: nowrap;
+}
+.board-chooser > button,
+.board-chooser > div > button {
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  letter-spacing: 0.004em;
+  color: var(--zy-text-secondary) !important;
+  font-weight: 500 !important;
+}
+.board-chooser button[aria-pressed='true'] {
+  background: var(--zy-surface) !important;
+  color: var(--zy-text) !important;
+  box-shadow: 0 1px 3px #00000016 !important;
+}
+.board-chooser button > span.h-2 {
+  display: none;
+}
+.board-chooser .board-count {
+  background: transparent !important;
+  color: var(--zy-text-secondary) !important;
+  font-weight: 400 !important;
+  font-family: inherit !important;
+}
+button.scene-writer {
+  border-radius: 13px !important;
+  background: var(--zy-surface) !important;
+  color: var(--zy-text) !important;
+  box-shadow: 0 2px 9px #0000000a !important;
+  padding: 10px 14px !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  border: 1px solid var(--zy-border) !important;
+}
+button.scene-writer svg {
+  color: var(--zy-accent);
+}
+button.scene-writer:hover {
+  background: var(--zy-subtle) !important;
+}
+.scene-title {
+  font-size: 13px !important;
+  height: 20px;
+  line-height: 18px;
+}
+.scene-title > div {
+  font-weight: 550 !important;
+}
+.scene-title .truncate {
+  font-size: 13px;
+}
+.scene-title .scene-kind {
+  letter-spacing: 0.03em;
+}
+.scene-title span.font-mono {
+  font-size: 11px !important;
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+}
+.scene-title .scene-dim {
+  font-size: 11px;
+  color: var(--zy-text-muted);
+}
+.scene-hint {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 30px 13px 12px;
+  color: #fff;
+  background: linear-gradient(transparent, #080808a3);
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.15s;
+  pointer-events: none;
+}
+.react-flow__node:hover .scene-hint {
+  opacity: 1;
+}
+.scene-empty {
+  box-shadow: none !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+.scene-empty h3 {
+  font-size: 22px !important;
+  font-weight: 600 !important;
+}
+.scene-empty p {
+  font-size: 13px !important;
+  line-height: 1.9 !important;
+  margin: 10px 0 20px !important;
+}
+@media (max-width: 1180px) {
+  .board-chooser .board-count {
+    display: none;
+  }
+  .scene-commands {
+    gap: 0;
+  }
+  .scene-commands button {
+    padding: 7px 8px;
+  }
+}
+
+.zs-board {
+  --zc-toolbar: color-mix(in srgb, var(--zy-surface) 93%, transparent);
+  --zc-scrim: color-mix(in srgb, var(--zy-app) 63%, transparent);
+}
+html[data-theme] .zs-board .zc-bar {
+  height: 48px;
+  background: var(--zy-subtle) !important;
+  border-color: var(--zs-line) !important;
+  padding: 0 13px;
+  gap: 6px;
+  color: var(--zy-text);
+}
+.zc-bar > div:first-child {
+  flex-shrink: 1;
+}
+.zc-bar select {
+  width: auto;
+  flex: 1 1 170px;
+  min-width: 52px !important;
+  max-width: min(17vw, 200px);
+  padding: 0 6px;
+  font-weight: 550 !important;
+}
+.zc-tray {
+  font-size: 12px;
+}
+.zc-tray > button,
+.zc-tray > div > button {
+  min-height: 30px;
+  white-space: nowrap;
+  gap: 6px;
+  transition: background-color 0.15s ease;
+}
+html[data-theme] .zc-bar .zc-tray > button:not(:first-child),
+html[data-theme] .zc-bar .zc-tray > div:not(:last-child) {
+  box-shadow: none !important;
+  background: transparent !important;
+  color: var(--zy-text-secondary) !important;
+  border-color: transparent !important;
+  padding-inline: 7px;
+  font-weight: 485 !important;
+  font-size: 12px !important;
+}
+html[data-theme] .zc-bar .zc-tray > button:enabled:hover,
+html[data-theme] .zc-bar .zc-tray > div:not(:last-child) > button:enabled:hover,
+html[data-theme] .zc-bar > div:first-child > div > button:enabled:hover {
+  background: var(--zy-hover) !important;
+  color: var(--zy-text) !important;
+}
+.zc-tray > button,
+.zc-tray > div:not(:last-child) > button,
+.zc-bar > div:first-child > div > button,
+.zc-tray > div:last-child > button {
+  border-radius: 8px !important;
+}
+.zc-tray > div:last-child > button {
+  font-size: 12px;
+  padding-inline: 14px;
+}
+.zc-tray > div:not(:last-child) > div.h-3\.5 {
+  display: none;
+}
+.zc-tray .zc-room-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--zs-line);
+  border-radius: 9px;
+  padding: 0 8px 0 10px;
+  font-size: 12px;
+  color: var(--zy-text);
+  background: var(--zy-surface);
+  font-weight: 555;
+}
+.zc-room-btn svg {
+  color: var(--zy-accent);
+}
+.zc-room-btn kbd {
+  font: inherit;
+  font-size: 10px;
+  padding: 0 4px;
+  line-height: 16px;
+  color: var(--zy-text-secondary);
+  background: var(--zy-muted);
+  border-radius: 4px;
+}
+html[data-theme] .zc-tools {
+  width: 65px;
+  background: var(--zy-subtle) !important;
+  border-color: var(--zs-line) !important;
+  padding: 12px 0;
+  z-index: 32;
+}
+html[data-theme] .zc-tools > div:first-child {
+  gap: 3px;
+}
+html[data-theme] .zc-tools > div:first-child > button {
+  gap: 5px;
+  padding: 10px 0 9px;
+  width: 54px;
+  border-radius: 10px;
+  box-shadow: none !important;
+  font-weight: 415 !important;
+  color: var(--zy-text-secondary) !important;
+}
+html[data-theme] .zc-tools > div:first-child > button > svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.65;
+}
+html[data-theme] .zc-tools > div:first-child > button > span {
+  font-size: 11px;
+  line-height: 16px;
+}
+html[data-theme] .zc-tools > div:first-child > button:is(:hover, :focus-visible) {
+  background: var(--zy-hover) !important;
+  color: var(--zy-text) !important;
+}
+html[data-theme] .zc-tools > div:first-child > button[aria-pressed='true'] {
+  background: var(--zy-accent-soft) !important;
+  color: var(--zy-accent) !important;
+}
+html[data-theme] .zc-stage {
+  container: zc-stage / inline-size;
+  background: var(--zy-app);
+}
+html[data-theme] .zc-stage .react-flow {
+  background-color: var(--zy-app);
+}
+html[data-theme] .zc-stage .scene-commands,
+html[data-theme] .zc-stage .zc-zoom,
+html[data-theme] .zc-stage .scene-writer {
+  box-shadow:
+    0 3px 13px #00000012,
+    inset 0 1px #ffffff04 !important;
+  background: var(--zc-toolbar) !important;
+  border: 1px solid var(--zs-line) !important;
+  border-radius: 12px !important;
+  backdrop-filter: blur(16px);
+}
+html[data-theme] .zc-stage .scene-commands {
+  top: 16px;
+  gap: 0;
+  padding: 4px;
+}
+html[data-theme] .scene-commands button {
+  border-radius: 8px;
+  color: var(--zy-text-body);
+  padding: 8px 11px;
+}
+html[data-theme] .scene-commands button.warn {
+  color: var(--zy-accent);
+  font-weight: 570;
+  background-color: var(--zy-accent-soft);
+}
+html[data-theme] .scene-commands button:hover {
+  color: var(--zy-text);
+}
+.zc-stage .scene-commands button svg {
+  flex-shrink: 0;
+}
+.zc-stage .scene-commands button:hover svg {
+  color: inherit;
+}
+.zc-stage .react-flow__background {
+  opacity: 0.7;
+}
+.zc-stage .zc-zoom {
+  padding-block: 5px !important;
+}
+.zc-stage .zc-zoom > button svg {
+  width: 15px;
+  height: 15px;
+}
+.zc-stage .zc-zoom > button,
+.zc-stage .zc-zoom > div > button {
+  border-radius: 7px !important;
+}
+.zc-stage .zc-zoom > button:hover,
+.zc-stage .zc-zoom > div > button:hover {
+  background-color: var(--zy-hover) !important;
+}
+.zc-stage .scene-title {
+  letter-spacing: 0.006em;
+  font-weight: 500;
+}
+.zi-advanced {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: var(--zc-scrim);
+  backdrop-filter: blur(7px);
+  z-index: 41;
+  pointer-events: auto;
+}
+.zi-advanced-modal {
+  z-index: 120 !important;
+}
+.zi-deck {
+  position: relative;
+  max-height: calc(100% - 16px);
+  width: max-content;
+  max-width: calc(100% - 24px);
+  border-radius: 18px;
+  box-shadow: var(--zs-shadow-high);
+  background: var(--zy-surface);
+  border: 1px solid var(--zs-line);
+}
+.zi-deck > header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px 10px 19px;
+  border-bottom: 1px solid var(--zs-line);
+  color: var(--zy-text);
+  font-size: 14px;
+}
+.zi-deck > header svg {
+  color: var(--zy-accent);
+}
+.zi-deck > header b {
+  font-weight: 610;
+  white-space: nowrap;
+}
+.zi-deck > header span {
+  max-width: 460px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 12px;
+  color: var(--zy-text-secondary);
+  margin-right: auto;
+}
+.zi-deck > header button svg {
+  color: inherit;
+}
+html[data-theme] .zi-deck > div.pointer-events-auto {
+  box-shadow: none !important;
+  border: none !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+.zi-deck > div.pointer-events-auto {
+  max-width: min(790px, calc(100cqw - 28px));
+  width: min(770px, calc(100cqw - 28px));
+  padding: 18px;
+}
+.zi-deck textarea {
+  font-size: 13px !important;
+  line-height: 1.8 !important;
+}
+.zi-deck .grid button > span.h-5 {
+  width: 16px;
+  height: 16px;
+  border-radius: 6px;
+}
+.zi-deck .grid button > span {
+  font-weight: 530;
+}
+@media (max-width: 1280px) {
+  .zc-bar select {
+    flex-basis: 124px;
+  }
+  .zc-tray {
+    gap: 3px;
+  }
+  .zc-tray .zc-room-btn kbd {
+    display: none;
+  }
+  .zc-tray > button {
+    font-size: 11px !important;
+  }
+  .zc-bar .board-count {
+    display: none;
+  }
+}
+@media (max-width: 1140px) {
+  .zc-bar > div:first-child {
+    gap: 3px;
+  }
+  .zc-bar select {
+    flex-basis: 91px;
+    max-width: 116px;
+  }
+  .zc-bar .zc-tray > button {
+    gap: 4px;
+  }
+  .zc-bar .zc-tray > button:nth-child(2) > span {
+    height: 6px;
+    width: 6px;
+  }
+  .zc-bar .zc-tray > button:not(:first-child) {
+    padding-inline: 5px !important;
+  }
+  .zc-tray > div:last-child > button {
+    padding-inline: 10px;
+  }
+  .zc-bar .zc-tray > div:not(:last-child) {
+    padding: 0 !important;
+  }
+}
+@media (max-width: 1020px) {
+  .zc-bar select,
+  .zc-bar select + span {
+    display: none;
+  }
+}
+@container zc-stage (max-width:780px) {
+  .zc-stage .scene-commands button {
+    padding: 8px 7px !important;
+    font-size: 11px;
+  }
+  .zc-stage .scene-commands i {
+    margin-inline: 3px;
+  }
+}
+@container zc-stage (max-width:575px) {
+  .zc-stage .scene-commands button svg {
+    display: none;
+  }
+  .zc-stage .scene-commands button {
+    padding: 8px 7px !important;
+  }
+  .zc-stage .zc-zoom {
+    left: 9px;
+    bottom: 10px;
+  }
+  .zc-stage .scene-writer {
+    right: 9px;
+    bottom: 10px;
+  }
+}
+
+/* Keep the frame free of controls until the editor approaches or plays it. */
+.zc-play {
+  transition: opacity 0.16s;
+}
+.zc-node:not(:hover, :focus-within, [data-playing='true']) .zc-play {
+  background: transparent !important;
+}
+.zc-node:not(:hover, :focus-within, [data-playing='true']) .zc-play > *:not(:first-child) {
+  visibility: hidden;
+}
+.zc-node:not(:hover, :focus-within, [data-playing='true']) .zc-play > button:first-child {
+  background: #0a0e1c7a !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 8px #0002;
+  border: 1px solid #ffffff30;
+  color: white !important;
+  width: 32px;
+  height: 32px;
+}
+.zc-node:not(:hover, :focus-within, [data-playing='true']) .zc-play > button:first-child svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+  stroke-width: 1.5;
+}
+.zc-node :is(.scene-title, .zc-audio) {
+  font-variant-numeric: tabular-nums;
+}
+html[data-theme] .zc-node-actions {
+  border-radius: 12px !important;
+  box-shadow: var(--zs-shadow-high) !important;
+  background: var(--zc-toolbar) !important;
+  backdrop-filter: blur(18px);
+  min-height: 36px;
+  max-width: calc(100cqw - 32px);
+  overflow: auto;
+  scrollbar-width: none;
+}
+html[data-theme] .zc-node-actions button {
+  border-radius: 8px !important;
+  font-size: 12px !important;
+  flex-shrink: 0;
+}
+html[data-theme] .zc-node-actions .zc-spark {
+  background: var(--zy-accent) !important;
+  box-shadow: none !important;
+  width: 13px;
+  height: 13px;
+  border-radius: 0;
+  clip-path: polygon(50% 0, 66% 34%, 100% 50%, 66% 66%, 50% 100%, 34% 66%, 0 50%, 34% 34%);
+}
+html[data-theme] .zc-node[data-moving='false'] .zc-card {
+  background: var(--zy-surface) !important;
+  border-color: var(--zs-line) !important;
+  box-shadow:
+    0 2px 5px #06081410,
+    0 10px 24px -10px #00000020 !important;
+}
+html[data-theme] .react-flow__node.selected .zc-node[data-moving='false'] .zc-card {
+  box-shadow:
+    0 0 0 3px var(--zy-accent),
+    0 0 0 8px var(--zy-accent-soft),
+    0 18px 30px -10px #0002 !important;
+}
+html[data-theme] .react-flow__node:not(.selected):hover .zc-node[data-moving='false'] .zc-card {
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--zy-accent) 70%, transparent),
+    0 12px 25px -7px #0002 !important;
+}
+html[data-theme] .react-flow__node.selected .scene-title .truncate {
+  color: var(--zy-accent) !important;
+}
+html[data-theme] .zc-node .zc-audio {
+  background: linear-gradient(
+    130deg,
+    color-mix(in srgb, var(--zy-surface) 84%, #8971e7),
+    var(--zy-surface) 94%
+  ) !important;
+  color: var(--zy-text-body);
+}
+html[data-theme] .zc-node .zc-audio [data-wave-peaks] {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding-inline: 3px;
+}
+html[data-theme] .zc-node .zc-audio [data-wave-peaks] > span {
+  background: color-mix(in srgb, var(--zy-text-secondary) 59%, #8977e4) !important;
+}
+html[data-theme] .zc-node .zc-audio [data-wave-peaks] > .zc-played {
+  background: var(--zy-accent) !important;
+}
+html[data-theme] .zc-node .zc-audio [data-wave-peaks] > div {
+  background: var(--zy-accent) !important;
+  box-shadow: none !important;
+}
+html[data-theme] .zc-node .zc-audio .font-mono {
+  color: var(--zy-text-secondary) !important;
+  font-size: 12px !important;
+  font-family: inherit !important;
+}
+html[data-theme] .zc-node .zc-audio button {
+  background: var(--zy-btn-dark) !important;
+  color: var(--zy-btn-dark-text) !important;
+}
+.zc-stage:is([data-tier='overview'], [data-tier='map']) .zc-node .scene-title {
+  font-size: 16px !important;
+  gap: 3px;
+}
+.zc-stage:is([data-tier='overview'], [data-tier='map']) .zc-node .scene-title .truncate {
+  font-size: inherit !important;
+}
+.zc-stage:is([data-tier='overview'], [data-tier='map']) .zc-node .scene-title :is(.font-mono, .scene-dim) {
+  font-family: inherit !important;
+  font-size: 14px !important;
+}
+.zc-stage:is([data-tier='overview'], [data-tier='map']) .zc-node .scene-title .rounded-full {
+  font-size: 11px !important;
+  font-weight: 530;
+}
+.zc-stage[data-tier='map'] .zc-node .scene-title {
+  font-size: 20px !important;
+}
+.zc-stage[data-tier='map'] .zc-node .scene-title :is(.rounded-full, span.font-mono, .scene-dim) {
+  display: none;
+}
+
+.zc-empty {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 11;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+.zc-empty::before {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  z-index: -1;
+  background: radial-gradient(
+    ellipse 45% 43% at 50% 46%,
+    color-mix(in srgb, var(--zy-accent) 7%, transparent),
+    transparent 92%
+  );
+}
+.zc-first {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  max-width: calc(100cqw - 32px);
+  padding-bottom: 24px;
+}
+.zc-first h2 {
+  font-size: 24px;
+  line-height: 1.45;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  color: var(--zy-text);
+}
+.zc-first p {
+  font-size: 13px;
+  color: var(--zy-text-secondary);
+  margin: 8px 0 24px;
+  line-height: 1.8;
+}
+.zc-cards {
+  position: relative;
+  width: 320px;
+  height: 135px;
+  margin-bottom: 15px;
+}
+.zc-cards div {
+  position: absolute;
+  left: 50%;
+  top: 18px;
+  width: 137px;
+  height: 88px;
+  border: 3px solid var(--zy-surface);
+  border-radius: 13px;
+  box-shadow:
+    0 0 0 1px var(--zs-line),
+    0 8px 24px -3px #12162225,
+    0 21px 34px -12px #07091634;
+  transform: translate(-50%, 0) rotate(-1.8deg);
+  transition: transform 0.42s var(--zs-ease);
+}
+.zc-cards div:first-child {
+  transform: translate(-108%, 10px) rotate(-13deg) scale(0.86);
+}
+.zc-cards div:nth-child(2) {
+  transform: translate(8%, 10px) rotate(12deg) scale(0.86);
+}
+.zc-first:has(.zc-starts button:hover) .zc-cards div:first-child {
+  transform: translate(-119%, 13px) rotate(-17deg) scale(0.89);
+}
+.zc-first:has(.zc-starts button:hover) .zc-cards div:nth-child(2) {
+  transform: translate(19%, 13px) rotate(17deg) scale(0.89);
+}
+.zc-first:has(.zc-starts button:hover) .zc-cards div:last-child {
+  transform: translate(-50%, -4px) rotate(0) scale(1.04);
+}
+.zc-cards img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: 73% 50%;
+}
+.zc-cards i {
+  position: absolute;
+  top: calc(50% - 4px);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 2px solid var(--zy-surface);
+  background: var(--zy-text-secondary);
+}
+.zc-cards i:first-of-type {
+  left: -6px;
+}
+.zc-cards i:last-child {
+  right: -6px;
+}
+.zc-cards div:last-child i {
+  background: var(--zy-accent);
+}
+.zc-starts {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  padding: 6px;
+  border-radius: 15px;
+  background: var(--zc-toolbar);
+  backdrop-filter: blur(20px);
+  box-shadow:
+    0 6px 19px #00000009,
+    0 2px 6px #00000006;
+  border: 1px solid var(--zs-line);
+}
+.zc-starts button,
+.zc-learn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition:
+    background-color 0.14s,
+    color 0.18s,
+    transform 0.2s var(--zs-ease);
+}
+.zc-starts button {
+  height: 38px;
+  padding: 0 13px;
+  border-radius: 10px;
+}
+.zc-single {
+  color: var(--zy-text-body);
+}
+.zc-single svg,
+.zc-learn svg:first-child {
+  stroke-width: 1.65;
+  color: var(--zy-text-secondary);
+}
+.zc-single:hover {
+  background: var(--zy-hover);
+  color: var(--zy-text);
+}
+.zc-single:hover svg {
+  color: var(--zy-accent);
+}
+.zc-learn {
+  font-size: 12px;
+  margin-top: 17px;
+  color: var(--zy-text-secondary);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+.zc-learn:hover {
+  color: var(--zy-text);
+  background: var(--zy-hover);
+}
+.zc-learn svg:last-child {
+  transition: transform 0.2s var(--zs-ease);
+}
+.zc-learn:hover svg:last-child {
+  transform: translateX(3px);
+}
+.zc-first button:active {
+  transform: scale(0.965);
+}
+@container zc-stage (max-width:610px) {
+  .zc-first h2 {
+    font-size: 20px;
+  }
+  .zc-first p {
+    font-size: 12px;
+  }
+  .zc-starts {
+    gap: 3px;
+    max-width: 100%;
+    font-size: 12px;
+  }
+  .zc-starts button {
+    padding-inline: 9px;
+  }
+  .zc-single {
+    gap: 5px;
+  }
+  .zc-cards {
+    transform: scale(0.9);
+  }
+}
+@container zc-stage (max-width:452px) {
+  .zc-starts {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .zc-starts .zc-add-local {
+    flex: 1 0 100%;
+  }
+  .zc-cards {
+    max-width: 96%;
+    transform: scale(0.78);
+  }
+}
+@media (max-height: 630px) {
+  .zc-cards {
+    height: 92px;
+    margin: -26px 0 20px;
+    transform: scale(0.8);
+  }
+  .zc-first p {
+    margin-bottom: 10px;
+  }
+  .zc-learn {
+    margin-top: 11px;
+  }
+}
+
+.zc-ref-tag {
+  position: absolute;
+  top: 9px;
+  left: 10px;
+  display: block;
+  background: #0a0d159e;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 510;
+  line-height: 21px;
+  padding: 0 7px;
+  border-radius: 6px;
+  pointer-events: none;
+  backdrop-filter: blur(9px);
+}
+.zs-board .zc-stage .scene-commands button {
+  flex-shrink: 0;
+}
+.zc-drawer ~ .zc-stage .zc-empty {
+  left: clamp(288px, 28vw, 364px);
+}
+@container zc-stage (max-width:765px) {
+  .zc-drawer ~ .zc-stage .zc-empty {
+    visibility: hidden;
+  }
+}
+@container zc-stage (max-width:465px) {
+  .zc-zoom .zc-soft {
+    display: none;
+  }
+}
+
+.zs-board :has(> div input[data-node-filter]):focus-within + #zs-results [data-cursor='true'],
+.zs-board:has(input[data-node-filter]:focus) #zs-results [data-cursor='true'] {
+  background: var(--zy-accent-soft) !important;
+  color: var(--zy-text) !important;
+  box-shadow: 0 0 0 1px var(--zy-accent) inset;
+}
+.zs-result-foot {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 4px;
+  border-top: 1px solid var(--zy-border);
+  padding: 10px 9px;
+  color: var(--zy-text-secondary);
+  font-size: 11px;
+}
+.zs-result-foot span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.zs-result-foot kbd {
+  color: var(--zy-text-secondary);
+  border-radius: 5px;
+  background: var(--zy-muted);
+  padding: 0 4px;
+  line-height: 18px;
+  min-width: 17px;
+  text-align: center;
+  border: 1px solid var(--zy-border);
+  font-family: inherit;
+}
+.zs-result-foot kbd + kbd {
+  margin-left: -2px;
+}
+.zc-stage .scene-title .scene-status[data-static='true'][data-state='待生成'] {
+  display: none;
+}
+.zc-stage[data-tier='overview'] .scene-title .scene-status:is([data-state='待生成'], [data-state='已完成']) {
+  padding: 3px;
+  gap: 0;
+  box-shadow: none !important;
+  background: none !important;
+}
+.zc-stage[data-tier='overview']
+  .scene-title
+  .scene-status:is([data-state='待生成'], [data-state='已完成'])
+  span:last-child {
+  display: none;
+}
+.zc-stage[data-tier='overview']
+  .scene-title
+  .scene-status:is([data-state='待生成'], [data-state='已完成'])
+  span:first-child {
+  width: 8px;
+  height: 8px;
+}

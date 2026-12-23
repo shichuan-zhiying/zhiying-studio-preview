@@ -1,0 +1,491 @@
+/* Draft-only import. Keep styles inside the document toolbar and native modal. */
+.desk-editor-label .di-picker {
+  display: none !important;
+}
+.desk-editor-label .di-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+.desk-editor-label .di-open svg {
+  color: color-mix(in srgb, var(--zy-accent) 81%, var(--zy-text));
+}
+html body #docInner textarea.di-drag {
+  background: color-mix(in srgb, var(--zy-accent) 6%, var(--zy-surface)) !important;
+  outline: 2px dashed var(--zy-accent) !important;
+  outline-offset: -2px;
+}
+#di-import-dialog,
+#docInner .di-notice {
+  --di-line: color-mix(in srgb, var(--zy-text, #231f1d) 13%, transparent);
+  --di-fg: var(--zy-text, #231f1d);
+  --di-body: var(--zy-text-body, #433d36);
+  --di-paper: var(--zy-surface, #fff);
+  --di-sub: var(--zy-subtle, #f4f2ef);
+  --di-hover: var(--zy-hover, #edece9);
+  --di-note: color-mix(in srgb, var(--zy-text-secondary, #69665f) 76%, var(--di-fg));
+  --di-accent: color-mix(in srgb, var(--zy-accent, #df6f44) 78%, var(--di-fg));
+  --di-alert: color-mix(in srgb, var(--zy-bad, #cf6047) 68%, var(--di-fg));
+  --di-good: color-mix(in srgb, var(--zy-ok, #278465) 65%, var(--di-fg));
+  color: var(--di-fg);
+  font:
+    13px/1.55 'Segoe UI Variable Text',
+    'Segoe UI',
+    'PingFang SC',
+    'Microsoft YaHei UI',
+    'Microsoft YaHei',
+    sans-serif;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+dialog#di-import-dialog {
+  width: min(652px, calc(100vw - 36px));
+  max-width: none;
+  max-height: calc(100dvh - 42px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--di-line);
+  border-radius: 20px;
+  box-sizing: border-box;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--di-paper);
+  box-shadow:
+    inset 0 1px 0 #ffffff0b,
+    0 26px 95px -19px #06081166,
+    0 6px 18px #06081114;
+  --di-pad: 24px;
+}
+dialog#di-import-dialog[open] {
+  animation: di-open 0.19s cubic-bezier(0.2, 0.78, 0.28, 1) both;
+}
+#di-import-dialog::backdrop {
+  background: #0c0d134d;
+  backdrop-filter: blur(8px) saturate(0.8);
+}
+html[data-theme-mode='dark'] #di-import-dialog::backdrop,
+html[data-theme='studio_dark'] #di-import-dialog::backdrop {
+  background: #05060985;
+}
+#di-import-dialog :is(p, h2, pre) {
+  margin: 0;
+  letter-spacing: normal;
+}
+#di-import-dialog *,
+#docInner .di-notice * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+#di-import-dialog svg,
+#docInner .di-notice svg {
+  display: block;
+  flex: none;
+}
+#di-import-dialog button,
+html[data-theme] body .app #main #docInner .di-notice button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px;
+  min-height: 32px;
+  margin: 0 !important;
+  padding: 6px 11px !important;
+  border: 0 !important;
+  border-radius: 9px !important;
+  background: none !important;
+  color: var(--di-body) !important;
+  box-shadow: none !important;
+  font:
+    500 13px/1.4 'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif !important;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color 0.15s,
+    color 0.15s,
+    transform 0.14s,
+    opacity 0.15s;
+}
+#di-import-dialog button:enabled:hover,
+html[data-theme] body .app #main #docInner .di-notice button:hover {
+  background: var(--di-hover) !important;
+  color: var(--di-fg) !important;
+}
+#di-import-dialog button:enabled:active {
+  transform: scale(0.97);
+}
+#di-import-dialog button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#di-import-dialog button.di-confirm {
+  color: var(--zy-btn-dark-text, #fff) !important;
+  background: var(--zy-btn-dark, #252524) !important;
+  padding-inline: 15px !important;
+  min-height: 36px;
+  font-weight: 600 !important;
+}
+#di-import-dialog button.di-confirm:enabled:hover {
+  background: color-mix(in srgb, var(--zy-btn-dark, #252524) 90%, var(--di-paper)) !important;
+  color: var(--zy-btn-dark-text, #fff) !important;
+}
+#di-import-dialog button.di-icon,
+html[data-theme] body .app #main #docInner .di-notice button.di-icon {
+  width: 30px;
+  min-height: 30px !important;
+  height: 30px !important;
+  flex: none;
+  padding: 5px !important;
+  color: var(--di-note) !important;
+}
+#di-import-dialog :is(button, pre):focus-visible,
+#di-import-dialog .di-option:has(input:focus-visible),
+.desk-editor-label .di-open:focus-visible,
+#docInner .di-notice button:focus-visible {
+  outline: 2px solid var(--zy-accent, #df6f44) !important;
+  outline-offset: 2px;
+}
+#di-import-dialog h2:focus {
+  outline: 0;
+}
+#di-import-dialog .di-header,
+#di-import-dialog .di-preview-head,
+#di-import-dialog .di-loading,
+#di-import-dialog .di-footer,
+#di-import-dialog .di-position,
+#di-import-dialog .di-pager,
+#di-import-dialog .di-modes,
+#di-import-dialog .di-option,
+#di-import-dialog .di-error,
+#docInner .di-notice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+#di-import-dialog .di-header {
+  padding: 22px var(--di-pad) 19px;
+  background: none;
+  gap: 13px;
+  color: inherit;
+  height: auto;
+  position: static;
+}
+#di-import-dialog .di-header .di-icon {
+  align-self: flex-start;
+  margin: -3px -6px 0 0 !important;
+}
+#di-import-dialog .di-identity {
+  flex: 1;
+}
+#di-import-dialog h2 {
+  color: var(--di-fg);
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+#di-import-dialog .di-filename {
+  margin-top: 3px;
+  color: var(--di-note);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#di-import-dialog .di-file-mark {
+  --di-mark: #8c6bef;
+  flex: none;
+  position: relative;
+  width: 36px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  padding-top: 5px;
+  border-radius: 6px 10px 6px 6px;
+  color: white;
+  background: linear-gradient(
+    147deg,
+    color-mix(in srgb, var(--di-mark) 63%, #fff) 0%,
+    var(--di-mark) 56%,
+    color-mix(in srgb, var(--di-mark) 74%, #261563)
+  );
+  box-shadow:
+    inset 0 1.5px 1px #ffffff5c,
+    inset 0 -1px #02054055,
+    0 3px 10px color-mix(in srgb, var(--di-mark) 19%, transparent);
+  font:
+    650 19px/1 'Segoe UI',
+    sans-serif;
+}
+#di-import-dialog .di-file-mark::after {
+  content: '';
+  position: absolute;
+  right: -0.5px;
+  top: -0.5px;
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(45deg, #fff9 49%, var(--di-paper) 51%);
+  border-bottom-left-radius: 4px;
+}
+#di-import-dialog .di-file-mark[data-type='docx'] {
+  --di-mark: #4b83ed;
+}
+#di-import-dialog .di-file-mark[data-type='txt'] {
+  --di-mark: #259a86;
+}
+#di-import-dialog .di-contents {
+  padding: 0 var(--di-pad);
+}
+#di-import-dialog .di-preview-head {
+  margin-bottom: 9px;
+  line-height: 1.4;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: var(--di-note);
+}
+#di-import-dialog .di-preview-head strong {
+  color: var(--di-body);
+  font-weight: 590;
+}
+#di-import-dialog .di-pager {
+  margin-left: auto;
+  gap: 2px;
+  font-variant-numeric: tabular-nums;
+}
+#di-import-dialog .di-pager .di-icon {
+  width: 24px;
+  height: 24px !important;
+  min-height: 24px !important;
+}
+#di-import-dialog .di-paper {
+  padding: 17px 18px;
+  white-space: pre-wrap;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  overflow: auto;
+  overscroll-behavior: contain;
+  min-height: min(27vh, 156px);
+  max-height: min(42vh, 385px);
+  font:
+    14px/1.85 'Cascadia Mono',
+    'Consolas',
+    'Microsoft YaHei UI',
+    sans-serif;
+  text-align: left;
+  color: var(--di-body);
+  tab-size: 4;
+  background: color-mix(in srgb, var(--di-sub) 70%, var(--di-paper));
+  border: 1px solid var(--di-line);
+  border-radius: 12px;
+  user-select: text;
+}
+#di-import-dialog .di-tip {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--di-note);
+}
+#di-import-dialog .di-position {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 17px;
+  padding-top: 15px;
+  border-top: 1px solid var(--di-line);
+}
+#di-import-dialog .di-modes {
+  border-radius: 10px;
+  background: var(--di-sub);
+  border: 1px solid var(--di-line);
+  padding: 3px;
+  gap: 1px;
+}
+#di-import-dialog .di-option {
+  position: relative;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 7px;
+  user-select: none;
+  cursor: pointer;
+  font-size: 12.5px;
+  line-height: 1.4;
+  transition:
+    color 0.15s,
+    background-color 0.15s;
+  color: var(--di-note);
+}
+#di-import-dialog .di-option input {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: 0 !important;
+  padding: 0 !important;
+  opacity: 0;
+  width: 1px !important;
+  height: 1px !important;
+  pointer-events: none;
+}
+#di-import-dialog .di-option:hover {
+  color: var(--di-fg);
+}
+#di-import-dialog .di-option:has(input:checked) {
+  color: var(--di-fg);
+  font-weight: 600;
+  background: var(--di-paper);
+  box-shadow:
+    0 1px 5px #02040d18,
+    0 0 0 1px #02040d08;
+}
+#di-import-dialog .di-option:has(input:checked) svg {
+  color: var(--di-accent);
+}
+#di-import-dialog .di-explain {
+  font-size: 12px;
+  color: var(--di-note);
+}
+#di-import-dialog .di-footer {
+  justify-content: flex-end;
+  padding: 20px var(--di-pad) 21px;
+  gap: 9px;
+  position: static;
+}
+#di-import-dialog .di-shortcut {
+  margin-right: auto;
+  font-size: 12px;
+  color: var(--di-note);
+}
+#di-import-dialog .di-shortcut kbd {
+  display: inline-block;
+  font:
+    500 11px/1.35 'Segoe UI',
+    sans-serif;
+  white-space: nowrap;
+  background: var(--di-sub);
+  border: 1px solid var(--di-line);
+  border-radius: 5px;
+  padding: 2px 5px;
+  color: var(--di-body);
+}
+#di-import-dialog .di-loading,
+#di-import-dialog .di-error {
+  margin: 0 var(--di-pad);
+  padding: 16px;
+  color: var(--di-body);
+  background: var(--di-sub);
+  border: 1px solid var(--di-line);
+  border-radius: 12px;
+}
+#di-import-dialog .di-loading {
+  margin-bottom: var(--di-pad);
+}
+#di-import-dialog .di-loading button {
+  margin-left: auto !important;
+}
+#di-import-dialog .di-error {
+  align-items: flex-start;
+  gap: 11px;
+}
+#di-import-dialog .di-error svg {
+  color: var(--di-alert);
+  margin-top: 1px;
+}
+#di-import-dialog .di-error p {
+  margin-top: 5px;
+  color: var(--di-note);
+}
+#di-import-dialog .di-warn {
+  color: var(--di-alert);
+}
+html[data-theme] body .app #main #docInner .di-notice {
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0 0 11px;
+  padding: 5px 8px 5px 12px;
+  font-size: 12.5px;
+  background: color-mix(in srgb, var(--di-good) 8%, var(--di-paper));
+  border: 1px solid color-mix(in srgb, var(--di-good) 22%, transparent);
+  border-radius: 10px;
+  color: var(--di-body);
+}
+#docInner .di-notice > svg {
+  color: var(--di-good);
+  margin-right: 3px;
+}
+#docInner .di-notice > span {
+  flex: 1;
+  min-width: min(180px, 100%);
+}
+html[data-theme] body .app #main #docInner .di-notice.di-warn {
+  background: color-mix(in srgb, var(--di-alert) 8%, var(--di-paper));
+  border-color: color-mix(in srgb, var(--di-alert) 21%, transparent);
+}
+#docInner .di-notice.di-warn > svg {
+  color: var(--di-alert);
+}
+html[data-theme] body .app #main #docInner .di-notice button.di-undo {
+  color: var(--di-good) !important;
+  font-size: 12px !important;
+}
+.di-spin {
+  animation: di-spin 0.9s linear infinite;
+}
+@keyframes di-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes di-open {
+  from {
+    opacity: 0.2;
+    transform: translateY(6px) scale(0.988);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (max-width: 565px), (max-height: 590px) {
+  dialog#di-import-dialog {
+    --di-pad: 16px;
+    max-height: calc(100dvh - 22px);
+    width: calc(100vw - 22px);
+  }
+  #di-import-dialog .di-header {
+    padding-block: 16px 14px;
+  }
+  #di-import-dialog .di-paper {
+    font-size: 13px;
+    padding: 13px 14px;
+    max-height: 34vh;
+  }
+  #di-import-dialog .di-footer {
+    flex-wrap: wrap;
+    padding-block: 14px;
+  }
+  #di-import-dialog .di-position {
+    margin-top: 12px;
+    padding-top: 10px;
+  }
+}
+@media (max-width: 495px) {
+  #di-import-dialog .di-shortcut {
+    flex-basis: 100%;
+  }
+  #di-import-dialog .di-preview-head {
+    gap: 6px;
+  }
+  #di-import-dialog .di-explain {
+    flex-basis: 100%;
+  }
+}
+@media (max-width: 370px) {
+  #di-import-dialog .di-option {
+    font-size: 12px;
+    gap: 4px;
+    padding: 7px 9px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #di-import-dialog,
+  #di-import-dialog .di-spin {
+    animation: none !important;
+  }
+}

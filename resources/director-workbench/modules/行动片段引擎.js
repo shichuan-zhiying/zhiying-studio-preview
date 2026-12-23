@@ -1,0 +1,35 @@
+/* Original on-demand choreography. A clip stores a recipe, not an ever-growing frame array.
+   Metres, seconds, Y up. This is controlled rehearsal, not a dynamics solver. */
+(function(g){
+ 'use strict';const H=g.ZYHumanMotion||(typeof require==='function'?require('./人体步态.js'):null),copy=x=>JSON.parse(JSON.stringify(x)),clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),TAU=2*Math.PI;
+ const ease=x=>{x=clamp(x,0,1);return x*x*x*(x*(x*6-15)+10);},pulse=(t,a,b,c,d)=>ease((t-a)/(b-a))*(1-ease((t-c)/(d-c)));
+ function duration(v=20){if(typeof v!=='number'||!Number.isFinite(v)||v<.1||v>Number.MAX_SAFE_INTEGER/1000)throw Error('时长需为正数，并在浏览器时间精度范围内');return v;}
+ function normalize(v){
+  if(v?.type!=='procedural'||v.schema!=='zy-action-clip/1'||!['chase','fight'].includes(v.kind)||typeof v.id!=='string'||!/^[\w-]{1,100}$/.test(v.id)||!v.source||!Array.isArray(v.source.actors)||v.source.actors.length>12||!Array.isArray(v.source.props)||v.source.props.length>24||!v.source.camera)throw Error('动作片段格式无效');
+  const s=copy(v.source);if(!['yaw','pitch','distance','focal'].every(k=>Number.isFinite(s.camera[k]))||!Array.isArray(s.camera.target)||s.camera.target.length!==3||s.camera.target.some(n=>!Number.isFinite(n)))throw Error('行动源相机无效');for(const p of s.props)if(!p||typeof p.id!=='string'||!['x','z'].every(k=>Number.isFinite(p[k]))||Math.abs(p.x)>9999||Math.abs(p.z)>9999)throw Error('行动源道具无效');for(const a of s.actors)if(!a||typeof a.id!=='string'||!/^[\w-]{1,100}$/.test(a.id)||!['x','z','yaw','height'].every(k=>Number.isFinite(a[k]))||Math.abs(a.x)>9999||Math.abs(a.z)>9999||a.height<.5||a.height>1.5)throw Error('动作片段人物无效');
+  if(v.kind==='fight'&&s.actors.length<2||!s.actors.length)throw Error('动作片段人物不足');const tempo=v.tempo??1.15;if(!Number.isFinite(tempo)||tempo<.5||tempo>2)throw Error('动作节奏范围为 0.5–2');if(JSON.stringify(s).length>200000)throw Error('动作源数据过大');
+  return {type:'procedural',schema:v.schema,id:v.id,name:String(v.name||'连续行动').slice(0,60),kind:v.kind,duration:duration(v.duration),tempo,source:s};
+ }
+ function create(scene,kind,id,seconds=20,tempo=1.15){if((scene.takes||[]).length>=3)throw Error('最多保存 3 段行动，请先导出或删除一段');return normalize({type:'procedural',schema:'zy-action-clip/1',id,name:kind==='chase'?'连续跑动 · 稳定步态':'连续攻防 · 交替回应',kind,duration:seconds,tempo,source:{actors:scene.actors,props:scene.props,camera:scene.camera,crowd:scene.crowd||{enabled:false}}});}
+ function rootBasis(c){const [a,b]=c.source.actors,dx=b?b.x-a.x:1,dz=b?b.z-a.z:0,n=Math.hypot(dx,dz)||1;return{a,b,u:[dx/n,dz/n],center:[a.x+dx*.5,a.z+dz*.5]};}
+ function sample(clip,time,continuous=false){
+  if(!Number.isFinite(time)||time<0)throw Error('预演时间无效');const t=continuous?time:Math.min(time,clip.duration),actors=copy(clip.source.actors),props=copy(clip.source.props),camera=copy(clip.source.camera),fadeIn=ease(t/.65),fadeOut=continuous?1:1-ease((t-clip.duration+.8)/.8);
+  if(clip.kind==='chase'){
+   // Closed running track stays near the scene. No teleport when continuous time crosses a segment.
+   const speed=2.8*clip.tempo,R=6,accel=Math.min(.65,clip.duration/4),decel=Math.min(.8,clip.duration/4),integral=u=>u**6-3*u**5+2.5*u**4,ta=clamp(t/accel,0,1),tb=continuous?0:clamp((t-clip.duration+decel)/decel,0,1),arc=speed*(t<accel?accel*integral(ta):t-accel*.5)-speed*decel*integral(tb),theta=arc/R,baseYaw=clip.source.actors[0].yaw||0,ux=Math.sin(baseYaw),uz=Math.cos(baseYaw),nx=uz,nz=-ux;
+   actors.slice(0,2).forEach((a,i)=>{const s=clip.source.actors[i],first=clip.source.actors[0],dx=s.x-first.x,dz=s.z-first.z,co=Math.cos(theta),si=Math.sin(theta),vx=R*si*nx+R*co*ux-dx*si+dz*co,vz=R*si*nz+R*co*uz-dx*co-dz*si,radius=Math.hypot(vx,vz),rate=radius/R;a.x=first.x+nx*R*(1-co)+ux*R*si+dx*co+dz*si;a.z=first.z+nz*R*(1-co)+uz*R*si-dx*si+dz*co;a.yaw=Math.atan2(vx,vz);const gait=H.sample({...a,motion:{mode:'run',speed:speed*rate,stride:1.85,phase:i*.18}},t,{distance:arc*rate,speed:speed*rate*(ease(ta)-ease(tb))});a.joints=gait.joints;a.rootY=gait.rootY;a.pose='站立';a.contactMotion=true;a.motion={mode:'none',speed:1,stride:1,phase:0};});
+  }else{
+   const basis=rootBasis(clip),u=basis.u,n=[u[1],-u[0]],intro=.7,beat=1.35/clip.tempo,elapsed=Math.max(0,t-intro),round=Math.floor(elapsed/beat),p=(elapsed/beat)%1,attack=pulse(p,.08,.23,.28,.49)*fadeIn*fadeOut,response=pulse(p,.22,.32,.43,.66)*fadeIn*fadeOut,shift=pulse(p,.02,.13,.50,.8)*fadeIn*fadeOut;
+   const a=actors[0],b=actors[1],entry=ease(t/.7),originalDistance=Math.hypot(basis.b.x-basis.a.x,basis.b.z-basis.a.z),spacing=originalDistance+(1.04-originalDistance)*entry,attacker=round%2,variant=round%3;
+   actors.slice(0,2).forEach((a,i)=>{const attacking=i===attacker,sign=i===0?-1:1,origin=sign*spacing/2,along=origin+(attacking?-sign*.045*attack:sign*.065*response),side=(attacking?0:variant===2?.12*response:0);a.x=basis.center[0]+u[0]*along+n[0]*side;a.z=basis.center[1]+u[1]*along+n[1]*side;a.yaw=Math.atan2(-sign*u[0],-sign*u[1]);a.pose='站立';a.motion={mode:'none',speed:1,stride:1,phase:0};a.contactMotion=true;a.rootY=.865-(attacking?.025*attack:.075*response);
+    const j={'spine:x':.07+(attacking?.08*attack:-.10*response),'spine:y':(attacking?-.16*attack:.18*response),'head:y':(attacking?.08*attack:-.08*response),'shoulderL:x':-.55,'shoulderR:x':-.55,'elbowL:x':-1.25,'elbowR:x':-1.25,'shoulderL:z':-.10,'shoulderR:z':.10};
+    if(attacking){const sideName=variant===1?'L':'R';j['shoulder'+sideName+':x']=-.55-1.0*attack;j['shoulder'+sideName+':y']=(sideName==='R'?-.32:.32)*attack;j['elbow'+sideName+':x']=-1.25*(1-.93*attack);j['spine:z']=(variant===2?.10:0)*attack;}else{j['shoulderL:x']-=.25*response;j['shoulderR:x']-=.14*response;j['head:x']=-.09*response;}
+    // Both legs participate in weight transfer. Keep ankle targets on the floor.
+    for(const [s,z]of [['L',.16],['R',-.16]]){const ik=H.leg(z-(attacking?.045*attack:-.065*response),.09,a.rootY-.045);j['hip'+s+':x']=ik.hip;j['knee'+s+':x']=ik.knee;j['ankle'+s+':x']=ik.ankle;}a.joints=j;
+   });
+  }
+  return {actors,props,camera,crowd:copy(clip.source.crowd||{enabled:false})};
+ }
+ function cameraAt(clip,time,shotIndex=0,ratio='16:9',continuous=false){const s=sample(clip,time,continuous),actors=s.actors.slice(0,2),a=actors[0],center=[actors.reduce((n,a)=>n+a.x,0)/actors.length,1.0,actors.reduce((n,a)=>n+a.z,0)/actors.length],yaw=a.yaw||0,u=[Math.sin(yaw),Math.cos(yaw)],n=[u[1],-u[0]],configs=clip.kind==='chase'?[[.0,1.5,6.2,35],[-1.5,1.3,5.6,40],[1.8,1.4,5.8,40],[-1.5,2.3,6,35],[1,1.5,6.4,40]]:[[0,1.35,4.6,35],[-1.0,1.65,3.6,40],[1.2,1.25,3.6,40],[-1.2,2.4,4.3,35],[1.3,1.1,4.2,40],[0,1.5,4.8,35]],c=configs[shotIndex%configs.length],pos=[center[0]+u[0]*c[0]+n[0]*c[2],c[1],center[2]+u[1]*c[0]+n[1]*c[2]],dx=pos[0]-center[0],dy=pos[1]-center[1],dz=pos[2]-center[2];return{yaw:Math.atan2(dx,dz),pitch:Math.atan2(dy,Math.hypot(dx,dz)),distance:Math.hypot(dx,dy,dz),focal:c[3],target:center};}
+ const api={duration,normalize,create,sample,cameraAt,ease};g.ZYActionClips=api;if(typeof module!=='undefined')module.exports=api;
+})(typeof window!=='undefined'?window:globalThis);

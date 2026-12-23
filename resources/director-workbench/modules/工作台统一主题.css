@@ -1,0 +1,39 @@
+/* Neutral editing surfaces; lilac denotes the active workspace, cyan denotes actions. */
+body.focused-studio{color-scheme:dark;--paper:#13161f;--ink:#edf0f7;--muted:#a5adbf;--studio-bg:#10131a;--studio-panel:#191e29;--studio-border:#343c50;--studio-accent:#c3b1ff;background:var(--studio-bg);color:var(--ink)}
+body.focused-studio .main{background:var(--studio-bg)!important}
+body.focused-studio .focused-bar,body.focused-studio .focused-context{background:var(--paper)!important;color:var(--ink)!important;border-color:var(--studio-border)!important}
+body.focused-studio .focused-bar{gap:12px;box-shadow:0 1px 0 #ffffff05}
+body.focused-studio .focused-bar{position:sticky;top:0;z-index:30}
+body.focused-studio .focused-logo{background:#302841;color:#e3d8ff}
+body.focused-studio .focused-brand small,body.focused-studio .focused-context p{color:var(--muted)!important}
+body.focused-studio .focused-context small{color:#b1a3d0}
+body.focused-studio .focused-shot label{color:var(--muted)}
+body.focused-studio .focused-nav button{position:relative;color:#bdc4d3!important;background:#191e29!important;border:1px solid transparent!important;font-weight:500;transition:background .15s ease,border-color .15s ease}
+body.focused-studio .focused-nav button[aria-current=page]{color:#f6f1ff!important;background:#392d55!important;border-color:#bba1f2!important;font-weight:750;box-shadow:inset 0 -3px 0 #c5afff}
+body.focused-studio .focused-nav button:hover{background:#272d3e!important;color:#fff!important}
+body.focused-studio .focused-system,body.focused-studio .focused-context button,body.focused-studio .focused-shot select{background:#1c2230;color:#e1e5f1;border-color:#414b62}
+body.focused-studio .focused-steps{border-color:#343c50}
+body.focused-studio .focused-steps span{color:#7c869a}
+body.focused-studio .focused-steps button{color:#adb6ca}
+body.focused-studio .focused-steps button[aria-current=step]{background:#342a4c;color:#e5d9ff;border-color:#77618f}
+body.focused-studio #studioMessage:not(:empty){color:#ffd29a}
+body.focused-studio .zyext-subtab{background:#1d2331!important;border-color:#3b4357!important;color:#bdc5d8!important}
+body.focused-studio .zyext-subtab.on{background:#382d52!important;border-color:#ac91d6!important;color:#f6efff!important;font-weight:700}
+body.focused-studio #directorStudio.ds-docked{border-color:var(--studio-border);background:var(--studio-bg);border-radius:12px}
+body.focused-studio #directorStudio .ds-top,body.focused-studio #directorStudio footer{background:#151a25;border-color:var(--studio-border)}
+body.focused-studio #directorStudio .ds-panel,body.focused-studio .sw-card,body.focused-studio .sq-preview,body.focused-studio .sq-inspector,body.focused-studio .ca-card,body.focused-studio .film-design-controls{background:var(--studio-panel);border-color:var(--studio-border);color:#e6eaf3}
+body.focused-studio .sw-card h3{color:#ece5ff}
+body.focused-studio #directorStudio input,body.focused-studio #directorStudio select,body.focused-studio .ca input,body.focused-studio .ca select,body.focused-studio .ca textarea{background:#111722;color:#e6eaf5;border-color:#3a465c}
+body.focused-studio button:focus-visible,body.focused-studio a:focus-visible,body.focused-studio select:focus-visible{outline:2px solid #cfb7ff!important;outline-offset:3px}
+#dsActionPanel{padding:12px;margin-bottom:16px;border:1px solid #506077;border-radius:10px;background:#192332}
+#dsActionPanel summary{font-weight:700;color:#d8d2fb;cursor:pointer}
+#dsActionPanel p{color:#acbad0;font-size:12px;line-height:1.6}
+body.focused-studio #directorStudio.ds-docked.has-film{height:clamp(900px,calc(100dvh - 200px),1200px);grid-template:56px minmax(420px,1fr) 210px auto/270px minmax(0,1fr)}
+body.focused-studio #directorStudio.has-film #dsViewport{min-height:420px;grid-column:2;grid-row:2}
+body.focused-studio #directorStudio.has-film .ds-film-strip{max-height:200px;grid-row:3}
+.learning-card{padding:16px;border:1px solid var(--studio-border,#343c50);background:var(--studio-panel,#191e29);border-radius:12px;margin:14px 0}
+.learning-card h3{margin:0 0 10px}.learning-card p{color:#bac4d6;line-height:1.7}.learning-card button,.learning-card a{margin:4px}.learning-card video{width:100%;max-height:320px;background:#080b11}.learning-card canvas{width:100%;max-width:680px}.learning-card input,.learning-card textarea,.learning-card select{max-width:100%;box-sizing:border-box;background:#111722;color:#edf0f7;border:1px solid #46516a;border-radius:6px;padding:8px}.learning-card textarea{width:100%}.learning-shot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.learning-shot-grid img{width:100%;border-radius:6px}.learning-shot-grid label{display:block}.learning-shot-grid textarea{height:85px}.learning-card a{color:#c4b4ff}.learning-result{white-space:pre-wrap;font-size:12px;color:#b6c7d8}
+@media(max-width:600px){body.focused-studio .focused-nav{display:grid;grid-template-columns:1fr 1fr;gap:7px}body.focused-studio .focused-nav button{min-height:40px;font-size:12px!important}.focused-context{padding-top:16px}.learning-shot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){body.focused-studio #directorStudio.ds-docked.has-film{height:auto;min-height:1000px;grid-template:56px minmax(350px,55vh) auto auto auto/minmax(0,1fr)}body.focused-studio #directorStudio.has-film #dsViewport{min-height:350px;grid-column:1;grid-row:2}body.focused-studio #directorStudio.has-film .ds-film-strip{grid-column:1;grid-row:3;margin:0 10px;max-height:210px}body.focused-studio #directorStudio.has-film .ds-panel{grid-column:1;grid-row:4;max-height:360px}body.focused-studio #directorStudio.has-film footer{grid-column:1;grid-row:5}}
+
+#dsContinuous{padding:12px;background:#1a2232;border:1px solid #635681;border-radius:10px;margin:0 0 16px}#dsContinuous summary{font-weight:700;color:#ddd0ff;cursor:pointer}#dsContinuous p{font-size:11px;color:#b6c5d9;line-height:1.6}.ds-duration-presets{display:flex;gap:5px}.ds-duration-presets button{flex:1}#caActionDuration{width:105px;padding:8px;border:1px solid #44536e;background:#151e2d;color:#eef3ff;border-radius:6px}

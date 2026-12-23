@@ -1,0 +1,1 @@
+window.ZYIdentity={id:"guest",name:"本地画布",authenticated:false};

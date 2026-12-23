@@ -1,0 +1,4 @@
+﻿来源：https://github.com/bitwize-music-studio/claude-ai-music-skills （skills/suno-engineer 与 reference/suno 下的 10 份参考资料）
+许可：CC0-1.0（公共领域，可自由使用和修改）
+下载日期：2026-11-27
+改动：SKILL.md 开头加了中文的工作台使用说明；去掉了原版 frontmatter 里的 model: opus / effort: max / allowed-tools / prerequisites；原文正文完整保留。参考资料未改动。

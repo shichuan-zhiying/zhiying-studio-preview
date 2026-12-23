@@ -1,0 +1,44 @@
+name: 商业授权咨询 / Commercial License Inquiry
+description: 咨询智影画布工作室的商业使用授权、定制开发与私有化部署（请勿在公开 Issue 中填写商业秘密或凭据）
+title: "[Commercial License] "
+labels: ["commercial-license"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本仓库源码仅限非商业用途（PolyForm Noncommercial License 1.0.0）。提交本表单**不构成授权**，也不会自动获得回复承诺。
+        请勿在此填写真实 API 密钥、账号密码、客户名单或其他商业秘密；确认意向后将转至正式商务渠道沟通。
+  - type: input
+    id: organization
+    attributes:
+      label: 主体名称 / Organization
+      description: 公司或机构名称（可先填简称）
+      placeholder: 例如：XX 科技有限公司
+    validations:
+      required: true
+  - type: dropdown
+    id: scenario
+    attributes:
+      label: 使用场景 / Use case
+      options:
+        - 企业内部使用 / Internal business use
+        - 付费产品或客户交付 / Commercial product or client delivery
+        - SaaS / 托管服务 / SaaS or hosted service
+        - 二次开发与定制 / Custom development
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 需求范围简述 / Scope
+      description: 简述预计使用规模、所需模块与部署方式，无需提供敏感细节
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 联系邮箱 / Contact email
+      description: 仅用于商务回访，建议填写企业邮箱
+    validations:
+      required: true

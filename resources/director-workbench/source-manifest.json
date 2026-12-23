@@ -1,0 +1,1090 @@
+{
+  "source": "镜头空间工作台",
+  "generatedAt": "2026-11-11T15:53:07.086Z",
+  "files": [
+    {
+      "file": "modules/ad-director.js",
+      "sha256": "1aae486979fba160a3414176c3b15b93c1a294de4edd8eec1ea75f9665a44649"
+    },
+    {
+      "file": "modules/Blender场景打包.js",
+      "sha256": "4ab8a9cc0b86be70a447583b1841b2d971ec0d7df589cb041f13aaccea57afb0"
+    },
+    {
+      "file": "modules/Blender高斯连接.js",
+      "sha256": "9565d8cb64ffb85575e1705c6018594d0d05030ff0413b019668cb135e4e80d2"
+    },
+    {
+      "file": "modules/comfy-bridge.js",
+      "sha256": "fed4e14031dc8c2b3aea544ed9a4f9aae44fd6a1a6f2230eebf9f910d6210a2a"
+    },
+    {
+      "file": "modules/compliance-hub.js",
+      "sha256": "c7110265d4970fd6db8b8f9b822e987506bb116aef1a22995c3c1bc53a3ea594"
+    },
+    {
+      "file": "modules/composer-panel.js",
+      "sha256": "64dee6a6f816f93ae20730f9b413e87af27f3bbc982c1dc1bca4ae1e75c74728"
+    },
+    {
+      "file": "modules/creation-ledger-core.js",
+      "sha256": "eef66b1f9980e48c5ddc622020ca8403874e3cb5072ac6379fdd6b2eb9b3462c"
+    },
+    {
+      "file": "modules/creator-experience.css",
+      "sha256": "b5563d0d2f17940075451cc9ad36207461b90faec6f236e748374917830ea09d"
+    },
+    {
+      "file": "modules/creator-experience.js",
+      "sha256": "a651876bb4435a60fd1391c8f43792b9474b8145808af6a05a7efeef686866b5"
+    },
+    {
+      "file": "modules/credits-gateway.js",
+      "sha256": "467eac9ff8501e1e8fdd423bc1ca19cda394b2afc3abe6e79e78a60883c1d626"
+    },
+    {
+      "file": "modules/depth-photo-core.js",
+      "sha256": "cbd53be17d5d4467193d24f64bd2f464c7ea09d533514af7e10664e83e61d955"
+    },
+    {
+      "file": "modules/desktop-billing.js",
+      "sha256": "7ce1f9cd8e692ef33889ac557ff04cfc41185abf5ae12c3a40bc8b7fe0cdee3e"
+    },
+    {
+      "file": "modules/director-experiments.js",
+      "sha256": "88fb1aec5c5742cf6b83462bf5f145fdca21416a990ae90de17b9429e994117e"
+    },
+    {
+      "file": "modules/director-motion.js",
+      "sha256": "115e21514fee8977d0bcfa1c73468399c28ed04e1552e76eb198b7d0a0318abc"
+    },
+    {
+      "file": "modules/director-studio.css",
+      "sha256": "2d9b28237e9b08e6d52efd2135ed1476c9dc22f15eaf9a568f1246feb12af8b5"
+    },
+    {
+      "file": "modules/director-studio.js",
+      "sha256": "8ff57972aceaab521df0e4a29f7cb61d66d5d2c17a3ad1127e709922acd993ac"
+    },
+    {
+      "file": "modules/director-tools.js",
+      "sha256": "5a3b0a0cdf7c234dcf63d3e7f73721034e0193fa9858eb37df92da28e13394a9"
+    },
+    {
+      "file": "modules/evidence-ledger.js",
+      "sha256": "495c014f62058557bfa4be9dc842d3aa0d59d5c038d8ce094604c04a16a4cc89"
+    },
+    {
+      "file": "modules/focused-studio.css",
+      "sha256": "6a43d5e7af76e75017b4741c1f81bb7b4179424b224e54268cf786b3820628b9"
+    },
+    {
+      "file": "modules/focused-studio.js",
+      "sha256": "3fadfa27f1ebd514d49f943e6731b5694d0726363b5daa09239f013f477cdf1b"
+    },
+    {
+      "file": "modules/font-loader.js",
+      "sha256": "e1e9a4e546bfe87421819b96b3f6577ce24caa928157ea83116fa3108a3ea653"
+    },
+    {
+      "file": "modules/LichtFeld桥接台.css",
+      "sha256": "d81d1b53c20bd135929f581aabaf5318983da290ce11c252a42792a3c805b2d6"
+    },
+    {
+      "file": "modules/LichtFeld桥接台.js",
+      "sha256": "ed9cccaf2a6c633f08e704f075e5d0c93a9e51c84c61c2173164dbeb919855fb"
+    },
+    {
+      "file": "modules/living-photo.css",
+      "sha256": "804d18bf2271be9b59fdbd24ef9ce146f08722f019d7accfb2356ac97991b675"
+    },
+    {
+      "file": "modules/living-photo.js",
+      "sha256": "95e0b96c55283a522aed3a55d1a982d5027a104724b95f2a61ba371e3f4131ca"
+    },
+    {
+      "file": "modules/media-export.js",
+      "sha256": "8d8f95e093c44164b67263e3bb040cfe7b4f531605810f870f182039641dd7c6"
+    },
+    {
+      "file": "modules/media-store.js",
+      "sha256": "b2784aa3b3362e604948fed9913a0e4116ad863d6b16fa5019f69345ea19a2f8"
+    },
+    {
+      "file": "modules/motion-studio.css",
+      "sha256": "932819e0018c926109bd30e4ed3373be7302b1aa2751d48dde68c3437fd2cb11"
+    },
+    {
+      "file": "modules/motion-studio.js",
+      "sha256": "d7af4e067ddf1653f73fb1ecd495c251dc47fc516f85c84dc503d0dd02260d89"
+    },
+    {
+      "file": "modules/one-click-edit.js",
+      "sha256": "10806f2af98a2f808977425cf23a3435cca7f74584eba2a41b2e04d1da8cddcb"
+    },
+    {
+      "file": "modules/parallax-studio.js",
+      "sha256": "deaa18af35d94c4d78e90799fdac6ab0c369bf5c939a8f289e1cc5b195d0e6c9"
+    },
+    {
+      "file": "modules/pipeline-studio.js",
+      "sha256": "0f58da929f2d38117f2464f23eb8ae9ca19af10ab942388ec6b5cbc4f18d3249"
+    },
+    {
+      "file": "modules/pose-gallery-data.js",
+      "sha256": "9798e5c0cd1f8e4acca108c213a323407c2dd96ada8dbc787a911de63061d0ce"
+    },
+    {
+      "file": "modules/product-3d.js",
+      "sha256": "fcd201d8fb5146103c51ad1df81ad0050659070ebbbea2e1be7144bc65d5fb15"
+    },
+    {
+      "file": "modules/project-portability.js",
+      "sha256": "be09c5578a4a1c677aba190cbac72e27c925c38fcf10de4c2540582becb61d9e"
+    },
+    {
+      "file": "modules/prompt-lab.js",
+      "sha256": "aee94ffd6324405b2663abbb62c05e20e92c3b3606cb3d1f222c5b79acf3df76"
+    },
+    {
+      "file": "modules/script-video.js",
+      "sha256": "8c5d45aea9111b50eee93c05e5ef8bca55501dece5632204610d89043a0baf64"
+    },
+    {
+      "file": "modules/shot-sequence-core.js",
+      "sha256": "d9c8f2e62cc8c2cfe2ca285a0abed5eb8a160dd09a4814324c7c83e0d44fdd50"
+    },
+    {
+      "file": "modules/shot-sequence.css",
+      "sha256": "53413d51894fdace5c9bd61dc1b58ade0eeca1c389c936952664ce1ef83b28b7"
+    },
+    {
+      "file": "modules/shot-sequence.js",
+      "sha256": "badbbd94e951fc16ddf2f7f30dbdf2f225df45a37a4174f0acc3066ba4ea74b3"
+    },
+    {
+      "file": "modules/shot-workbench.css",
+      "sha256": "3afee106d59e30542c3456939844eadcb1a28d71e5a3412ade29287726278e01"
+    },
+    {
+      "file": "modules/shot-workbench.js",
+      "sha256": "a4fd5836f5abfe827754285045ccc6b47709c41137355fe4e1134eb45096b546"
+    },
+    {
+      "file": "modules/shot-workflow-core.js",
+      "sha256": "36673a1d7cd028b5c834e37d40e3a87d2c8755c041b1c49894a01e9591eba0dc"
+    },
+    {
+      "file": "modules/shot-workflow.js",
+      "sha256": "6123849ca63ffe4e409dfb04c494343fa405206435caaef54f104db5beb1d00b"
+    },
+    {
+      "file": "modules/swarm-preview.js",
+      "sha256": "2c73265946eeb48ca8ccbb88819dc069dac24ac7985b05ab9fef8af2ed2fe562"
+    },
+    {
+      "file": "modules/trust-ledger.js",
+      "sha256": "f26c471290eb62b4f06d310d4589c9fd23009f20d237187e8df9f29986c93dfc"
+    },
+    {
+      "file": "modules/video-studio.js",
+      "sha256": "81571b14185fa3b1ef805cfb3d4581202bf28755b1bcbc24031e35583cdf4d69"
+    },
+    {
+      "file": "modules/visual-layout.js",
+      "sha256": "15d93913bdaf30c61ab27fd793bccbd4d5e8e6a64673465946587a423f0c4a0c"
+    },
+    {
+      "file": "modules/visual-workbench.css",
+      "sha256": "fed558c1265498fb3900e0ca267d663554a78f8485be1cb839004dca4856c0e4"
+    },
+    {
+      "file": "modules/wallpaper-3d.js",
+      "sha256": "23eaf67642e9c7f605ade1f1c7992416d8af0fd43fff2faf57a35ae1fcf93e25"
+    },
+    {
+      "file": "modules/webm-duration.js",
+      "sha256": "dde1917812ee6841f0de7b546905afcf84a01971a2b354d8996ac6b9291c0e37"
+    },
+    {
+      "file": "modules/zy-ext-core.js",
+      "sha256": "2e0786f91ba2bb298c5df49dc942acb751155f84a68bac83897c834b29a1c198"
+    },
+    {
+      "file": "modules/zy-ext-pages.js",
+      "sha256": "6efc25f7e1f5659af6bd208fa0c3c5d3df17801e9274c20cd2ad3c3c6ab20b64"
+    },
+    {
+      "file": "modules/三维重建闭环.js",
+      "sha256": "f4f38aaa54f0a4f253eda599a9c9ff38281fa0a06db7cc7ebb1363efb03a3e5b"
+    },
+    {
+      "file": "modules/人体动作平滑.js",
+      "sha256": "d3a88e8befad2ac56b061f428cb42068589c3efb3c2502adcf3872cc84285324"
+    },
+    {
+      "file": "modules/人体步态.js",
+      "sha256": "8095947e53f6b0f36e6920ac16f93fb45b16fe22a3e969665ee5e20494f089a5"
+    },
+    {
+      "file": "modules/人体白模.js",
+      "sha256": "be9a12041cf51baf553e17db06e4eef105957ecfd4fe9a2d40aa945d29ebc073"
+    },
+    {
+      "file": "modules/人体真实网格.js",
+      "sha256": "8c0c6d2c13ea0afa6d309062666fc2f8535418625a976868dfe6ff279afe7758"
+    },
+    {
+      "file": "modules/人体细节控制.js",
+      "sha256": "4b18214b91f75e81f906b36bdad200e4c8274ad34ff87208f74d10bec9385da8"
+    },
+    {
+      "file": "modules/创作助手.css",
+      "sha256": "f94b3dd0b850ed24c511403426fca76606603667bdd045723476cf3344ff0fa6"
+    },
+    {
+      "file": "modules/创作助手.js",
+      "sha256": "6262d38a081bfefe9f4668231aa2c60011b06d1823c968623663812fdcc0c193"
+    },
+    {
+      "file": "modules/创作助手核心.js",
+      "sha256": "c1284428c7f2eab3437b86cf07f51cd2ccddbab3ac29dae88ba26ce57f7f1e1a"
+    },
+    {
+      "file": "modules/动作分镜编排.js",
+      "sha256": "09a27fab1b408a3c2b14db14c5c5603d0f95bffb5ebc299cad465a77af108376"
+    },
+    {
+      "file": "modules/动态群演台.css",
+      "sha256": "5176320d92b8fa3f74b838f75ba89d209d13592fb1c0dca530355ce07258a4f8"
+    },
+    {
+      "file": "modules/动态群演台.js",
+      "sha256": "daa52b18870cd836a9fe82efe704c8888ec7a0499f696bbac40a4df65f20df9f"
+    },
+    {
+      "file": "modules/动态群演数据.js",
+      "sha256": "0142bdc94987473bcee48c83e1ec7dae0890da7aab719d04d0beaa81eae835b1"
+    },
+    {
+      "file": "modules/参考动作库.js",
+      "sha256": "25c8fef77261c101cafb650fda970969c2e3fad9838490929941521181a7e846"
+    },
+    {
+      "file": "modules/参考视频拆解.js",
+      "sha256": "795af27362baac40e0325d3cda4dbbe8e51aa42f6b733a5f33cb3a4eb83082c3"
+    },
+    {
+      "file": "modules/参考越障预演.js",
+      "sha256": "3635445b693ab3c60b983b84b0dc4e738c56dae2e32ca369d6fa970d2c6a1d41"
+    },
+    {
+      "file": "modules/品质工作台.css",
+      "sha256": "9420e102a23737f19a003f0cbf6b94a5eddbf222db8d662f8eb688b629b9e2fe"
+    },
+    {
+      "file": "modules/园区全景.css",
+      "sha256": "3c2813fa3d2c7a8b953c16eb906612eb664e5ef4d15048018db0694981f38dce"
+    },
+    {
+      "file": "modules/园区全景.js",
+      "sha256": "6d84aaf63c76598b3b6ce3c89f72314e58688834615bdf6db2ef724d956e3c9c"
+    },
+    {
+      "file": "modules/多视角扫描台.js",
+      "sha256": "d1f336dfd591b8f4b11450e6b805e7003abf3a4c16c3222a5660c85d319749de"
+    },
+    {
+      "file": "modules/宇宙场景.js",
+      "sha256": "696853e8e3687410eca11ad37a03e4330785b41808f7baafdff8ca6080300b6d"
+    },
+    {
+      "file": "modules/导演台动作录制.js",
+      "sha256": "3369d1589a5adc69de7fa8f3b0e7a561d1b348479fc41dc90353e97020772bfa"
+    },
+    {
+      "file": "modules/导演台参考图道具.js",
+      "sha256": "a85ee46f7868af58bf35d03ceae502f3215ddd7f268d9827bb8e6c949743b7f7"
+    },
+    {
+      "file": "modules/导演台姿势接口.js",
+      "sha256": "34dc264b1ee455c371040d6b2337225b209c154c77f4098db4f7e20d63ea551e"
+    },
+    {
+      "file": "modules/导演台导出设置.js",
+      "sha256": "1995be298e7013db6afc226067a1470f63f3e7c3bd1d98b2cc437a32d9fdb93f"
+    },
+    {
+      "file": "modules/导演台操作核心.js",
+      "sha256": "7cfed951d6cbde786e2568b0649adbc4c23ee32715e0e0a2b5f16a7eb1717f23"
+    },
+    {
+      "file": "modules/导演台整合面板.css",
+      "sha256": "0de1493c24eb6acc17bb120f9a47d6defd4cecd8d070fd2ab585330d1e61fd47"
+    },
+    {
+      "file": "modules/导演台整合面板.js",
+      "sha256": "6300212e2fe784298229174a7f2fb463d826460f5bd544710aee0436c5154b4d"
+    },
+    {
+      "file": "modules/导演台模型库.js",
+      "sha256": "d4268b50546812645c1c231646eecd74c087a8709a6f058f01a1968228b54900"
+    },
+    {
+      "file": "modules/导演台碰撞体积.js",
+      "sha256": "819749f4f0f816f19d1a93d0ce5c205777a04b2ce4f251e1c05c7844a7e93af4"
+    },
+    {
+      "file": "modules/导演台素材接口.js",
+      "sha256": "31b37550a71fe009ec7f28b4ef2c4d7ce63aad2a69a43296c5ab0bd3f1f612ed"
+    },
+    {
+      "file": "modules/导演台群演.js",
+      "sha256": "235ca3c6bae91a41a8d1287320bcd99b2f198d068390a09391b2cb64f84252cf"
+    },
+    {
+      "file": "modules/导演台走位面板.js",
+      "sha256": "d711db6cd2fb9eae92c68a0c7fb9b6e5e80cd28fcb3c61401899de5095c57eb2"
+    },
+    {
+      "file": "modules/导演台路径行动.js",
+      "sha256": "c193d42e064ba575aa48f9e6bf8c822331674ce9feda05e9aeb247fa57637265"
+    },
+    {
+      "file": "modules/导演知识库.js",
+      "sha256": "2429c3cd20373fe7c95622e82158e3eefb804266c1150b0be3b1846a8c9ebd34"
+    },
+    {
+      "file": "modules/导演行动面板.js",
+      "sha256": "897adee9a6d11096d4055d8227130d57982da797ab8fa6fbedb41a400129d6d4"
+    },
+    {
+      "file": "modules/工作台简洁模式.css",
+      "sha256": "f2dc89d6c289108158ac42ed73fb1922c37e8b0edad3e5c6ab6ca38d93972202"
+    },
+    {
+      "file": "modules/工作台简洁模式.js",
+      "sha256": "9e7bdb0ffb645c248ae0268f31b9b866775b9cad00ca6738d942f4094ec9b861"
+    },
+    {
+      "file": "modules/工作台统一主题.css",
+      "sha256": "a31cb06a1ed4bd716b6cad77c81509e0db9f851eb8827d9d0c34babd075c0986"
+    },
+    {
+      "file": "modules/工作台身份引导.js",
+      "sha256": "3b4636100f4dd40be66b00828b57c5dda15796fe0cf834750e68620e19249141"
+    },
+    {
+      "file": "modules/平面图建场.css",
+      "sha256": "c489ea3b5e30c923d2e2c1856d9e0b1ab7ebe6df9cc10a8283b888cc82f0444e"
+    },
+    {
+      "file": "modules/平面图建场.js",
+      "sha256": "b8e13b32a1184cd4aa23b84797b7d4893c796f7df6948f7a5441a2f949b277df"
+    },
+    {
+      "file": "modules/平面图建场核心.js",
+      "sha256": "99d9f587d7a509ba047aa2c0c64b281e3afd1a6875d2dc48d16a1c5fccf65ff9"
+    },
+    {
+      "file": "modules/房间重建对照.css",
+      "sha256": "60501f549b75acf15279c0e158666fb2bd770be12997a42082588267aad91aee"
+    },
+    {
+      "file": "modules/房间重建对照.js",
+      "sha256": "96a57daa071463d9bbc87493d1e371c22951201b5954dd6541ac68bfdf782922"
+    },
+    {
+      "file": "modules/扫描采集接入.css",
+      "sha256": "998ca0e52be452eff0c93965a017fdc2c0ad99f938ee31def07f8e9816c65595"
+    },
+    {
+      "file": "modules/扫描采集接入.js",
+      "sha256": "ad7ec9dce4db5d3078df3ddfb8dd38d8ebb18848b4c87d9dea502b69e77088ec"
+    },
+    {
+      "file": "modules/扫描采集核心.js",
+      "sha256": "aa1c0555ff6510d01c63735f865239409cb220caace2db85c4a039930ab45cba"
+    },
+    {
+      "file": "modules/持续预演面板.js",
+      "sha256": "c462b856f9fc8eda4d420eba6ce65dc88f612cf65459f17c6c32c9d19cf00ca7"
+    },
+    {
+      "file": "modules/本机功能检测.css",
+      "sha256": "09f8d55737434e90ee30c3e8371026e0f0d85b8abb02fcdb0a57aed500219b99"
+    },
+    {
+      "file": "modules/本机功能检测.js",
+      "sha256": "73624f274a703cea1f17a79ce16b47bd89e1978b579297937fd183e5f03c908e"
+    },
+    {
+      "file": "modules/本机素材打包.js",
+      "sha256": "0ade7a55c6e7668e25e239bf42591d44a98056078a06fa29001aca44ab7b3d70"
+    },
+    {
+      "file": "modules/本机账户.css",
+      "sha256": "30a9e67b5b11a1db0357d5bb4e38548435277126a023177423943c85e9ff8637"
+    },
+    {
+      "file": "modules/本机账户.js",
+      "sha256": "fd45cc76ba0c1f2fc6de3fc8109f8b0bc488b52bc302a5058ef30da5dc866016"
+    },
+    {
+      "file": "modules/本机高斯服务.js",
+      "sha256": "e50864d040132c021954cde8cfbf9751a261926d8f80da2c889f52b3dab7e1e0"
+    },
+    {
+      "file": "modules/电影镜头界面.css",
+      "sha256": "a238a7ea5319b2ea2a4b8bfaf444e111428c8f0e84ddfe79ad780670948e037a"
+    },
+    {
+      "file": "modules/电影镜头界面.js",
+      "sha256": "242f32d4173d595a934b232e0fef106b6886ed1552980cf808542df7e9e98737"
+    },
+    {
+      "file": "modules/电影镜头设计.js",
+      "sha256": "cdd50ed71a77357297810344d2f6ff789c7dfa8b1f3fbd86d9da7c274aafceb1"
+    },
+    {
+      "file": "modules/空间场景台.css",
+      "sha256": "85b7ca92015e9c105e2a073d66fc3b7163fd37e175276aa734d63982a3d3343c"
+    },
+    {
+      "file": "modules/空间场景台.js",
+      "sha256": "42cf1738e79a7cb200563b8d335d871b56d3bf9558534fdf17e2c20def973cbb"
+    },
+    {
+      "file": "modules/空间橱窗.css",
+      "sha256": "b26abf6657d8e432078dee9a2f9e671510f9ccc0236ad03bfcbe76f08bdb714c"
+    },
+    {
+      "file": "modules/空间橱窗.js",
+      "sha256": "190e92a2e0f6ee7b62e3bef2a1b8e0f2d4369773e88da070756a39c941c9b255"
+    },
+    {
+      "file": "modules/空间照片核心.js",
+      "sha256": "d5eedc0ca70cefe46580e294003675aaf769bc007635ec80b07a3dfd4e6e476c"
+    },
+    {
+      "file": "modules/行动片段引擎.js",
+      "sha256": "03e861d903c126c0c588c4eb11893f8e7d4573e6567fe0696032cf5f280e7405"
+    },
+    {
+      "file": "modules/视频局部创作.js",
+      "sha256": "7ad0db2c6354faef077cbe97466bbf8cf18aa79cd1ac4269f5beb754903747bb"
+    },
+    {
+      "file": "modules/逐帧视频导出.js",
+      "sha256": "90177975e29d0203095363a364e14616e09a6f546899f269dcb71b49f7ce713a"
+    },
+    {
+      "file": "modules/镜头工作区导航.css",
+      "sha256": "1a4138d0d6abb60201787ef441eb280f4679b524fc14e5a71a88c3dcf0117c21"
+    },
+    {
+      "file": "modules/镜头工作区导航.js",
+      "sha256": "bf42c1775d026ce7e3e4bb18de95f1fbc8dd2946abd895dc9a8e6f2e062f7ff8"
+    },
+    {
+      "file": "modules/高斯场景工作台.css",
+      "sha256": "066f271bc5797bf0cc04b8ee70198e0748ce0e4a23ce8695db4c6eb7b2a0b22a"
+    },
+    {
+      "file": "modules/高斯场景工作台.js",
+      "sha256": "0480488c69cd6b1ef26a8d6c24c7517fa61477581add3418d24d263a82e85170"
+    },
+    {
+      "file": "modules/高斯场景文件.js",
+      "sha256": "67152a688d5ef01d7f5d2f774c4fdf5ee9ce9891f4a61122ee6a11121c5d0500"
+    },
+    {
+      "file": "modules/高斯场景街道优化.js",
+      "sha256": "5a7c94cc9344a37acfa4513193413eda8dae90754ff9b63fbacaedcf65db1337"
+    },
+    {
+      "file": "modules/高斯粒子聚散.js",
+      "sha256": "a7f1c8fbe53f52d247dd7d16afbc8c713be90fc5becfd86470e0da3135259cce"
+    },
+    {
+      "file": "modules/高斯颜色调光.js",
+      "sha256": "7d9c28c9cf89823adfd9c81d3443f6a7e4767b576510980de9148eac0a4dd60f"
+    },
+    {
+      "file": "modules/高斯骨骼变形.js",
+      "sha256": "f988c1560b0c2167e265504f4f2c5679d996a8c126d8d3073d40113de05a8b4c"
+    },
+    {
+      "file": "modules/高斯骨骼面板.js",
+      "sha256": "7a17acedf0ff919e0f511c61bc55e19ddb14c60b53c2aa16c6eafefe8ff1df19"
+    },
+    {
+      "file": "modules/高斯高级浏览.js",
+      "sha256": "990cf71756934325777e986de659a3e096030946149abc8195e2b6094b3af892"
+    },
+    {
+      "file": "resources/capture-example/manifest.json",
+      "sha256": "ce4a10cdb2720b4f9d4caafb35c630be37444bd6672ee1e255481c2e5419ea5a"
+    },
+    {
+      "file": "resources/capture-example/mesh/room-0.ply",
+      "sha256": "cc2a1605235f158e4fdfeed66c0167c433141e964b24e857c2255117790c996a"
+    },
+    {
+      "file": "resources/capture-example/photos/0000.jpg",
+      "sha256": "c6ee3471e0739c23ac2a4491169929e39827965c3446160fbee30029ceb76de6"
+    },
+    {
+      "file": "resources/capture-example/photos/photos.json",
+      "sha256": "09c5e60ed277e053377646834504b46f744868f8903556216917c4df429f7bda"
+    },
+    {
+      "file": "resources/capture-example/rooms/room-0.json",
+      "sha256": "ef3f4be46528c61d6df6dc18ed6a26ee77465936fe59ed6f6e7017632803fbdd"
+    },
+    {
+      "file": "resources/dongjiao/osm-map.xml",
+      "sha256": "48b31f4521aa2b4c2f38cf4f9eb832778a4895cc36d68eedc0f13792252bbc2d"
+    },
+    {
+      "file": "resources/dongjiao/park.json",
+      "sha256": "74d55dee5b93b55cc96ba6618f379c73c9f3858b1d31d6cc5213fcb7cf5d560d"
+    },
+    {
+      "file": "resources/human-bind-matrices.json",
+      "sha256": "9294d3ac03054ad5d27e1ac3710f317908536a8482233dd52296eb4064adf274"
+    },
+    {
+      "file": "resources/human-mesh.bin",
+      "sha256": "4aa7aa71d498faa68559e9bf611b819d7f1350a6fe6bef1771fa667f98310456"
+    },
+    {
+      "file": "resources/human-mesh.json",
+      "sha256": "10f285e4729ea95266a9f5ea7fa2d4d5132a74ffc54f8d3de9e43bca8ed58dc0"
+    },
+    {
+      "file": "resources/licenses/qrcode-generator-MIT.txt",
+      "sha256": "2016d892c3e0db1008d3a791b9361ef05c4415f4021dc5f550e90211771057a2"
+    },
+    {
+      "file": "resources/licenses/three-r160-LICENSE.txt",
+      "sha256": "9abf328478da50386ee32972727a04918c3a2973d15d3758fd8c181d374a4dd4"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P001_front.jpg",
+      "sha256": "f85fc2157bf04b008b37acdd1919d752a315723f2e9c71c7b171de11d1f5c55d"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P002_front.jpg",
+      "sha256": "edfb0e3e7ba9c0f40fb44c25bf733add0188b6b8ea687a095bb403948ade6eda"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P003_front.jpg",
+      "sha256": "09a218953680b32aa255fec30359223577ce72cbe282209d742ce2a974a61591"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P004_front.jpg",
+      "sha256": "df170e8d628be8ae1de354dac46fe30d4495a1c47dd0f684e91356f57463da05"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P005_front.jpg",
+      "sha256": "bdd906e6f6d814908192d2a2e65b3fb8ba0a3c532869183ee78932751fd55d32"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P006_front.jpg",
+      "sha256": "5379d6622d5f83671c1546f9981acaa3c77f37f0aab652a66d706e67f86cce7e"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P007_front.jpg",
+      "sha256": "6dc1074610308ccf865bea82d974e694c6550755ac352802860f85c3273e2545"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P008_front.jpg",
+      "sha256": "6f6c04a74caca96f218a1309d7186b189d9f63494aa30bc34a578021fc0e8adb"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P009_front.jpg",
+      "sha256": "a1c9d62d74bd30670541d2e23208cbf41a5b4f0c0d9087a73d0ccd1f6d7bd0a2"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P010_front.jpg",
+      "sha256": "8b23aa883541b6e62f8f2c5b789df7767151bc0570b25d08d2a5c3af2a16e432"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P011_front.jpg",
+      "sha256": "f3a77f6739f218d3780432df5725c31e1daf87e610539c3911c97ed72414c2cd"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P012_front.jpg",
+      "sha256": "7bd356566c8c87f597470a69c5d012c4fd15484a8aecb6d8e0aef26b24e86aa2"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P013_front.jpg",
+      "sha256": "1ef92ffa477761b6157a6fcd5cc65ffeff7c385e6c234c97f9898182516d094b"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P014_front.jpg",
+      "sha256": "d9198f31e163c2a579fcf9df4667d910136121665547b90797e6d1ff77e27cd7"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P015_front.jpg",
+      "sha256": "684d23afefd1b05020a7690168d6cb74a891a5fe477735fba722c88ea3f3d6dd"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P016_front.jpg",
+      "sha256": "dad7b4e74e96e27283411d584b3b5e85b7cc5e890e0e7d7120e2b04583975190"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P017_front.jpg",
+      "sha256": "d18dc3df35e5efe232c8a2b02d3a1ad7e8f1e97635c872d8e85e767d9256c598"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P018_front.jpg",
+      "sha256": "70d321f5bf3c6cb279844df9cfac57752e70e03a8d9c9edea8cecb8ce3f57c96"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P019_front.jpg",
+      "sha256": "a1b03a308a28500ccdaa27b255b9944e1e3007edd6225a427a0f68c8fed4c364"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P020_front.jpg",
+      "sha256": "08daa97ef98d9246859ba9c6ff2e9775e77bf2219de0df250d432f43c32595d6"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P021_front.jpg",
+      "sha256": "7ae09a9880b9117d2283aedf39b263f058f26e8e4a11cf81b7cc120eae399b2e"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P022_front.jpg",
+      "sha256": "67b85080fc3b96f4fede6a59a3bc238ca56801398fb2790016ad56e36c294a59"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P024_front.jpg",
+      "sha256": "8986f3b97e949c27ecc241dfb0bf5247b1719b6b576e49f14c1c49bc1f6ee38d"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P025_front.jpg",
+      "sha256": "894738f705731e187ebc8b6cb0363fbc1f4b60f1523b6104dbcfc4a240928bcd"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P026_front.jpg",
+      "sha256": "dcb69ddb4690f07ea77ede541da5f7227de4c10b16eb1074ee9bfcc073f8e26e"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P027_front.jpg",
+      "sha256": "db3afbbfb36690eb6998427507c23beb1af873656c3bca73c7ab8e7dc0a44edf"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P029_front.jpg",
+      "sha256": "0d44cd761ac00946ef35aad078dfe7e3e32c220c8a6cddfafb463bc8d88b7bfd"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P030_front.jpg",
+      "sha256": "65e1f475519d1fdc8297cde2dd8c5762a01c5487df6369a3f6c5b8bb29ecc391"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P031_front.jpg",
+      "sha256": "f0b6f0ca4f10ae2fc074d33159d8bf3b746e03f71d58739ab89d0fc1fbe4d113"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P032_front.jpg",
+      "sha256": "7509eb1cf55f4951024b0b18d5eea365dfe16eb4961b7ee5f3a54ecc3d3f8b03"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P033_front.jpg",
+      "sha256": "0db105984a8490bfb20cf1c42eb8c467361de189d85fe00590c482197b4b1869"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P034_front.jpg",
+      "sha256": "2572d1b7170084f1360b4a55433f08bf1943dee86ed236b9727de5f4a383903d"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P035_front.jpg",
+      "sha256": "0567f2af550e63f908ba3b1869edec2572adf84972a09e43546742d19e26a88a"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P036_front.jpg",
+      "sha256": "2c7eea1438fbda4105da6222fa60dd502110cb3090842dcbd1c00dbe74df693e"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P037_front.jpg",
+      "sha256": "bf650aa7f2b72ba2cdb87115e04c7f77f525bf21bd954a3dd476739162d21ee3"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P038_front.jpg",
+      "sha256": "4c6eea53b840feebcca03a4d918ed3b15537f05779a5e0d7819ba4fd06e310c7"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P039_front.jpg",
+      "sha256": "9a94134c4b05c79e41654eceec57f8dc69770fb9b34e020f736647c6578a3e16"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P040_front.jpg",
+      "sha256": "1e089a33c29dd32af658a61c7374c18159b65470878e525e86e88ac6e89d18fe"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P041_front.jpg",
+      "sha256": "48aa8920a61df5726a44f67cd15d6a657ea4af0a90e8aa5f8c6d3a40c4ddeb96"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P042_front.jpg",
+      "sha256": "83937ec06bb41bd0a9195c7aaf97305cc9091bf916c45ef242e79dbfde13eabd"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P043_front.jpg",
+      "sha256": "f6c894c93b3e384cc1259ce661023e779d9e131ffe6a6f8c3a0e736c22a51cc2"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P044_front.jpg",
+      "sha256": "118a79ae7a6da248d812e923f54387481b53d322fa4c79c45c3ead6d455a6ba9"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P045_front.jpg",
+      "sha256": "f5888532485c56b331f95ff46b72204380b9405c095ce85bd3715f19e7a0e5ba"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P046_front.jpg",
+      "sha256": "126f961f94bc2b753982b875af7134cf7e3015281688085446f95da36d6cc803"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P047_front.jpg",
+      "sha256": "fe8bb278b9946fd58c61546cb88d1cdea1ee6b40883f43d68753df240243a4cd"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P048_front.jpg",
+      "sha256": "6172f8a60e38fe11be2fbdba294b5f29607720255fe404916bc656edaee01678"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P049_front.jpg",
+      "sha256": "85622735c7474bfd228eebd48df5981c5ed3d6fe08c96b88fff587f7210a9bc4"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P050_front.jpg",
+      "sha256": "105ce6ad17762dde75d57b7a6bebd1b9198664148e33b52d2a9ecf84ef3ce896"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P051_front.jpg",
+      "sha256": "a6cc2908d8afb9ea3d641527467267f79de50c087adcb430b6e2848c93406e48"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P052_front.jpg",
+      "sha256": "df7d3f8621606292a05b9735d01bb121ed469de7eb328bfa9d5933bd434d7566"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P054_front.jpg",
+      "sha256": "bde97c6c65341ac9880190166917840f52045371a202c2e10e3e1e3f70edd4e3"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P056_front.jpg",
+      "sha256": "4fdb06c58bf01584f306795529a16bd474c8e7a37f74c798d05b0f69694bfb60"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P057_front.jpg",
+      "sha256": "8518109ae5450f932ea7ba49944d36192f9ef5c2dd5a7af19ec046b6f48ad2c4"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P058_front.jpg",
+      "sha256": "e551e6224d9b35db94f560da3e2d66988331787498ae39f7ca3e4246b7531469"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P059_front.jpg",
+      "sha256": "692f5fe45e7a773b9143a2369f30820a1fce71ace1e5a518d1c136f69d8f2fc1"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P061_front.jpg",
+      "sha256": "423ac5d25cea8df38d2c3d16ed48c22a4df71ed0181b0ca4c1da96bcb0ac71c9"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P062_front.jpg",
+      "sha256": "67a75f2aa6eb95b6e490e3b11109063d9c5247a280cf0465afdfdf0669291055"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P063_front.jpg",
+      "sha256": "dcfa7a1ae699bd475797ce0501a7cab1806ae87c3b6b94a2b6df3a3e77bade01"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P064_front.jpg",
+      "sha256": "2d8df2cde85a75bf366b224e0b5fc3aaed1eae4404f86045082e446ced17de36"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P065_front.jpg",
+      "sha256": "cbb296a6a94b30b44774a0ef5925cda26d7292646660fc9baeceffeb1ecaf09a"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P066_front.jpg",
+      "sha256": "d975735381010ac5ddbf1402b8fef2fe559cc0457b15c26e5f6cb9d9c659c4c1"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P067_front.jpg",
+      "sha256": "e5d67c5838291d458bdef2d8a6c8b9466bac0cba8206aa01090785eeca19b7b5"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P068_front.jpg",
+      "sha256": "0527cb1caf87eef38c6b85eca2e8f984205a3b6710a24a0efcfbe5ebd135cfbe"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P069_front.jpg",
+      "sha256": "a93ee12d87e7fba7e9d0a59d81eace208cce6d5b7021870c3dd08cde7d9244eb"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P070_front.jpg",
+      "sha256": "6403ada7f77874981734de38b62b76e0a26c71fa8f3e6e8d1b0e8aab36118f64"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P071_front.jpg",
+      "sha256": "1516daee1a9fd336bbba076e6999929b2cb30fead40c1f2b3f817eeda9ad33fc"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P072_front.jpg",
+      "sha256": "03cd083f9d1db7a6645189cbe05c92a2050b60f706484219f86bffa4f9d8686b"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P073_front.jpg",
+      "sha256": "a3f406124dfb7ebeb2fd8e3880c487bed0a369d9ce1c362809e320fb55778909"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P074_front.jpg",
+      "sha256": "4a51c94c9652b6213da14e1fa6f5a1f96f30f58ea32579cbe7ecc6c3bdb6e083"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P075_front.jpg",
+      "sha256": "5bee70ac007b9e70471b82bc2ecb8c147ca77e56ee64376bd5ad392e44a3eb99"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P077_front.jpg",
+      "sha256": "19be5f3bceb3ca40c10d7d427845fb53c20aeca29901dc3fb52e4fd3c0b60a55"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P078_front.jpg",
+      "sha256": "3598386185459aa27e1d81103778692385a6a7b24976171d8188ccc66daf565e"
+    },
+    {
+      "file": "resources/pose-gallery/full_single_P079_front.jpg",
+      "sha256": "63e7a725b757bc8c9b9c0f4871e5525bdc0033965358ac52c4332268507eb921"
+    },
+    {
+      "file": "resources/pose-gallery/poses.json",
+      "sha256": "ea899f13c08b3d9f261b6eb5977284575e0db3afaba6c936ed668f7c4a7ce9be"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/LICENSE",
+      "sha256": "b2ce9877a55547ada9b870150664d1468ff777e67cc9888806a73927d31c5771"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/manifest.json",
+      "sha256": "4254d5350ec09571895339e5db65656803e088db03fbe60954da9c19d44e9d1d"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/ATTRIBUTION.md",
+      "sha256": "3853b1a686e1ce3ad52884af392167c1e659a48da5b0d435f031386c738f1f0c"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/basic-3d-scene.md",
+      "sha256": "5783a05d2081d94e7d4b382615d6d7c369e700bdd0947dc02dfded61661af298"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/crash-zoom-punch.md",
+      "sha256": "7ff7214d17dc305718683ae15b308ab6704a2cc82ee82a6afe9db5cbe7a417f4"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/cursor-flyover.md",
+      "sha256": "811e8864bc9ab325ec2699d3945edadf9b5a07191356e14b35d92d7adf5783f5"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/depth-layer-moves.md",
+      "sha256": "3caa8ebc9c5ae5af8dfe3932f43bc88c1f1bd5d4e6980a0c0461be121bcf1acc"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/graze-face-tour.md",
+      "sha256": "5ce46610dee7fbdd5d07679353d71c464ba8797273351bc8dbaac5182db5b9a3"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/overhead-camera-moves.md",
+      "sha256": "3ae9c44dbaae7ff0bef4e6d3ea5357985e88f9813f8720f62127900d0bd4d7ce"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/space-camera-moves.md",
+      "sha256": "0ae6452bf1fefca34b7dc6b7761e98ff4347b3654873c046183b1a8e07ed26f9"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/steep-tilt-glide.md",
+      "sha256": "6dfdc1e8f114dfbe75f2eb6a7c0824930fbf77d83a2368818088f0cc05881703"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/tension-camera-moves.md",
+      "sha256": "6612ba598559261d2bb556bd536eeb1659490102a48b57e034fe053e10774631"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/references/shots/camera/terminal-3d.md",
+      "sha256": "956b483a20e9bf49c192b53ed060fa9690cc5eee771e0d3ca29758768836bb4c"
+    },
+    {
+      "file": "resources/skills/video-shotcraft-camera/本地使用说明.md",
+      "sha256": "6b1686f48ea18f37cf3c840af0f39099e35947785a1c93a986efcfa9d926ef13"
+    },
+    {
+      "file": "resources/vendor/BufferGeometryUtils.js",
+      "sha256": "3a6701d824adfe05dc28c09b6c1d64aeab9a183bc3b944d85f15f596e5c6c2b3"
+    },
+    {
+      "file": "resources/vendor/ffmpeg-util.js",
+      "sha256": "bd47584d5d74825c896195f5eab75e32e2374969d3289eec4cfc6ba661d4fbf1"
+    },
+    {
+      "file": "resources/vendor/ffmpeg.js",
+      "sha256": "a4c09a1997ac582a735fc21e20f9913df4af6dde4ebb373f1d714a4b6e7616f1"
+    },
+    {
+      "file": "resources/vendor/gaussian-splats/gaussian-splats-3d.module.js",
+      "sha256": "521f56cd724eb2640945dbea194b044cd88cdf078795d05ede72410d643d2840"
+    },
+    {
+      "file": "resources/vendor/gaussian-splats/LICENSE",
+      "sha256": "eaf88512a83fc007481fee3c10b6b6e3dbab64bd6d0d3c64416decf86dbc9440"
+    },
+    {
+      "file": "resources/vendor/gaussian-splats/NOTICE.md",
+      "sha256": "2054cbba3ca385af3c4ab86a191d395a81f24eb12d0c699f445fd252e9b8e8cd"
+    },
+    {
+      "file": "resources/vendor/gaussian-splats/THREE-LICENSE",
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+    },
+    {
+      "file": "resources/vendor/gaussian-splats/three.module.js",
+      "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+    },
+    {
+      "file": "resources/vendor/GLTFExporter.js",
+      "sha256": "bb9ce7084831e931738c7e51851705219f86f469c0f3eecfbda9004f70db1580"
+    },
+    {
+      "file": "resources/vendor/GLTFLoader.js",
+      "sha256": "1f9b02acfbf219a6ebb77f09e355500449a3ba9e6a77d87e0de72c0b9315ea4e"
+    },
+    {
+      "file": "resources/vendor/GLTFLoader.umd.js",
+      "sha256": "d9d874ddda456a9f79f0628dda1af4cf35c2c52fe0bcb06a19f0806674448f6c"
+    },
+    {
+      "file": "resources/vendor/mediabunny/mediabunny.min.mjs",
+      "sha256": "08149edcc8cf980da65d94a0a54a8fc0fa85a65f89b66f55c906f33618363919"
+    },
+    {
+      "file": "resources/vendor/mediabunny/NOTICE.md",
+      "sha256": "f4114ba6d63bce1fdd5a186b6c05896b36b89c780e55cb97bccdd01adf11aa0a"
+    },
+    {
+      "file": "resources/vendor/mediabunny/package/dist/bundles/mediabunny.min.mjs",
+      "sha256": "08149edcc8cf980da65d94a0a54a8fc0fa85a65f89b66f55c906f33618363919"
+    },
+    {
+      "file": "resources/vendor/mediabunny/package/dist/bundles/mediabunny.mjs",
+      "sha256": "ca4807a0d057bbf5755982be1f23e11b659251fdb5c1cba586b9b501b9f5fe9f"
+    },
+    {
+      "file": "resources/vendor/mediabunny/package/LICENSE",
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "file": "resources/vendor/mediabunny/package/src/encode.ts",
+      "sha256": "36829c15c0ce79dc5bebcafde2f48bff41f48a19443448b81e237f09e7640c52"
+    },
+    {
+      "file": "resources/vendor/mediabunny/package/src/media-source.ts",
+      "sha256": "aee6028bd48b69318ba7d9d27972fea966ae4d1ec32d81216af7f96fd29e649f"
+    },
+    {
+      "file": "resources/vendor/mediapipe/blaze_face_short_range.tflite",
+      "sha256": "b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f"
+    },
+    {
+      "file": "resources/vendor/mediapipe/LICENSE",
+      "sha256": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8"
+    },
+    {
+      "file": "resources/vendor/mediapipe/NOTICE.md",
+      "sha256": "bc91e4505e3974cfc983f042c34c16947996aa7b130d42b574f475abc6701a85"
+    },
+    {
+      "file": "resources/vendor/mediapipe/pose_landmarker_lite.task",
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    },
+    {
+      "file": "resources/vendor/mediapipe/vision_bundle.mjs",
+      "sha256": "e77f281f9619150d937023c355bae170e9120e3b9e43f1e23a2a7bee07197669"
+    },
+    {
+      "file": "resources/vendor/mediapipe/wasm/vision_wasm_internal.js",
+      "sha256": "9440cf0cc0cea21800e31581ec32aeedcc5fbf9df4509796bbc7d3f99e52ab9c"
+    },
+    {
+      "file": "resources/vendor/mediapipe/wasm/vision_wasm_internal.wasm",
+      "sha256": "f82a8e6c05e08a44cc9f9e7ec5f845935bcbb1b1500ebe8c2f4812fb4e2917dc"
+    },
+    {
+      "file": "resources/vendor/mediapipe/wasm/vision_wasm_nosimd_internal.js",
+      "sha256": "abe9b6fbeaf86fcb53a5edce3926c82ccb0619e18fed4d9d9ce561ee7f55e054"
+    },
+    {
+      "file": "resources/vendor/mediapipe/wasm/vision_wasm_nosimd_internal.wasm",
+      "sha256": "38b61feab2fd7934e05cbe9f68baa308978a5e3b7f85c1913bb8ae89b8ef8b97"
+    },
+    {
+      "file": "resources/vendor/OrbitControls.js",
+      "sha256": "de8ba90b50cd0fb6a8a5ec4d4a0655a85e40d46dea73da80b6e50873755d4602"
+    },
+    {
+      "file": "resources/vendor/PLYLoader.js",
+      "sha256": "e32d3a7c418b8e6ebefa43384b399fc0f430dbe8a6ed0689a82d5c718ba83d81"
+    },
+    {
+      "file": "resources/vendor/qrcode-generator.js",
+      "sha256": "79ec86f82856005b1c887905cfccfcfbec3821ca61c7fd5a952faa5f778f791c"
+    },
+    {
+      "file": "resources/vendor/quaternius-character.glb",
+      "sha256": "a24a3bc1160b9ee730f0d01d0a6d2c8c74e35fa9a5671843d9a4a61444a95119"
+    },
+    {
+      "file": "resources/vendor/TextureUtils.js",
+      "sha256": "482e0f309f766d203de77cc0761e4901f279249af48e25a91c874dbfb42a3571"
+    },
+    {
+      "file": "resources/vendor/THREE-EXPORTER-NOTICE.md",
+      "sha256": "f576797a3377c8d4369fa904a03ee62544a75502aa877a70e14f4270e5ddb8a3"
+    },
+    {
+      "file": "resources/vendor/THREE-LICENSE",
+      "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+    },
+    {
+      "file": "resources/vendor/three.min.js",
+      "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+    },
+    {
+      "file": "resources/vendor/three.module.js",
+      "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495"
+    },
+    {
+      "file": "resources/vendor/Xbot.glb",
+      "sha256": "002f8d269de68e5dce3d25195caf390d1aa359bbfaae3fcf4c8dc78ec36c3ba5"
+    },
+    {
+      "file": "resources/zhiying-moss-poster-workflow.json",
+      "sha256": "aad814784b88c22556a45aa319d6905ae2b4d6dae11a4bd35a9d2bfe37305a1f"
+    },
+    {
+      "file": "resources/导演学习核验.json",
+      "sha256": "0ed26b896061703460f835d7045271e16e3deb830cd68654de81a060fdcf5b69"
+    },
+    {
+      "file": "resources/导演技能参考目录.json",
+      "sha256": "f8407fc55234d178136df80ed283b7ed26b354856467a0ce087ac5b2ca6f6bf1"
+    },
+    {
+      "file": "resources/镜头空间标识.svg",
+      "sha256": "3ec5c3321c8b802217cacfe87456ab96d9d485a48fc4d0ee688c5a2d16841010"
+    }
+  ]
+}

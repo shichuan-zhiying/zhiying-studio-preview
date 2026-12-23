@@ -1,0 +1,1221 @@
+/* Studio desktop. Keep the palette user-selectable. */
+html[data-theme='warm_light'] {
+  --zy-app: #f8f8f7;
+  --zy-subtle: #f5f5f4;
+  --zy-muted: #ececea;
+  --zy-hover: #e9e9e6;
+  --zy-border: #e3e3df;
+  --zy-border-strong: #d7d7d2;
+  --zy-border-soft: #eeeeeb;
+  --zy-text: #20211f;
+  --zy-text-body: #282926;
+  --zy-text-secondary: #676963;
+  --zy-text-muted: #858680;
+  --zy-accent: #bd5734;
+  --zy-accent-soft: #f6eae3;
+  --zy-accent-border: #e5cabc;
+  --zy-btn-dark: #252724;
+}
+html body,
+html body input,
+html body button,
+html body textarea,
+html body select {
+  font-family: 'Segoe UI Variable Display', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+}
+body .app > aside.left,
+body .app > aside.right {
+  background: var(--zy-app) !important;
+  border-color: var(--zy-border-soft) !important;
+}
+body .app > aside.left {
+  padding: 12px 13px 11px !important;
+}
+body .app aside button,
+body .app button,
+body #cd-popup button {
+  transition:
+    background 0.14s,
+    border-color 0.14s,
+    box-shadow 0.14s,
+    color 0.14s;
+  cursor: pointer;
+}
+body .app button:disabled {
+  cursor: default;
+}
+body .app :focus-visible {
+  outline: 2px solid var(--zy-accent) !important;
+  outline-offset: 2px;
+}
+body .app input:focus,
+body .app textarea:focus,
+body .app button:focus:not(:focus-visible) {
+  outline: 0 !important;
+}
+body aside.left .zy-panel-header,
+body #side .zy-right-header {
+  border: 0 !important;
+  padding: 2px 4px 9px !important;
+  margin: 0 0 10px !important;
+  background: var(--zy-app) !important;
+}
+body aside.left .zy-panel-header-title,
+body #side .zy-right-header-title {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
+}
+body .app aside.left button[onclick*='createProject'] {
+  background: var(--zy-btn-dark) !important;
+  color: var(--zy-btn-dark-text) !important;
+  height: 37px !important;
+  font-weight: 500 !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 10px !important;
+}
+body .app aside.left button[onclick*='createProject']:hover {
+  opacity: 0.88;
+}
+body .app aside.left .zy-left-nav-btn {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  margin: 4px 0 0 !important;
+  font-weight: 400 !important;
+  min-height: 34px !important;
+  height: 34px !important;
+  font-size: 12px !important;
+}
+body .app aside.left .zy-left-nav-btn:hover,
+body .app aside.left .zy-engine-pill:hover {
+  background: var(--zy-hover) !important;
+}
+body aside.left .zy-left-ico-badge {
+  background: transparent !important;
+  color: var(--zy-text-secondary) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+body aside.left .zy-left-nav-btn > span:last-child:not(:first-child) {
+  background: transparent !important;
+  color: var(--zy-text-muted) !important;
+}
+body #cd-search {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 9px;
+  margin: 16px 0 5px;
+  position: relative;
+  border-radius: 9px;
+  background: var(--zy-subtle);
+  border: 1px solid var(--zy-border);
+  color: var(--zy-text-secondary);
+}
+body #cd-search input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  font-size: 12px !important;
+  color: var(--zy-text) !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+body #cd-search:focus-within {
+  border-color: var(--zy-border-strong);
+  background: var(--zy-surface);
+}
+body #cd-search.cd-nohits:after {
+  content: '没有匹配的项目';
+  position: absolute;
+  top: 76px;
+  font-size: 12px;
+}
+body #projList .prow {
+  border: 0 !important;
+  border-radius: 8px !important;
+  margin-bottom: 3px !important;
+  padding: 2px 7px !important;
+}
+body #projList .prow.on {
+  background: var(--zy-hover) !important;
+  box-shadow: none !important;
+}
+body #projList .prow.on .proj {
+  color: var(--zy-text) !important;
+  font-weight: 600 !important;
+}
+body #projList .prow .proj {
+  font-size: 12px !important;
+  padding: 7px 2px !important;
+}
+body #projList .prow.cd-filter {
+  display: none !important;
+}
+body aside.left .zy-engine-pill {
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+body .app #main {
+  background: var(--zy-surface) !important;
+  min-width: 0;
+}
+body #main .chat {
+  padding: 0 28px !important;
+  scrollbar-gutter: stable both-edges;
+}
+body #main .chat-inner {
+  padding: 22px 0 8px !important;
+  margin: 0 auto !important;
+  max-width: 790px !important;
+  width: 100% !important;
+}
+body #main .chat-inner .msg {
+  margin: 0 0 23px !important;
+}
+body #main .msg.user .bubble {
+  font-size: 14px !important;
+  line-height: 1.75 !important;
+  border: 0 !important;
+  background: var(--zy-subtle) !important;
+  box-shadow: none !important;
+  padding: 10px 16px !important;
+  border-radius: 17px 17px 5px 17px !important;
+  color: var(--zy-text) !important;
+  max-width: 85%;
+}
+body #main .msg.assistant .bubble,
+body #main .msg.assistant .tl-say {
+  font-size: 14px !important;
+  line-height: 1.9 !important;
+  color: var(--zy-text-body) !important;
+}
+body #main .msg.assistant .steps {
+  border: 0 !important;
+  margin: 10px 0 0 !important;
+  color: var(--zy-text-muted) !important;
+  font-weight: 400 !important;
+  padding: 4px 0 !important;
+}
+body #main .msg.assistant .steps b {
+  font-weight: 400 !important;
+  color: var(--zy-text-muted) !important;
+}
+body #main .chat:has(.welcome) {
+  display: flex;
+  align-items: safe center;
+}
+body #main .welcome,
+body #main .studio-zero .welcome {
+  width: 100% !important;
+  max-width: 620px !important;
+  text-align: center !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 14px 0 !important;
+  margin: 0 auto !important;
+  box-shadow: none !important;
+}
+body #main .welcome h2 {
+  font-size: clamp(22px, 2.25vw, 29px) !important;
+  letter-spacing: -0.035em;
+  color: var(--zy-text) !important;
+  margin: 15px 0 9px !important;
+  line-height: 1.45 !important;
+  font-weight: 600 !important;
+}
+body #main .welcome > p {
+  margin: 0 0 28px !important;
+  font-size: 13px !important;
+  line-height: 1.8;
+  color: var(--zy-text-secondary) !important;
+}
+.cd-symbol {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  margin: auto;
+  border-radius: 15px;
+  background: var(--zy-accent-soft);
+  color: var(--zy-accent);
+  transform: rotate(-6deg);
+}
+.cd-symbol svg {
+  width: 26px;
+  height: 26px;
+}
+.cd-presets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+body #main .cd-presets button {
+  padding: 17px 14px !important;
+  border-radius: 14px !important;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left !important;
+  background: var(--zy-surface) !important;
+  border: 1px solid var(--zy-border) !important;
+  gap: 5px;
+  box-shadow: 0 2px 3px #1111 !important;
+  white-space: normal !important;
+}
+body #main .cd-presets button:hover {
+  background: var(--zy-subtle) !important;
+  border-color: var(--zy-border-strong) !important;
+  transform: translateY(-2px);
+}
+.cd-presets button svg {
+  width: 19px;
+  height: 19px;
+  color: var(--zy-accent);
+  margin-bottom: 8px;
+}
+.cd-presets button strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--zy-text);
+}
+.cd-presets button small {
+  font-size: 11px;
+  color: var(--zy-text-secondary);
+  line-height: 1.5;
+}
+body #main #cd-writer {
+  margin-top: 20px;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--zy-accent) !important;
+  background: transparent !important;
+  font-size: 12px;
+  padding: 6px 12px !important;
+}
+body #main #cd-writer:hover {
+  text-decoration: underline;
+}
+.cd-video {
+  color: var(--zy-text-secondary);
+  font-size: 12px;
+  padding-top: 8px;
+}
+.cd-video summary {
+  cursor: pointer;
+}
+body #main .cd-video .vmwelcome {
+  margin: 12px auto 0 !important;
+  text-align: left !important;
+  padding: 12px !important;
+}
+.cd-zero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.cd-kicker {
+  font-size: 12px;
+  color: var(--zy-accent);
+}
+body #main #composer {
+  position: relative;
+  flex: none !important;
+  padding: 12px 32px 10px !important;
+  background: var(--zy-surface) !important;
+  border: none !important;
+}
+body #main #composer .zy-composer-shell {
+  padding: 0 !important;
+  max-width: 800px !important;
+  width: 100%;
+  box-shadow:
+    0 4px 12px rgba(30, 35, 41, 0.045),
+    0 1px 3px rgba(30, 35, 41, 0.05) !important;
+  border: 1px solid var(--zy-border-strong) !important;
+  border-radius: 21px !important;
+  background: var(--zy-surface) !important;
+  margin: 0 auto !important;
+}
+body #main #composer .zy-composer-shell:focus-within {
+  border-color: color-mix(in srgb, var(--zy-text-secondary) 55%, var(--zy-border)) !important;
+  box-shadow:
+    0 5px 18px rgba(24, 31, 36, 0.08),
+    0 1px 2px rgba(24, 31, 36, 0.04) !important;
+}
+body #main #composer .zy-composer-shell:before {
+  display: none !important;
+}
+body #main #composer .zy-composer-card {
+  background: transparent !important;
+  padding: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+body #main #composer .composer-inner {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+body #main #composer #input {
+  min-height: 56px !important;
+  max-height: min(26vh, 210px) !important;
+  margin: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+  width: 100% !important;
+  color: var(--zy-text) !important;
+  padding: 16px 19px 6px !important;
+  overflow-y: auto !important;
+  letter-spacing: 0.01em !important;
+  box-sizing: border-box !important;
+}
+body #main #composer .zy-composer-toolbar {
+  padding: 4px 12px 11px !important;
+  margin: 0 !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+body #main #composer .zy-composer-tools-left,
+body #main #composer .zy-composer-tools-right {
+  align-items: center !important;
+  gap: 4px !important;
+}
+body #main #composer .zy-composer-toolbar button:not(#sendBtn):not(#stopBtn):not(.ghost) {
+  height: 31px !important;
+  border-radius: 9px !important;
+  color: var(--zy-text-secondary) !important;
+  font-size: 12px !important;
+  padding: 0 8px !important;
+  font-weight: 500 !important;
+  box-shadow: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent !important;
+  border: 0 !important;
+  white-space: nowrap;
+}
+body #main #composer .zy-composer-toolbar button:not(#sendBtn):not(#stopBtn):hover {
+  background: var(--zy-subtle) !important;
+  color: var(--zy-text) !important;
+}
+body #main #composer .zy-composer-toolbar button.zy-model-pill {
+  color: var(--zy-text) !important;
+  background: var(--zy-subtle) !important;
+}
+body #main #composer .zy-composer-toolbar .attbtn {
+  width: 31px !important;
+  justify-content: center;
+}
+body #main #composer .attlist:not(:empty) {
+  padding: 12px 15px 0 !important;
+}
+body #main #composer #sendBtn {
+  height: 33px !important;
+  width: 33px !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+  background: var(--zy-btn-dark) !important;
+  color: var(--zy-btn-dark-text) !important;
+  border: 0 !important;
+}
+body #main #composer #sendBtn:disabled {
+  background: var(--zy-muted) !important;
+  color: var(--zy-text-muted) !important;
+  opacity: 1 !important;
+}
+body #main #composer #sendBtn:not(:disabled):hover {
+  transform: scale(1.06);
+}
+body #main #composer #sendBtn svg {
+  height: 19px;
+  width: 19px;
+  stroke-width: 2.05;
+}
+body #main #composer #stopBtn:not(.hidden) {
+  background: var(--zy-btn-dark) !important;
+  color: var(--zy-btn-dark-text) !important;
+  border-radius: 20px !important;
+  border: none !important;
+}
+body #main #composer:has(#stopBtn:not(.hidden)) #sendBtn {
+  display: none !important;
+}
+body #cd-count,
+.cd-foot {
+  font-size: 11px;
+  color: var(--zy-text-muted);
+}
+.cd-foot {
+  max-width: 790px;
+  margin: 9px auto 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  line-height: 17px;
+}
+.cd-foot span:last-child {
+  white-space: nowrap;
+}
+body #cd-state.error {
+  color: var(--zy-bad);
+}
+body #main #compHint {
+  font-size: 11px !important;
+  text-align: center;
+  margin: 3px auto !important;
+}
+body #main #compHint:empty {
+  display: none;
+}
+body #cd-popup {
+  position: fixed;
+  z-index: 100002;
+  background: var(--zy-surface);
+  border-radius: 15px;
+  box-shadow:
+    0 12px 42px #191a221c,
+    0 2px 8px #191a220f;
+  border: 1px solid var(--zy-border);
+  padding: 6px;
+  width: 260px;
+  overflow: auto;
+  max-width: 94vw;
+}
+.cd-panel-title {
+  padding: 7px 10px;
+  font-size: 11px;
+  color: var(--zy-text-muted);
+}
+body #cd-popup button {
+  display: flex !important;
+  align-items: center !important;
+  gap: 13px;
+  padding: 9px 11px !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+  color: var(--zy-text) !important;
+  width: 100%;
+  text-align: left !important;
+}
+body #cd-popup button:hover,
+body #cd-popup button.cd-highlight {
+  background: var(--zy-subtle) !important;
+}
+#cd-popup button b,
+#cd-popup button small {
+  display: block;
+}
+#cd-popup button b {
+  font-size: 13px;
+  font-weight: 500;
+}
+#cd-popup button small {
+  font-size: 11px;
+  color: var(--zy-text-secondary);
+  margin-top: 3px;
+}
+body #main #cd-jump {
+  display: none;
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  border-radius: 50% !important;
+  background: var(--zy-surface) !important;
+  border: 1px solid var(--zy-border) !important;
+  box-shadow: 0 3px 8px #0001 !important;
+  padding: 7px !important;
+}
+body #main #cd-jump.shown {
+  display: grid;
+}
+body #side .zy-right-section {
+  box-shadow: none !important;
+  border: none !important;
+  padding: 12px 4px 15px !important;
+  border-radius: 0 !important;
+  border-top: 1px solid var(--zy-border) !important;
+  background: transparent !important;
+  margin: 0 !important;
+}
+body #side .zy-right-section:has(.zy-doc-list) {
+  border-top: 0 !important;
+  padding-top: 0 !important;
+}
+body #side .zy-sec-bar,
+body #side .zy-right-section:not(:has(.zy-doc-list)) .zy-sec-badge {
+  display: none !important;
+}
+body #side .zy-sec-head {
+  padding: 0 !important;
+  margin-bottom: 10px !important;
+  border: none !important;
+}
+body #side .zy-doc-list .docrow {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  min-height: 34px !important;
+  padding: 7px !important;
+  opacity: 1 !important;
+  font-size: 12px !important;
+}
+body #side .zy-doc-list .docrow.none {
+  color: var(--zy-text-muted) !important;
+}
+body #side .zy-doc-list .docrow:not(.none):hover,
+body #side .zy-right-section .vidbtn:hover {
+  background: var(--zy-hover) !important;
+}
+body #side .zy-right-section .vidbtn {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 9px 7px !important;
+  margin: 3px 0 !important;
+}
+body #side .zy-right-section .vidbtn .zy-side-card-ico {
+  background: transparent !important;
+  color: var(--zy-text-secondary) !important;
+}
+body #side .zy-right-section .submit {
+  border-radius: 9px !important;
+  box-shadow: none !important;
+  font-size: 12px !important;
+  padding: 10px !important;
+}
+body #side .zy-submit-hint {
+  font-size: 11px !important;
+  line-height: 1.7 !important;
+}
+body #side .zy-right-section .zy-sec-title {
+  font-weight: 600 !important;
+  font-size: 12px !important;
+}
+@media (max-width: 1170px) {
+  body #main #composer {
+    padding-inline: 18px !important;
+  }
+  body #main .chat {
+    padding-inline: 16px !important;
+  }
+  body #main .cd-presets button {
+    padding: 12px !important;
+  }
+  .cd-presets button small {
+    display: none;
+  }
+  body #main #cd-mode span,
+  body #cd-count {
+    display: none;
+  }
+}
+@media (max-width: 1000px) {
+  body .app:not(.left-collapsed) aside.left {
+    max-width: 206px;
+  }
+  body #main #composer #refBar:not(:has(.refchip)) {
+    display: none !important;
+  }
+  .cd-presets {
+    gap: 6px;
+  }
+  body #main .cd-presets button {
+    padding: 10px 6px !important;
+  }
+  .cd-presets strong {
+    font-size: 11px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:after,
+  *:before {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body .app > aside.left {
+  overflow-x: hidden !important;
+  scrollbar-width: thin;
+}
+body .app > aside.right {
+  scrollbar-width: thin;
+}
+body .app > aside.left #sequelBtn,
+body .app > aside.left button[onclick*='showSeriesRules'] {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  border-radius: 9px !important;
+  min-height: 34px !important;
+  height: 34px !important;
+  padding: 6px 10px !important;
+  font-size: 13px !important;
+  font-weight: 450 !important;
+  color: var(--zy-text-body) !important;
+  gap: 9px !important;
+  display: flex !important;
+  justify-content: flex-start !important;
+}
+body .app > aside.left #sequelBtn:hover,
+body .app > aside.left button[onclick*='showSeriesRules']:hover {
+  background: var(--zy-hover) !important;
+}
+body aside.left .zy-left-ico-badge {
+  width: 16px !important;
+  height: 16px !important;
+}
+body .app > aside.left .zy-engine-avatar {
+  background: var(--zy-muted) !important;
+  color: var(--zy-text) !important;
+  border: 1px solid var(--zy-border) !important;
+  box-shadow: none !important;
+  border-radius: 11px !important;
+  width: 33px !important;
+  height: 33px !important;
+}
+body .app > aside.left .zy-engine-pill {
+  padding: 9px 6px !important;
+}
+body .app > aside.left #zyEngineName {
+  font-size: 13px !important;
+}
+body .app > aside.left #zyEngineSub {
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  color: var(--zy-text-muted) !important;
+}
+body .app > aside.left .zy-left-engine-card {
+  max-width: 100%;
+  padding: 9px 0 0 !important;
+}
+body .app #projList .prow .proj,
+body .app > aside.left button[onclick*='createProject'],
+body .app > aside.left .zy-panel-header-title {
+  font-size: 13px !important;
+}
+body #side .zy-right-section .vidbtn .zy-side-icon {
+  width: 21px !important;
+  height: 21px !important;
+  border: 0 !important;
+  background: none !important;
+  color: var(--zy-text-secondary) !important;
+  box-shadow: none !important;
+}
+body #side .zy-right-section .vidbtn .zy-side-card-head {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  gap: 8px !important;
+}
+body #side .zy-right-section .vidbtn .small {
+  margin: 3px 6px 0 29px !important;
+  padding: 0 !important;
+  color: var(--zy-text-secondary) !important;
+  font-size: 11.5px !important;
+  line-height: 1.65 !important;
+}
+body #side .zy-right-section .vidbtn .zy-side-card-arrow {
+  margin-left: auto;
+}
+body #side .zy-doc-list {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+}
+body #side .zy-doc-list .docrow {
+  font-size: 13px !important;
+  min-height: 36px !important;
+}
+body #side .zy-doc-list .docrow.none {
+  color: var(--zy-text-secondary) !important;
+}
+body #side .zy-doc-list .docrow .zy-doc-icon {
+  background: none !important;
+  border: none !important;
+}
+body #side .zy-right-section .submit {
+  font-size: 13px !important;
+}
+body #side .zy-submit-hint,
+body #side .zy-right-section .small.muted {
+  display: block !important;
+  color: var(--zy-text-secondary) !important;
+  font-size: 11.5px !important;
+  line-height: 1.7 !important;
+  word-break: normal !important;
+}
+body #side .zy-doc-list .docrow .small {
+  display: inline-flex !important;
+}
+body #main .welcome > p,
+body #main .cd-presets strong {
+  font-size: 14px !important;
+}
+body #main .cd-presets small {
+  font-size: 12px;
+}
+body #main .cd-presets button {
+  box-shadow: 0 1px 2px #11111008 !important;
+  border-radius: 13px !important;
+  padding: 18px 16px !important;
+}
+body #main .cd-presets button:hover {
+  box-shadow: 0 3px 8px #13131308 !important;
+}
+body #main #cd-writer {
+  color: var(--zy-text-secondary) !important;
+  font-size: 13px !important;
+}
+body #main #composer #input {
+  font-size: 15px !important;
+}
+body #main #composer .zy-composer-toolbar button.zy-model-pill:not(#sendBtn):not(#stopBtn) {
+  font-size: 12.5px !important;
+  background: var(--zy-subtle) !important;
+  color: var(--zy-text) !important;
+  padding: 0 10px !important;
+}
+body #main #composer .zy-composer-toolbar button.zy-model-pill:not(#sendBtn):not(#stopBtn):hover {
+  background: var(--zy-hover) !important;
+}
+body #main #composer #sendBtn {
+  height: 34px !important;
+  width: 34px !important;
+}
+body #main #composer #sendBtn:focus-visible {
+  outline-offset: 3px !important;
+}
+body .app *::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+body .app *::-webkit-scrollbar-thumb {
+  background: var(--zy-border-strong);
+  border-radius: 5px;
+}
+@media (max-width: 1150px) {
+  body #main .welcome > p {
+    font-size: 13px !important;
+  }
+  body #main .cd-presets strong {
+    font-size: 12px !important;
+  }
+  body #main .cd-presets button {
+    padding: 12px 10px !important;
+  }
+}
+@media (max-width: 970px) {
+  body #main #composer .zy-composer-toolbar button.zy-model-pill:not(#sendBtn):not(#stopBtn) {
+    font-size: 11px !important;
+  }
+  body #main .cd-presets strong {
+    font-size: 11px !important;
+  }
+}
+
+body #main .cd-progress {
+  margin: 0 0 18px;
+  max-width: 100%;
+  text-align: left;
+}
+body #main .cd-boards {
+  margin: 0 0 18px;
+}
+body #main .cd-boards > header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  margin: 0 0 10px;
+  font-weight: 600;
+  color: var(--zy-text);
+}
+body #main .cd-boards > header span {
+  color: var(--zy-text-secondary);
+  font-weight: 400;
+  font-size: 11px;
+}
+body #main .cd-board-grid {
+  display: flex;
+  gap: 10px;
+  overflow: auto;
+  padding: 0 0 4px;
+  scrollbar-width: thin;
+}
+body #main .cd-board-grid button {
+  flex: 0 0 min(23%, 153px);
+  position: relative;
+  border: none !important;
+  background: var(--zy-subtle) !important;
+  overflow: hidden;
+  aspect-ratio: 2/3;
+  padding: 0 !important;
+  border-radius: 12px !important;
+  isolation: isolate;
+}
+body #main .cd-board-grid button:focus-visible {
+  outline-offset: -3px !important;
+}
+body #main .cd-board-grid :is(img, video) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.22s;
+}
+body #main .cd-board-grid button:hover :is(img, video) {
+  transform: scale(1.035);
+}
+body #main .cd-board-grid span {
+  position: absolute;
+  inset: auto 0 0;
+  text-align: left;
+  padding: 24px 10px 9px;
+  color: white;
+  background: linear-gradient(transparent, #0009);
+  font-size: 11px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+body #main .cd-next,
+.cd-preview footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+body #main .cd-next button,
+.cd-preview button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--zy-text);
+  background: var(--zy-surface);
+  border: 1px solid var(--zy-border);
+  border-radius: 10px;
+  padding: 8px 12px;
+  box-shadow: none;
+  font-size: 12px;
+  line-height: 1.5;
+}
+body #main .cd-next button:hover,
+.cd-preview button:hover {
+  background: var(--zy-subtle);
+}
+body #main .cd-next button.cd-main-action,
+.cd-preview button.cd-preview-open {
+  background: var(--zy-btn-dark);
+  color: var(--zy-btn-dark-text);
+  border-color: transparent;
+}
+body #main .cd-next button.cd-main-action {
+  flex-direction: row-reverse;
+}
+body #main .cd-next .cd-main-action:hover,
+.cd-preview button.cd-preview-open:hover {
+  opacity: 0.88;
+}
+.cd-preview[open] {
+  display: flex;
+  width: min(760px, 95vw);
+  height: min(620px, 88vh);
+  border: none;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 24px 100px #0004;
+  border-radius: 20px;
+  background: var(--zy-surface);
+  color: var(--zy-text);
+  margin: auto;
+}
+.cd-preview::backdrop {
+  background: #13171388;
+  backdrop-filter: blur(5px);
+}
+.cd-preview figure {
+  display: grid;
+  place-items: center;
+  flex: 1 1 52%;
+  min-width: 0;
+  height: 100%;
+  background: #151614;
+  padding: 0;
+  margin: 0;
+}
+.cd-preview figure :is(img, video) {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.cd-preview section {
+  display: flex;
+  flex: 1 1 48%;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px;
+  align-items: stretch;
+  overflow: auto;
+}
+.cd-preview header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  margin-bottom: 28px;
+}
+.cd-preview header small {
+  color: var(--zy-text-secondary);
+  font-size: 12px;
+}
+.cd-preview header button {
+  font-size: 20px;
+  border: none;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+}
+.cd-preview h3 {
+  margin: 0 0 12px;
+  font-size: 21px;
+  text-wrap: balance;
+  font-weight: 600;
+}
+.cd-preview p {
+  margin: 0 0 20px;
+  line-height: 1.85;
+  font-size: 14px;
+  color: var(--zy-text-secondary);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.cd-preview footer {
+  margin-top: auto;
+  flex-wrap: nowrap;
+}
+.cd-preview footer button {
+  flex: 1;
+}
+.cd-preview button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+.cd-preview button.cd-preview-open {
+  margin: 10px 0 0;
+}
+@media (max-height: 710px) {
+  body #main .cd-board-grid button {
+    max-width: 120px;
+  }
+}
+
+/* Finished answers stay readable. Processing details and technical file paths are secondary. */
+body #main .msg.assistant .bubble {
+  overflow-wrap: anywhere;
+  white-space: normal !important;
+}
+body #main .cd-history {
+  font-size: 12px;
+  color: var(--zy-text-muted);
+  margin: 0 0 14px;
+}
+.cd-history > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  list-style: none;
+  padding: 2px 0;
+}
+.cd-history > summary:hover {
+  color: var(--zy-text);
+}
+.cd-history[open] > summary svg {
+  transform: rotate(90deg);
+}
+.cd-history > div {
+  padding: 9px 14px;
+  border-left: 2px solid var(--zy-border);
+  margin: 7px 0 10px;
+  white-space: normal;
+}
+.cd-history p {
+  margin: 6px 0;
+}
+.cd-op {
+  padding: 1px 0 1px 14px;
+  position: relative;
+}
+.cd-op:before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  position: absolute;
+  background: var(--zy-text-muted);
+  opacity: 0.65;
+  top: 0.82em;
+  left: 1px;
+}
+body #main .cd-reply {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  color: var(--zy-text-body);
+  white-space: pre-wrap;
+}
+body #main .cd-reply .cd-break {
+  height: 13px;
+}
+body #main .cd-bullet {
+  position: relative;
+  padding-left: 18px;
+  margin: 4px 0;
+}
+.cd-bullet:before {
+  content: '';
+  position: absolute;
+  left: 3px;
+  top: 0.85em;
+  border-radius: 50%;
+  width: 5px;
+  height: 5px;
+  background: currentColor;
+  opacity: 0.75;
+}
+.cd-chat-heading {
+  display: block;
+  font-weight: 650;
+  font-size: 16px;
+}
+.cd-snippet {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border-radius: 12px;
+  background: var(--zy-subtle);
+  padding: 12px;
+  border: 1px solid var(--zy-border-soft);
+}
+body #main .cd-reply .file-pill {
+  color: var(--zy-text);
+  display: inline;
+  padding: 1px 5px !important;
+  margin: 0 1px;
+  border: 0;
+  background: var(--zy-subtle);
+  box-shadow: none;
+  font-size: 12px;
+  border-radius: 6px;
+  vertical-align: baseline;
+  line-height: 1.45;
+  height: auto;
+}
+body #main .cd-reply button.file-pill:hover {
+  color: var(--zy-accent);
+  text-decoration: underline;
+}
+.cd-failure {
+  margin: 10px 0 5px;
+  background: var(--zy-accent-soft);
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+body #main .msg.assistant .doccards {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 18px !important;
+}
+body #main .doccards button.doccard {
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 10px !important;
+  box-shadow: none;
+  padding: 9px 12px !important;
+  font-size: 13px;
+  background: var(--zy-surface);
+  border: 1px solid var(--zy-border) !important;
+}
+body #main .doccards button.doccard:hover {
+  background: var(--zy-subtle) !important;
+  border-color: var(--zy-text-muted) !important;
+}
+body #main .doccards .muted {
+  font-size: 12px;
+}
+body #main .msg.assistant .steps {
+  margin-top: 9px !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+body #main .msg.assistant .steps .zy-copy-msg-btn {
+  margin-left: 0 !important;
+}
+body #main .msg.assistant .steps b {
+  font-size: 12px !important;
+}
+body #main .cd-board-grid.cd-grid-wide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+body #main .cd-grid-wide button {
+  aspect-ratio: 16/9;
+  width: 100%;
+  border-radius: 10px !important;
+}
+body #main .cd-grid-wide button[hidden] {
+  display: none !important;
+}
+body #main .cd-boards .cd-pages {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--zy-text-secondary);
+}
+body #main .cd-pages button {
+  padding: 0 !important;
+  width: 24px;
+  height: 24px;
+  font-size: 18px;
+  line-height: 1;
+  border-radius: 7px !important;
+}
+body #main .cd-pages button:disabled {
+  opacity: 0.38 !important;
+}
+.cd-preview.cd-wide[open] {
+  width: min(1150px, 96vw);
+  height: min(555px, 87vh);
+}
+.cd-preview.cd-wide figure {
+  flex: 1 1 69%;
+  min-width: 0;
+}
+.cd-preview.cd-wide section {
+  flex: 1 1 31%;
+  min-width: 245px;
+  padding: 20px;
+}

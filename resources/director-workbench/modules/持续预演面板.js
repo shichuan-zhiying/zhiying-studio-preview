@@ -1,0 +1,12 @@
+(function(){
+ 'use strict';window.ZYContinuousPanel={mount({root,getState,apply,loop}){
+  const panel=document.createElement('details');panel.id='dsContinuous';panel.className='learning-card';panel.open=true;panel.innerHTML='<summary>持续行动与预演时长</summary><label>行动方案<select id="dsContinuousKind"><option value="chase">连续跑动 · 曲线路线</option><option value="fight">连续攻防 · 交替回应</option></select></label><label>片段时长 / 秒<input id="dsContinuousDuration" type="number" min="1" step="1" value="20"></label><div class="ds-duration-presets"><button data-duration="12">12 秒</button><button data-duration="20">20 秒</button><button data-duration="30">30 秒</button></div><label>动作节奏<select id="dsContinuousTempo"><option value=".85">从容 · 0.85×</option><option value="1.15" selected>流畅 · 1.15×</option><option value="1.45">快速 · 1.45×</option><option value="1.75">紧凑 · 1.75×</option></select></label><label><input id="dsContinuousLoop" type="checkbox" checked>持续预演，直到手动暂停</label><button id="dsContinuousApply">应用行动与时长</button><p id="dsContinuousStatus" role="status">支持自定义时长；持续模式不设预定结束秒数。视频导出生成有限片段。旧关键帧与录制保留。</p>';
+  const parent=root.querySelector('.ds-panel');parent.prepend(panel);const $=id=>panel.querySelector('#'+id);let editing=false;
+  panel.addEventListener('focusin',()=>editing=true);panel.addEventListener('focusout',()=>editing=false);
+  panel.querySelectorAll('[data-duration]').forEach(b=>b.onclick=()=>{$('dsContinuousDuration').value=b.dataset.duration;});
+  $('dsContinuousLoop').onchange=()=>loop($('dsContinuousLoop').checked);
+  $('dsContinuousApply').onclick=()=>{try{const s=apply({kind:$('dsContinuousKind').value,duration:+$('dsContinuousDuration').value,tempo:+$('dsContinuousTempo').value,loop:$('dsContinuousLoop').checked});$('dsContinuousStatus').textContent=s.duration+' 秒片段已设置；'+(s.loop?'将持续预演，点击播放开始。':'到片段末尾停止。')+'旧时间线保留。';}catch(e){$('dsContinuousStatus').textContent=e.message;}};
+  const b=document.createElement('button');b.textContent='持续行动';b.onclick=()=>{panel.open=true;panel.scrollIntoView({block:'nearest'});};root.querySelector('.ds-top').append(b);
+  return{sync(){if(editing)return;const s=getState(),t=s.takes?.find(t=>t.id===s.activeTake);$('dsContinuousDuration').value=t?.duration||s.duration||20;$('dsContinuousLoop').checked=s.previewLoop===true;if(t?.type==='procedural'){$('dsContinuousKind').value=t.kind;$('dsContinuousTempo').value=String(t.tempo);}else if(s.cinema?.type==='fight')$('dsContinuousKind').value='fight';}};
+ }};
+})();

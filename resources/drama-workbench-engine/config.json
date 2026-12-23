@@ -1,0 +1,38 @@
+{
+    "port":  8765,
+    "projectsDir":  "projects",
+    "claude":  {
+                   "command":  "claude",
+                   "args":  [
+                                "-p",
+                                "--permission-mode",
+                                "acceptEdits",
+                                "--allowedTools",
+                                "Read,Write,Edit,Glob,Grep,TodoWrite"
+                            ],
+                   "timeoutMinutes":  40
+               },
+    "codex":  {
+                  "command":  "codex",
+                  "args":  [
+                               "exec",
+                               "--skip-git-repo-check",
+                               "-s",
+                               "read-only"
+                           ],
+                  "timeoutMinutes":  20
+              },
+    "images":  {
+                   "model":  "gpt-image-2",
+                   "quality":  "medium",
+                   "sizes":  {
+                                 "横版":  "1536x1024",
+                                 "竖版":  "1024x1536",
+                                 "方形":  "1024x1024"
+                             },
+                   "maxRegenRounds":  2
+               },
+    "passScore":  8,
+    "maxFixRounds":  2,
+    "mock":  false
+}
