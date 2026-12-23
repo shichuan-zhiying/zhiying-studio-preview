@@ -9,7 +9,8 @@ Windows x64 本地创作工作台，适合漫剧、短剧和短片的小团队�
 - 商业授权流程与商标边界见 `COMMERCIAL-LICENSE.md`，可使用仓库的「商业授权咨询」Issue 模板发起沟通。
 - 第三方组件（如 three.js、qrcode-generator 等）保持各自原始许可，详见 `resources/assets/THIRD-PARTY-NOTICES.txt`、`resources/director-workbench/resources/licenses/` 与 `NOTICE`。
 - 再分发时须一并保留 `LICENSE`、`NOTICE` 中的 `Required Notice` 行及全部第三方许可声明。
-- 本仓库仅发布源码快照，不含 Windows 安装包；测试构建产物未签名，请勿作为正式分发渠道。对外发布前请按 `RELEASE-CHECKLIST.md` 逐项核验。
+- 本仓库仅发布源码快照，不含 Windows 安装包；测试构建产物未签名，请勿作为正式分发渠道。对外发布前请按 `RELEASE-CHECKLIST.md` 逐项核验，并核对 `ASSET-PROVENANCE.md` 中的素材商用状态（其中 73 张姿势参考图须在商用前替换）。
+- 欢迎外部贡献者通过 Fork + Pull Request 参与；提交前请阅读 `CONTRIBUTING.md` 并确认 `CLA.md`。`main` 分支已开启保护，禁止强制推送与删除。
 
 ## 从源码启动
 
